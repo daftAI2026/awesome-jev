@@ -54,7 +54,7 @@
         "checkedAt": "2026-11-26T23:59:55.730Z"
       },
       "retryAt": "2026-12-03T23:59:55.730Z",
-      "stars": 115,
+      "stars": 116,
       "reviewFingerprint": "6c4dbdc6f056a83ebf33507e30261bd3f82acd5145f92cdb7d96c73e08f741d1",
       "modelReviewedAt": "2026-11-19T22:46:15.671Z"
     },
@@ -264,7 +264,7 @@
         "checkedAt": "2026-11-26T23:59:55.730Z"
       },
       "retryAt": "2026-12-03T23:59:55.730Z",
-      "stars": 40,
+      "stars": 39,
       "reviewFingerprint": "aa220d114c601d00fc7e629566ad67b34e452a0f3262375ffd5e3f494ee69c15",
       "modelReviewedAt": "2026-11-19T22:46:15.671Z"
     },
@@ -413,7 +413,7 @@
         "checkedAt": "2026-11-05T01:48:37.461Z"
       },
       "retryAt": "2026-12-03T13:09:15.351Z",
-      "stars": 36024
+      "stars": 36026
     },
     "pai-cuhk/sleepjev": {
       "status": "review",
@@ -1121,7 +1121,7 @@
         "checkedAt": "2026-11-26T23:59:55.730Z"
       },
       "retryAt": "2026-12-03T23:59:55.730Z",
-      "stars": 8355
+      "stars": 8356
     },
     "rotsl/layaagent": {
       "status": "error",
@@ -1323,8 +1323,8 @@
     "talex-touch/flint": {
       "status": "review",
       "discoveredAt": "2026-09-26T08:49:12.120Z",
-      "attempts": 9,
-      "checkedAt": "2026-11-21T21:09:27.479Z",
+      "attempts": 10,
+      "checkedAt": "2026-11-28T22:14:22.098Z",
       "lastReview": {
         "repo": "talex-touch/flint",
         "status": "review",
@@ -1338,9 +1338,9 @@
         "evidenceUrl": "https://github.com/talex-touch/flint/blob/683ba4f47294d777e90297ef24df929a3a772f41/README.md",
         "evidenceSha256": "f01d71f1e308ee4caa4f718be453710dc0dbbacf5c8929b6997042baeaa6e558",
         "model": "jev-latest",
-        "checkedAt": "2026-11-21T21:09:27.479Z"
+        "checkedAt": "2026-11-28T22:14:22.098Z"
       },
-      "retryAt": "2026-11-28T21:09:27.479Z",
+      "retryAt": "2026-12-05T22:14:22.098Z",
       "stars": 0,
       "reviewFingerprint": "219b73008e2be5167c88367ef271a30d1e507bc732e223a5e93c55f038962c6d",
       "modelReviewedAt": "2026-11-14T20:05:07.418Z"
@@ -3269,9 +3269,9 @@
     "felipegenef/local-ai-system-one-lab": {
       "status": "review",
       "discoveredAt": "2026-10-17T17:55:33.058Z",
-      "attempts": 6,
+      "attempts": 7,
       "stars": 0,
-      "checkedAt": "2026-11-21T21:09:27.479Z",
+      "checkedAt": "2026-11-28T22:14:22.098Z",
       "lastReview": {
         "repo": "felipegenef/local-ai-system-one-lab",
         "status": "review",
@@ -3280,9 +3280,9 @@
         "evidenceUrl": "https://github.com/felipegenef/local-ai-system-one-lab/blob/28eff79b84842da5dc605c804d2375d546f24ad7/README.md",
         "evidenceSha256": "edf1a94071fa1c8920c45097a778b6de27dba3541c9d590199278805da49b852",
         "model": "jev-latest",
-        "checkedAt": "2026-11-21T21:09:27.479Z"
+        "checkedAt": "2026-11-28T22:14:22.098Z"
       },
-      "retryAt": "2026-11-28T21:09:27.479Z"
+      "retryAt": "2026-12-05T22:14:22.098Z"
     },
     "anned799/jev-social": {
       "status": "error",
@@ -4214,7 +4214,7 @@
       "status": "review",
       "discoveredAt": "2026-10-23T14:27:13.049Z",
       "attempts": 6,
-      "stars": 1483,
+      "stars": 1486,
       "checkedAt": "2026-11-27T23:44:39.009Z",
       "lastReview": {
         "repo": "ollaya-dev/ollaya",
@@ -4417,7 +4417,7 @@
       "status": "review",
       "discoveredAt": "2026-10-29T10:25:20.732Z",
       "attempts": 5,
-      "stars": 939,
+      "stars": 940,
       "checkedAt": "2026-11-26T13:09:15.351Z",
       "lastReview": {
         "repo": "valen-team/valen",
@@ -4619,9 +4619,9 @@
     "webmaster-ramos/jev-multilingual-benchmark": {
       "status": "review",
       "discoveredAt": "2026-11-07T19:37:11.192Z",
-      "attempts": 3,
+      "attempts": 4,
       "stars": 0,
-      "checkedAt": "2026-11-21T21:09:27.479Z",
+      "checkedAt": "2026-11-28T22:14:22.098Z",
       "lastReview": {
         "repo": "webmaster-ramos/jev-multilingual-benchmark",
         "status": "review",
@@ -4637,9 +4637,9 @@
         "evidenceUrl": "https://github.com/webmaster-ramos/jev-multilingual-benchmark/blob/ae0ccdcaa7b4f3026debb23331acee1154b3257b/README.md",
         "evidenceSha256": "1ee815ad6a13449a80dbd8d6f707c8853ad14e45d1f2866e93ad55911f39901c",
         "model": "jev-latest",
-        "checkedAt": "2026-11-21T21:09:27.479Z"
+        "checkedAt": "2026-11-28T22:14:22.098Z"
       },
-      "retryAt": "2026-11-28T21:09:27.479Z",
+      "retryAt": "2026-12-05T22:14:22.098Z",
       "reviewFingerprint": "a6455da6501c791b491d935b86a0334e0e1dfdace4b9bc0c1e9ff81e9c83b9d0",
       "modelReviewedAt": "2026-11-14T20:05:07.418Z"
     },
@@ -5076,7 +5076,7 @@
       "status": "review",
       "discoveredAt": "2026-11-27T23:44:39.009Z",
       "attempts": 1,
-      "stars": 582,
+      "stars": 583,
       "checkedAt": "2026-11-27T23:44:39.009Z",
       "lastReview": {
         "repo": "omnijev/flide",
