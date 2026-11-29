@@ -189352,5 +189352,48 @@
         "checkedAt": "2026-11-26T08:24:57.691Z"
       }
     }
+  },
+  {
+    "id": "gh-12-davidpurkiss-jevex",
+    "type": "github",
+    "title": "jevex",
+    "summary": "jevex: TypeSafe Jev ecosystem repository.",
+    "tags": [
+      "jev",
+      "python"
+    ],
+    "category": "sdk",
+    "url": "https://github.com/davidpurkiss/jevex",
+    "sourceMeta": {
+      "repo": "davidpurkiss/jevex",
+      "author": "davidpurkiss",
+      "stars": 1,
+      "forks": 0,
+      "language": "Python",
+      "githubIdentity": {
+        "databaseId": 1396443448,
+        "nodeId": "R_kgDOUzwJOA"
+      },
+      "date": "2026-09-29",
+      "jevAbout": 0.96,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.91,
+      "jevEvidence": {
+        "repo": "davidpurkiss/jevex",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.96,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.91,
+          "category": "sdk"
+        },
+        "sha": "ed35afc349c59d940f509f3456b0525df8445dbd",
+        "evidenceUrl": "https://github.com/davidpurkiss/jevex/blob/ed35afc349c59d940f509f3456b0525df8445dbd/README.md",
+        "evidenceSha256": "4ea2d5481c44d3b338a6f00951b23e2007fb191962766000c54e8c64ff938f6f",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-11-29T20:35:21.949Z"
+      }
+    }
   }
 ]

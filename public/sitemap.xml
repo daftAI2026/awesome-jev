@@ -4339,6 +4339,12 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/davidmclaughlinemail/jev-router" />
   </url>
   <url>
+    <loc>https://awesomejev.cc/projects/davidpurkiss/jevex</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/davidpurkiss/jevex" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/davidpurkiss/jevex" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/davidpurkiss/jevex" />
+  </url>
+  <url>
     <loc>https://awesomejev.cc/projects/davidsnir/jevops</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/davidsnir/jevops" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/davidsnir/jevops" />
@@ -29239,6 +29245,12 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/davidmclaughlinemail/jev-router" />
   </url>
   <url>
+    <loc>https://awesomejev.cc/zh/projects/davidpurkiss/jevex</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/davidpurkiss/jevex" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/davidpurkiss/jevex" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/davidpurkiss/jevex" />
+  </url>
+  <url>
     <loc>https://awesomejev.cc/zh/projects/davidsnir/jevops</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/davidsnir/jevops" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/davidsnir/jevops" />
@@ -54137,6 +54149,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/davidmclaughlinemail/jev-router" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/davidmclaughlinemail/jev-router" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/davidmclaughlinemail/jev-router" />
+  </url>
+  <url>
+    <loc>https://awesomejev.cc/ja/projects/davidpurkiss/jevex</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/davidpurkiss/jevex" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/davidpurkiss/jevex" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/davidpurkiss/jevex" />
   </url>
   <url>
     <loc>https://awesomejev.cc/ja/projects/davidsnir/jevops</loc>
