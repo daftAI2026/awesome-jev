@@ -1,7 +1,7 @@
 {
   "status": "partial",
-  "baselineSha": "ff8bdfd05e8ba7ed7d8634575441b0b6d774228b",
-  "at": "2026-11-28T08:52:53.716Z",
+  "baselineSha": "007d02742e82d1461c3435b041c15191ef18b594",
+  "at": "2026-11-29T08:41:07.307Z",
   "totalProjects": 3422,
   "metadata": {
     "ok": 3274,
@@ -22,7 +22,13 @@
         "alex314618-create/jevrev"
       ]
     },
-    "resolved": []
+    "resolved": [
+      {
+        "from": "ccai40359-wq/jev-triage",
+        "to": "seaninai/jev-triage",
+        "databaseId": 1379937912
+      }
+    ]
   },
   "receipts": [
     {
@@ -767,9 +773,9 @@
     }
   ],
   "lifecycle": {
-    "migrated": 0,
+    "migrated": 1,
     "review": 0,
-    "unavailable": 0,
+    "unavailable": 1,
     "restored": 0,
     "checked": 50
   }
