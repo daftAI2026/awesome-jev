@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "baselineSha": "007d02742e82d1461c3435b041c15191ef18b594",
-  "at": "2026-11-29T08:41:07.307Z",
-  "totalProjects": 3422,
+  "baselineSha": "f21144395139a83cf4ea83bb0b1161b8840567d6",
+  "at": "2026-11-29T21:16:00.789Z",
+  "totalProjects": 3423,
   "metadata": {
     "ok": 3274,
-    "failed": 148,
+    "failed": 149,
     "batches": 70,
     "cost": 70,
-    "other": 3322,
-    "remaining": 148,
-    "attempted": 3422,
+    "other": 3323,
+    "remaining": 149,
+    "attempted": 3423,
     "fresh": 3274,
-    "unavailable": 148,
+    "unavailable": 149,
     "deferredRemaining": 0,
     "top100": {
       "ok": 99,
@@ -22,13 +22,7 @@
         "alex314618-create/jevrev"
       ]
     },
-    "resolved": [
-      {
-        "from": "ccai40359-wq/jev-triage",
-        "to": "seaninai/jev-triage",
-        "databaseId": 1379937912
-      }
-    ]
+    "resolved": []
   },
   "receipts": [
     {
@@ -139,6 +133,11 @@
     {
       "id": "gh-10-alpbahadur-jevrouter",
       "repo": "alpbahadur/jevrouter",
+      "reason": "github-unavailable-repository"
+    },
+    {
+      "id": "gh-11-goodruizhan-pi-jev-control",
+      "repo": "goodruizhan/pi-jev-control",
       "reason": "github-unavailable-repository"
     },
     {
@@ -773,9 +772,9 @@
     }
   ],
   "lifecycle": {
-    "migrated": 1,
+    "migrated": 0,
     "review": 0,
-    "unavailable": 1,
+    "unavailable": 3,
     "restored": 0,
     "checked": 50
   }
