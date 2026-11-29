@@ -7588,5 +7588,20 @@
     "reason": null,
     "originalUrl": "https://x.com/OpenBMB/status/2126214881015890077",
     "aihotUrl": "https://aihot.news/items/pjd2cz329qdqaixomrdo3wtfx"
+  },
+  {
+    "id": "ig0rye0fnhc85takykxzbe9mt",
+    "title": "Qwen-Audio-Jev 发布：用决策头直接输出音频判定结果而非自由文本",
+    "originalTitle": "QwenAudio/Qwen-Audio-Jev",
+    "summary": "QwenAudio 发布 Qwen-Audio-Jev，用专用决策头在单次前向中直接输出概率或评分，无需自回归答案生成。",
+    "sourceName": "通义 QwenAudio：原创语音项目",
+    "publishedAt": "2026-11-29T15:18:00.000Z",
+    "discoveredAt": "2026-11-29T16:44:45.383Z",
+    "category": "ai-models",
+    "score": 57,
+    "selected": false,
+    "reason": null,
+    "originalUrl": "https://github.com/QwenAudio/Qwen-Audio-Jev",
+    "aihotUrl": "https://aihot.news/items/ig0rye0fnhc85takykxzbe9mt"
   }
 ]
