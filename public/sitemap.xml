@@ -2233,6 +2233,12 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/bhavinm/jev-policy-studio" />
   </url>
   <url>
+    <loc>https://awesomejev.cc/projects/bigrh0917/japanese-jev-release</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/bigrh0917/japanese-jev-release" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/bigrh0917/japanese-jev-release" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/bigrh0917/japanese-jev-release" />
+  </url>
+  <url>
     <loc>https://awesomejev.cc/projects/bilaluchiha/vibecheck-mcp</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/bilaluchiha/vibecheck-mcp" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/bilaluchiha/vibecheck-mcp" />
@@ -7435,6 +7441,12 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/haileyok/typesafe-client" />
   </url>
   <url>
+    <loc>https://awesomejev.cc/projects/haku0002/fast-jev-compaction-enhanced</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/haku0002/fast-jev-compaction-enhanced" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/haku0002/fast-jev-compaction-enhanced" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/haku0002/fast-jev-compaction-enhanced" />
+  </url>
+  <url>
     <loc>https://awesomejev.cc/projects/hallelx2/vectorless-engine</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/hallelx2/vectorless-engine" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/hallelx2/vectorless-engine" />
@@ -9215,6 +9227,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/jlt-commons/lev" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/jlt-commons/lev" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/jlt-commons/lev" />
+  </url>
+  <url>
+    <loc>https://awesomejev.cc/projects/jmalfonsi/agent-l</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/jmalfonsi/agent-l" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/jmalfonsi/agent-l" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/jmalfonsi/agent-l" />
   </url>
   <url>
     <loc>https://awesomejev.cc/projects/jmanhype/jev-dspy-lab</loc>
@@ -27127,6 +27145,12 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/bhavinm/jev-policy-studio" />
   </url>
   <url>
+    <loc>https://awesomejev.cc/zh/projects/bigrh0917/japanese-jev-release</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/bigrh0917/japanese-jev-release" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/bigrh0917/japanese-jev-release" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/bigrh0917/japanese-jev-release" />
+  </url>
+  <url>
     <loc>https://awesomejev.cc/zh/projects/bilaluchiha/vibecheck-mcp</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/bilaluchiha/vibecheck-mcp" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/bilaluchiha/vibecheck-mcp" />
@@ -32329,6 +32353,12 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/haileyok/typesafe-client" />
   </url>
   <url>
+    <loc>https://awesomejev.cc/zh/projects/haku0002/fast-jev-compaction-enhanced</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/haku0002/fast-jev-compaction-enhanced" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/haku0002/fast-jev-compaction-enhanced" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/haku0002/fast-jev-compaction-enhanced" />
+  </url>
+  <url>
     <loc>https://awesomejev.cc/zh/projects/hallelx2/vectorless-engine</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/hallelx2/vectorless-engine" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/hallelx2/vectorless-engine" />
@@ -34109,6 +34139,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/jlt-commons/lev" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/jlt-commons/lev" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/jlt-commons/lev" />
+  </url>
+  <url>
+    <loc>https://awesomejev.cc/zh/projects/jmalfonsi/agent-l</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/jmalfonsi/agent-l" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/jmalfonsi/agent-l" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/jmalfonsi/agent-l" />
   </url>
   <url>
     <loc>https://awesomejev.cc/zh/projects/jmanhype/jev-dspy-lab</loc>
@@ -52021,6 +52057,12 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/bhavinm/jev-policy-studio" />
   </url>
   <url>
+    <loc>https://awesomejev.cc/ja/projects/bigrh0917/japanese-jev-release</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/bigrh0917/japanese-jev-release" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/bigrh0917/japanese-jev-release" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/bigrh0917/japanese-jev-release" />
+  </url>
+  <url>
     <loc>https://awesomejev.cc/ja/projects/bilaluchiha/vibecheck-mcp</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/bilaluchiha/vibecheck-mcp" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/bilaluchiha/vibecheck-mcp" />
@@ -57223,6 +57265,12 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/haileyok/typesafe-client" />
   </url>
   <url>
+    <loc>https://awesomejev.cc/ja/projects/haku0002/fast-jev-compaction-enhanced</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/haku0002/fast-jev-compaction-enhanced" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/haku0002/fast-jev-compaction-enhanced" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/haku0002/fast-jev-compaction-enhanced" />
+  </url>
+  <url>
     <loc>https://awesomejev.cc/ja/projects/hallelx2/vectorless-engine</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/hallelx2/vectorless-engine" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/hallelx2/vectorless-engine" />
@@ -59003,6 +59051,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/jlt-commons/lev" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/jlt-commons/lev" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/jlt-commons/lev" />
+  </url>
+  <url>
+    <loc>https://awesomejev.cc/ja/projects/jmalfonsi/agent-l</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/jmalfonsi/agent-l" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/jmalfonsi/agent-l" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/jmalfonsi/agent-l" />
   </url>
   <url>
     <loc>https://awesomejev.cc/ja/projects/jmanhype/jev-dspy-lab</loc>

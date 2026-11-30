@@ -189407,5 +189407,134 @@
         "checkedAt": "2026-11-29T20:35:21.949Z"
       }
     }
+  },
+  {
+    "id": "gh-9-bigrh0917-japanese-jev-release",
+    "type": "github",
+    "title": "japanese-jev-release",
+    "summary": "japanese-jev-release: TypeSafe Jev ecosystem repository.",
+    "tags": [
+      "jev",
+      "python"
+    ],
+    "category": "alternatives",
+    "url": "https://github.com/bigrh0917/japanese-jev-release",
+    "sourceMeta": {
+      "repo": "bigrh0917/japanese-jev-release",
+      "author": "bigrh0917",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "githubIdentity": {
+        "databaseId": 1458813360,
+        "nodeId": "R_kgDOVvO5sA"
+      },
+      "date": "2026-11-15",
+      "jevAbout": 0.96,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.91,
+      "jevEvidence": {
+        "repo": "bigrh0917/japanese-jev-release",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.96,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.91,
+          "category": "alternatives"
+        },
+        "sha": "6af08f983dede33f292832848474c01c70265fa0",
+        "evidenceUrl": "https://github.com/bigrh0917/japanese-jev-release/blob/6af08f983dede33f292832848474c01c70265fa0/README.md",
+        "evidenceSha256": "b560cd79d2799416a4f7711c8e3d4f4488d094a2b586565b403814ee5f2f2597",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-11-30T08:29:04.600Z"
+      }
+    }
+  },
+  {
+    "id": "gh-8-haku0002-fast-jev-compaction-enhanced",
+    "type": "github",
+    "title": "fast-jev-compaction-enhanced",
+    "summary": "fast-jev-compactio-enhanced: windowed scoring, stubs instead of deletes, Haiku judge fallback",
+    "tags": [
+      "jev",
+      "typescript"
+    ],
+    "category": "sdk",
+    "url": "https://github.com/Haku0002/fast-jev-compaction-enhanced",
+    "sourceMeta": {
+      "repo": "Haku0002/fast-jev-compaction-enhanced",
+      "author": "Haku0002",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubIdentity": {
+        "databaseId": 1408594336,
+        "nodeId": "R_kgDOU_VxoA"
+      },
+      "date": "2026-10-07",
+      "jevAbout": 0.96,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.91,
+      "jevEvidence": {
+        "repo": "haku0002/fast-jev-compaction-enhanced",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.96,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.91,
+          "category": "sdk"
+        },
+        "sha": "de99acda8b9e37a31fb5d847dc05b0a047dde34e",
+        "evidenceUrl": "https://github.com/haku0002/fast-jev-compaction-enhanced/blob/de99acda8b9e37a31fb5d847dc05b0a047dde34e/README.md",
+        "evidenceSha256": "d5dda44e4c61970a7ac713d0bb9eb249598f09c2fe01710b2e3923b1ca493425",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-11-30T08:29:04.600Z"
+      }
+    }
+  },
+  {
+    "id": "gh-9-jmalfonsi-agent-l",
+    "type": "github",
+    "title": "AGENT-L",
+    "summary": "AGENT-L: TypeSafe Jev ecosystem repository.",
+    "tags": [
+      "jev",
+      "python"
+    ],
+    "category": "agents",
+    "url": "https://github.com/jmalfonsi/AGENT-L",
+    "sourceMeta": {
+      "repo": "jmalfonsi/AGENT-L",
+      "author": "jmalfonsi",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "githubIdentity": {
+        "databaseId": 1374727777,
+        "nodeId": "R_kgDOUfCuYQ"
+      },
+      "date": "2026-09-17",
+      "jevAbout": 0.94,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.91,
+      "jevEvidence": {
+        "repo": "jmalfonsi/agent-l",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.94,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.91,
+          "category": "agents"
+        },
+        "sha": "ecd2a51f540e106d3afaa5ccde5b673ead2fa7ab",
+        "evidenceUrl": "https://github.com/jmalfonsi/agent-l/blob/ecd2a51f540e106d3afaa5ccde5b673ead2fa7ab/README.md",
+        "evidenceSha256": "40f8ec3a09772cb0d34eb24faa1243e5d7bf44f1da82cf66dd95113509e3dd60",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-11-30T08:29:04.600Z"
+      }
+    }
   }
 ]
