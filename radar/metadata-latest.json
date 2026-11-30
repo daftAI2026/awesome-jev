@@ -1,17 +1,17 @@
 {
   "status": "partial",
-  "baselineSha": "f21144395139a83cf4ea83bb0b1161b8840567d6",
-  "at": "2026-11-29T21:16:00.789Z",
-  "totalProjects": 3423,
+  "baselineSha": "36a3924f55a84d0fe475267e09a2d8c24e7dd01f",
+  "at": "2026-11-30T09:48:50.292Z",
+  "totalProjects": 3426,
   "metadata": {
-    "ok": 3274,
+    "ok": 3277,
     "failed": 149,
     "batches": 70,
     "cost": 70,
-    "other": 3323,
+    "other": 3326,
     "remaining": 149,
-    "attempted": 3423,
-    "fresh": 3274,
+    "attempted": 3426,
+    "fresh": 3277,
     "unavailable": 149,
     "deferredRemaining": 0,
     "top100": {
@@ -22,7 +22,18 @@
         "alex314618-create/jevrev"
       ]
     },
-    "resolved": []
+    "resolved": [
+      {
+        "from": "taomakes/typesafe-go",
+        "to": "tao200967/typesafe-go",
+        "databaseId": 1378943313
+      },
+      {
+        "from": "gambetaclub/claude-mods",
+        "to": "gambetaclub/claude-plugins",
+        "databaseId": 1410463873
+      }
+    ]
   },
   "receipts": [
     {
@@ -772,9 +783,9 @@
     }
   ],
   "lifecycle": {
-    "migrated": 0,
+    "migrated": 2,
     "review": 0,
-    "unavailable": 3,
+    "unavailable": 1,
     "restored": 0,
     "checked": 50
   }
