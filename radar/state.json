@@ -1,9 +1,9 @@
 {
   "version": 2,
   "pages": {
-    "topic:jev fork:false": 9,
+    "topic:jev fork:false": 1,
     "\"typesafe.ai\" in:readme fork:false": 1,
-    "\"Jev\" \"System One\" in:readme fork:false": 7,
+    "\"Jev\" \"System One\" in:readme fork:false": 8,
     "topic:typesafe-ai fork:false": 5,
     "\"@typesafe-ai/sdk\" in:readme fork:false": 5,
     "\"TypeSafe\" \"Jev\" fork:false": 3,
@@ -195,7 +195,7 @@
         "checkedAt": "2026-11-20T20:24:55.280Z"
       },
       "retryAt": "2026-11-27T20:24:55.280Z",
-      "stars": 984,
+      "stars": 985,
       "reviewFingerprint": "aab969d4d4b6791ee460554fc1c9974403e40ea159786361a8f4f49d0a6d9a05",
       "modelReviewedAt": "2026-11-20T20:24:55.280Z"
     },
@@ -326,7 +326,7 @@
       "attempts": 8,
       "checkedAt": "2026-11-10T07:23:12.148Z",
       "retryAt": "2026-11-17T07:23:12.148Z",
-      "stars": 379
+      "stars": 380
     },
     "muratcanberber/jev-thefishgame": {
       "status": "review",
@@ -3250,7 +3250,7 @@
         "checkedAt": "2026-11-19T07:29:39.071Z"
       },
       "retryAt": "2026-11-26T07:29:39.071Z",
-      "stars": 12467
+      "stars": 12498
     },
     "k3ntaw/orchestrator": {
       "status": "review",
@@ -5624,7 +5624,7 @@
         "checkedAt": "2026-11-17T20:58:28.739Z"
       },
       "retryAt": "2026-11-24T20:58:28.739Z",
-      "stars": 119,
+      "stars": 120,
       "reviewFingerprint": "4aed64746d546447a32dbb18ef0642b378cebec5a3b0126af7e11b7ca840f5a2",
       "modelReviewedAt": "2026-11-17T20:58:28.739Z"
     },
@@ -15703,7 +15703,7 @@
       "status": "review",
       "discoveredAt": "2026-09-22T04:56:17.783Z",
       "attempts": 6,
-      "stars": 104,
+      "stars": 105,
       "checkedAt": "2026-11-09T22:24:37.538Z",
       "lastReview": {
         "repo": "timrogers/formanator",
@@ -16926,7 +16926,7 @@
     "vercel/ai": {
       "status": "review",
       "discoveredAt": "2026-09-22T04:56:17.783Z",
-      "attempts": 6,
+      "attempts": 7,
       "codeHints": [
         {
           "query": "\"api.typesafe.ai\" in:file",
@@ -16941,47 +16941,49 @@
           "path": "content/providers/01-ai-sdk-providers/105-typesafe-ai.mdx"
         }
       ],
-      "checkedAt": "2026-11-09T22:24:37.538Z",
+      "checkedAt": "2026-12-01T02:13:19.870Z",
       "lastReview": {
         "repo": "vercel/ai",
         "status": "review",
         "score": {
-          "jevAbout": 0.82,
+          "jevAbout": 0.85,
           "jevKeep": "keep",
-          "jevKeepConfidence": 0.53,
+          "jevKeepConfidence": 0.5,
           "category": "sdk",
           "needsReview": true,
           "conflictingEvidence": false
         },
-        "sha": "88b95757c170b03d7ce6014e6b94d7b27d9b902c",
-        "evidenceUrl": "https://github.com/vercel/ai/blob/88b95757c170b03d7ce6014e6b94d7b27d9b902c/README.md",
-        "evidenceSha256": "fbcf6535add07dac430e1f591779de6b40261a71e58d4442d1fb4f86581b9d11",
+        "sha": "8c871462b95f831a5ac79e86affc8fbdaef2df53",
+        "evidenceUrl": "https://github.com/vercel/ai/blob/8c871462b95f831a5ac79e86affc8fbdaef2df53/README.md",
+        "evidenceSha256": "a828ed4510432b0bebd483372f13dd67a0d943602c0735d3700481bb4f7e570c",
         "evidenceLinks": [
           {
-            "url": "https://github.com/vercel/ai/blob/88b95757c170b03d7ce6014e6b94d7b27d9b902c/packages/typesafe-ai/README.md",
+            "url": "https://github.com/vercel/ai/blob/8c871462b95f831a5ac79e86affc8fbdaef2df53/packages/typesafe-ai/README.md",
             "path": "packages/typesafe-ai/README.md",
             "sha256": "61405769267a6c62fa2296e0eb4ca77090f96f06de0d3ba865785c5febaaf36b"
           },
           {
-            "url": "https://github.com/vercel/ai/blob/88b95757c170b03d7ce6014e6b94d7b27d9b902c/packages/typesafe-ai/src/typesafe-ai-provider.ts",
+            "url": "https://github.com/vercel/ai/blob/8c871462b95f831a5ac79e86affc8fbdaef2df53/packages/typesafe-ai/src/typesafe-ai-provider.ts",
             "path": "packages/typesafe-ai/src/typesafe-ai-provider.ts",
             "sha256": "e62932cc4ac61923da74e288a6f1126ec766ae0e586c65d05c91c5d34eccff6e"
           },
           {
-            "url": "https://github.com/vercel/ai/blob/88b95757c170b03d7ce6014e6b94d7b27d9b902c/content/providers/01-ai-sdk-providers/105-typesafe-ai.mdx",
+            "url": "https://github.com/vercel/ai/blob/8c871462b95f831a5ac79e86affc8fbdaef2df53/content/providers/01-ai-sdk-providers/105-typesafe-ai.mdx",
             "path": "content/providers/01-ai-sdk-providers/105-typesafe-ai.mdx",
-            "sha256": "d364720de4db7fba0b2cecff71fdfb4eec0d3b75905df7b091ddf3eabf878a2b"
+            "sha256": "3a95d38fdf155bad664afd5b80d65c5d9692392f3424962cd9d3b2cda37efe6a"
           }
         ],
         "model": "jev-latest",
-        "checkedAt": "2026-11-09T22:24:37.538Z"
+        "checkedAt": "2026-12-01T02:13:19.870Z"
       },
-      "retryAt": "2026-11-16T22:24:37.538Z"
+      "retryAt": "2026-12-08T02:13:19.870Z",
+      "reviewFingerprint": "0930a950b3ac457af240e3925a090da4d40e350f1acf01fc4381df69649b6f45",
+      "modelReviewedAt": "2026-12-01T02:13:19.870Z"
     },
     "virattt/ai-hedge-fund": {
       "status": "review",
       "discoveredAt": "2026-09-22T04:56:17.783Z",
-      "attempts": 6,
+      "attempts": 7,
       "codeHints": [
         {
           "query": "\"api.typesafe.ai\" in:file",
@@ -16996,14 +16998,14 @@
           "path": "hedge_fund/llm/registry.py"
         }
       ],
-      "checkedAt": "2026-11-09T22:24:37.538Z",
+      "checkedAt": "2026-12-01T02:13:19.870Z",
       "lastReview": {
         "repo": "virattt/ai-hedge-fund",
         "status": "review",
         "score": {
           "jevAbout": 0.93,
           "jevKeep": "review",
-          "jevKeepConfidence": 0.31,
+          "jevKeepConfidence": 0.35,
           "category": "applications",
           "needsReview": true,
           "conflictingEvidence": false
@@ -17029,9 +17031,11 @@
           }
         ],
         "model": "jev-latest",
-        "checkedAt": "2026-11-09T22:24:37.538Z"
+        "checkedAt": "2026-12-01T02:13:19.870Z"
       },
-      "retryAt": "2026-11-16T22:24:37.538Z"
+      "retryAt": "2026-12-08T02:13:19.870Z",
+      "reviewFingerprint": "faba600157b7345525e4f038cad250833c2eecf2db54114e63a6e88e53f95097",
+      "modelReviewedAt": "2026-12-01T02:13:19.870Z"
     },
     "davila7/claude-code-templates": {
       "status": "review",
@@ -17153,7 +17157,7 @@
     "volcengine/openviking": {
       "status": "review",
       "discoveredAt": "2026-09-22T04:56:17.783Z",
-      "attempts": 6,
+      "attempts": 7,
       "codeHints": [
         {
           "query": "\"api.typesafe.ai\" in:file",
@@ -17168,35 +17172,35 @@
           "path": "docs/en/configuration/01-server.md"
         }
       ],
-      "checkedAt": "2026-11-09T22:24:37.538Z",
+      "checkedAt": "2026-12-01T02:13:19.870Z",
       "lastReview": {
         "repo": "volcengine/openviking",
         "status": "review",
         "reason": "instruction-like-evidence",
-        "sha": "36354fa6ecd0bcbb7b5857154a2b49e290db8830",
-        "evidenceUrl": "https://github.com/volcengine/openviking/blob/36354fa6ecd0bcbb7b5857154a2b49e290db8830/README.md",
-        "evidenceSha256": "11160b6cc47f7895a3538a1f620fae76e351697ac6a36743a114378a1baba933",
+        "sha": "af5978f136f4ab789cd59dea19c7bea635a33561",
+        "evidenceUrl": "https://github.com/volcengine/openviking/blob/af5978f136f4ab789cd59dea19c7bea635a33561/README.md",
+        "evidenceSha256": "0f0d8b386e6413a07777d194e7f83d100c1467f306b95b35ec0fcef0d05c1bb5",
         "evidenceLinks": [
           {
-            "url": "https://github.com/volcengine/openviking/blob/36354fa6ecd0bcbb7b5857154a2b49e290db8830/openviking/models/rerank/jev_rerank.py",
+            "url": "https://github.com/volcengine/openviking/blob/af5978f136f4ab789cd59dea19c7bea635a33561/openviking/models/rerank/jev_rerank.py",
             "path": "openviking/models/rerank/jev_rerank.py",
-            "sha256": "c740f836797128e949218ac4dbe1c44d32067a1dfc7efa8ec0bc689232d1a41e"
+            "sha256": "bf38d0e055e8fd04fe6794cbcf7ba757f3a736dbf7d2e598f13b8941c5f1e2f9"
           },
           {
-            "url": "https://github.com/volcengine/openviking/blob/36354fa6ecd0bcbb7b5857154a2b49e290db8830/docs/zh/configuration/01-server.md",
+            "url": "https://github.com/volcengine/openviking/blob/af5978f136f4ab789cd59dea19c7bea635a33561/docs/zh/configuration/01-server.md",
             "path": "docs/zh/configuration/01-server.md",
-            "sha256": "872c753541f3167155f1407cbad61bbc571bcd90e044025e5e8f6def4b521531"
+            "sha256": "b2e7d36f458bc2228a731c472ae7157468453a07053a51c24884b48771873010"
           },
           {
-            "url": "https://github.com/volcengine/openviking/blob/36354fa6ecd0bcbb7b5857154a2b49e290db8830/docs/en/configuration/01-server.md",
+            "url": "https://github.com/volcengine/openviking/blob/af5978f136f4ab789cd59dea19c7bea635a33561/docs/en/configuration/01-server.md",
             "path": "docs/en/configuration/01-server.md",
-            "sha256": "632af24f5bc42302e3fbf24bcbe16c6ddcc09def5eb933e8daadaf855ebe1e86"
+            "sha256": "782910c72fd4c6bf59b7db032de849187d09f231e12c8f711f9685a4520597e8"
           }
         ],
         "model": "jev-latest",
-        "checkedAt": "2026-11-09T22:24:37.538Z"
+        "checkedAt": "2026-12-01T02:13:19.870Z"
       },
-      "retryAt": "2026-11-16T22:24:37.538Z"
+      "retryAt": "2026-12-08T02:13:19.870Z"
     },
     "sickn33/agentic-awesome-skills": {
       "status": "review",
@@ -18177,7 +18181,7 @@
     "vectorize-io/hindsight": {
       "status": "review",
       "discoveredAt": "2026-09-22T04:56:17.783Z",
-      "attempts": 6,
+      "attempts": 7,
       "codeHints": [
         {
           "query": "\"api.typesafe.ai\" in:file",
@@ -18192,25 +18196,25 @@
           "path": "skills/hindsight-docs/references/developer/configuration.md"
         }
       ],
-      "checkedAt": "2026-11-09T22:24:37.538Z",
+      "checkedAt": "2026-12-01T02:13:19.870Z",
       "lastReview": {
         "repo": "vectorize-io/hindsight",
         "status": "review",
         "reason": "github-incomplete-integration-evidence",
-        "sha": "58e8ccf119a60028cad7b4407c4c25a8313d7096",
-        "evidenceUrl": "https://github.com/vectorize-io/hindsight/blob/58e8ccf119a60028cad7b4407c4c25a8313d7096/README.md",
-        "evidenceSha256": "55c1e0db324fa68da5ab6f0a1b369531cf4154a1451e2ef4db9ffe2d5c085158",
+        "sha": "2b59d116d3905182fe575d5ec9aaa2fbf216a520",
+        "evidenceUrl": "https://github.com/vectorize-io/hindsight/blob/2b59d116d3905182fe575d5ec9aaa2fbf216a520/README.md",
+        "evidenceSha256": "679a79fe94cf1a966da9deec12c67b07308d4753253c5a25bc4494e8eb7b8e36",
         "evidenceLinks": [
           {
-            "url": "https://github.com/vectorize-io/hindsight/blob/58e8ccf119a60028cad7b4407c4c25a8313d7096/hindsight-embed/hindsight_embed/env.example",
+            "url": "https://github.com/vectorize-io/hindsight/blob/2b59d116d3905182fe575d5ec9aaa2fbf216a520/hindsight-embed/hindsight_embed/env.example",
             "path": "hindsight-embed/hindsight_embed/env.example",
-            "sha256": "8cbad90e4e8ca36a982f95aaa743014eaa489732386df800fa9b7a3f951eca57"
+            "sha256": "772b596fb383d8e77fa58bdfddd2d83d7560a486beadfaf91bf29e5665daf628"
           }
         ],
         "model": "jev-latest",
-        "checkedAt": "2026-11-09T22:24:37.538Z"
+        "checkedAt": "2026-12-01T02:13:19.870Z"
       },
-      "retryAt": "2026-11-16T22:24:37.538Z"
+      "retryAt": "2026-12-08T02:13:19.870Z"
     },
     "kunchenguid/firstmate": {
       "status": "review",
@@ -19113,7 +19117,7 @@
     "vizuh/sabi": {
       "status": "review",
       "discoveredAt": "2026-09-22T04:56:17.783Z",
-      "attempts": 6,
+      "attempts": 7,
       "codeHints": [
         {
           "query": "\"api.typesafe.ai\" in:file",
@@ -19124,14 +19128,14 @@
           "path": "README.zh-CN.md"
         }
       ],
-      "checkedAt": "2026-11-09T22:24:37.538Z",
+      "checkedAt": "2026-12-01T02:13:19.870Z",
       "lastReview": {
         "repo": "vizuh/sabi",
         "status": "review",
         "score": {
-          "jevAbout": 0.23,
+          "jevAbout": 0.22,
           "jevKeep": "drop",
-          "jevKeepConfidence": 0.2,
+          "jevKeepConfidence": 0.26,
           "category": "agents",
           "needsReview": true,
           "conflictingEvidence": true
@@ -19152,9 +19156,11 @@
           }
         ],
         "model": "jev-latest",
-        "checkedAt": "2026-11-09T22:24:37.538Z"
+        "checkedAt": "2026-12-01T02:13:19.870Z"
       },
-      "retryAt": "2026-11-16T22:24:37.538Z"
+      "retryAt": "2026-12-08T02:13:19.870Z",
+      "reviewFingerprint": "599051d2ac418e0b14659855de26b0ddd9d4ff0cc7075f79bf2d70160d35fd09",
+      "modelReviewedAt": "2026-12-01T02:13:19.870Z"
     },
     "maplezzk/pi-extensions": {
       "status": "review",
@@ -19649,21 +19655,21 @@
     "waynegault/oilwatch": {
       "status": "review",
       "discoveredAt": "2026-09-22T04:56:17.783Z",
-      "attempts": 6,
+      "attempts": 7,
       "codeHints": [
         {
           "query": "\"api.typesafe.ai\" in:file",
           "path": "oilwatch/quote_judge.py"
         }
       ],
-      "checkedAt": "2026-11-09T22:24:37.538Z",
+      "checkedAt": "2026-12-01T02:13:19.870Z",
       "lastReview": {
         "repo": "waynegault/oilwatch",
         "status": "review",
         "score": {
-          "jevAbout": 0.19,
+          "jevAbout": 0.17,
           "jevKeep": "drop",
-          "jevKeepConfidence": 0.48,
+          "jevKeepConfidence": 0.46,
           "category": "applications",
           "needsReview": true,
           "conflictingEvidence": true
@@ -19679,9 +19685,11 @@
           }
         ],
         "model": "jev-latest",
-        "checkedAt": "2026-11-09T22:24:37.538Z"
+        "checkedAt": "2026-12-01T02:13:19.870Z"
       },
-      "retryAt": "2026-11-16T22:24:37.538Z"
+      "retryAt": "2026-12-08T02:13:19.870Z",
+      "reviewFingerprint": "85398201273c9b09a3f3f9499d4a2929393fbca6cac7a09b42aa290d47b04ce9",
+      "modelReviewedAt": "2026-12-01T02:13:19.870Z"
     },
     "matt-riley/pi-extensions": {
       "status": "review",
@@ -21466,21 +21474,21 @@
     "up1/demo-jev-bug-serverity-assignment": {
       "status": "review",
       "discoveredAt": "2026-09-22T04:56:17.783Z",
-      "attempts": 6,
+      "attempts": 7,
       "codeHints": [
         {
           "query": "\"@typesafe-ai/sdk\" in:file",
           "path": "src/bug.js"
         }
       ],
-      "checkedAt": "2026-11-09T22:24:37.538Z",
+      "checkedAt": "2026-12-01T02:13:19.870Z",
       "lastReview": {
         "repo": "up1/demo-jev-bug-serverity-assignment",
         "status": "review",
         "score": {
-          "jevAbout": 0.93,
+          "jevAbout": 0.94,
           "jevKeep": "keep",
-          "jevKeepConfidence": 0.67,
+          "jevKeepConfidence": 0.68,
           "category": "agents"
         },
         "sha": "385f07e53778d5146dbe3cb47c52982f5ab7fd12",
@@ -21494,9 +21502,11 @@
           }
         ],
         "model": "jev-latest",
-        "checkedAt": "2026-11-09T22:24:37.538Z"
+        "checkedAt": "2026-12-01T02:13:19.870Z"
       },
-      "retryAt": "2026-11-16T22:24:37.538Z"
+      "retryAt": "2026-12-08T02:13:19.870Z",
+      "reviewFingerprint": "79a87c1c3ca4f9e4254d5e7cd7a636669df302110d2600cd0b810989b93cec49",
+      "modelReviewedAt": "2026-12-01T02:13:19.870Z"
     },
     "workglow-dev/libs": {
       "status": "review",
@@ -22168,7 +22178,7 @@
     "voidrco/voidr-app": {
       "status": "review",
       "discoveredAt": "2026-09-22T04:56:17.783Z",
-      "attempts": 6,
+      "attempts": 7,
       "codeHints": [
         {
           "query": "\"@typesafe-ai/sdk\" in:file",
@@ -22179,35 +22189,37 @@
           "path": "desktop/tsup.config.ts"
         }
       ],
-      "checkedAt": "2026-11-09T22:24:37.538Z",
+      "checkedAt": "2026-12-01T02:13:19.870Z",
       "lastReview": {
         "repo": "voidrco/voidr-app",
         "status": "review",
         "score": {
-          "jevAbout": 0.85,
+          "jevAbout": 0.86,
           "jevKeep": "keep",
-          "jevKeepConfidence": 0.64,
+          "jevKeepConfidence": 0.68,
           "category": "applications"
         },
-        "sha": "8fcf6d08cfdd2d015ec2202a9b16467fab39580c",
-        "evidenceUrl": "https://github.com/voidrco/voidr-app/blob/8fcf6d08cfdd2d015ec2202a9b16467fab39580c/README.md",
+        "sha": "4e0c02975c3364e21a6eecb472a00c2cf6c2ed1b",
+        "evidenceUrl": "https://github.com/voidrco/voidr-app/blob/4e0c02975c3364e21a6eecb472a00c2cf6c2ed1b/README.md",
         "evidenceSha256": "d791ddb19a2092ae7442750a25946abce166eedea510d10496e9cdd16c8d8fe6",
         "evidenceLinks": [
           {
-            "url": "https://github.com/voidrco/voidr-app/blob/8fcf6d08cfdd2d015ec2202a9b16467fab39580c/packages/loops-engine/package.json",
+            "url": "https://github.com/voidrco/voidr-app/blob/4e0c02975c3364e21a6eecb472a00c2cf6c2ed1b/packages/loops-engine/package.json",
             "path": "packages/loops-engine/package.json",
             "sha256": "eff6a9d67c45600ca31078717ba014ea3c3d19ec7330cdc1b6ee8f5068712a61"
           },
           {
-            "url": "https://github.com/voidrco/voidr-app/blob/8fcf6d08cfdd2d015ec2202a9b16467fab39580c/desktop/tsup.config.ts",
+            "url": "https://github.com/voidrco/voidr-app/blob/4e0c02975c3364e21a6eecb472a00c2cf6c2ed1b/desktop/tsup.config.ts",
             "path": "desktop/tsup.config.ts",
             "sha256": "8d184cb94987cd4ca9bfd597d9d3f786fda6bc794a7b3bd7870f586cc5c3557c"
           }
         ],
         "model": "jev-latest",
-        "checkedAt": "2026-11-09T22:24:37.538Z"
+        "checkedAt": "2026-12-01T02:13:19.870Z"
       },
-      "retryAt": "2026-11-16T22:24:37.538Z"
+      "retryAt": "2026-12-08T02:13:19.870Z",
+      "reviewFingerprint": "f30c6a166c22a9f8e3e793fe040fd1f06024fb7a1720aeb36f0b7c6721b69f90",
+      "modelReviewedAt": "2026-12-01T02:13:19.870Z"
     },
     "akollegger/zebra-space": {
       "status": "review",
@@ -22675,7 +22687,7 @@
           "path": "benchmarks/decisions-calibration/pairlevel_run.py"
         }
       ],
-      "stars": 22251,
+      "stars": 22995,
       "checkedAt": "2026-11-14T18:07:52.067Z",
       "lastReview": {
         "repo": "xerj-org/xerj",
@@ -26056,7 +26068,7 @@
       "attempts": 8,
       "checkedAt": "2026-11-17T20:58:28.739Z",
       "retryAt": "2026-11-24T20:58:28.739Z",
-      "stars": 4
+      "stars": 5
     },
     "zhangzhangco/dsh-tier-router": {
       "status": "review",
@@ -27086,7 +27098,7 @@
       "attempts": 8,
       "checkedAt": "2026-11-17T20:58:28.739Z",
       "retryAt": "2026-11-24T20:58:28.739Z",
-      "stars": 35
+      "stars": 34
     },
     "jijaraba/jijaraba": {
       "status": "review",
@@ -27878,14 +27890,14 @@
     "vidux/iso-jevdit": {
       "status": "review",
       "discoveredAt": "2026-09-22T16:57:22.408Z",
-      "attempts": 6,
+      "attempts": 7,
       "codeHints": [
         {
           "query": "\"jev-latest\" in:file",
           "path": "README.md"
         }
       ],
-      "checkedAt": "2026-11-09T22:24:37.538Z",
+      "checkedAt": "2026-12-01T02:13:19.870Z",
       "lastReview": {
         "repo": "vidux/iso-jevdit",
         "status": "review",
@@ -27901,9 +27913,9 @@
           }
         ],
         "model": "jev-latest",
-        "checkedAt": "2026-11-09T22:24:37.538Z"
+        "checkedAt": "2026-12-01T02:13:19.870Z"
       },
-      "retryAt": "2026-11-16T22:24:37.538Z",
+      "retryAt": "2026-12-08T02:13:19.870Z",
       "stars": 0
     },
     "riz007/jev-screen": {
@@ -68044,7 +68056,7 @@
       "status": "review",
       "discoveredAt": "2026-10-15T21:26:03.915Z",
       "attempts": 5,
-      "stars": 86,
+      "stars": 87,
       "checkedAt": "2026-11-20T20:24:55.280Z",
       "lastReview": {
         "repo": "oqura-ai/optim-jev",
@@ -68296,7 +68308,7 @@
       "status": "error",
       "discoveredAt": "2026-10-15T21:26:03.915Z",
       "attempts": 6,
-      "stars": 9881,
+      "stars": 10053,
       "checkedAt": "2026-11-10T07:23:12.148Z",
       "retryAt": "2026-11-17T07:23:12.148Z"
     },
@@ -76635,7 +76647,7 @@
       "status": "review",
       "discoveredAt": "2026-10-16T11:28:30.308Z",
       "attempts": 4,
-      "stars": 262,
+      "stars": 263,
       "checkedAt": "2026-11-09T22:24:37.538Z",
       "lastReview": {
         "repo": "sheltercosmo/jev4pg",
@@ -94122,7 +94134,7 @@
       "status": "review",
       "discoveredAt": "2026-10-25T20:53:55.506Z",
       "attempts": 3,
-      "stars": 0,
+      "stars": 1,
       "checkedAt": "2026-11-10T07:23:12.148Z",
       "lastReview": {
         "repo": "swastikbhat-lab/prompt-studio",
@@ -94650,7 +94662,7 @@
       "status": "review",
       "discoveredAt": "2026-11-10T19:46:41.581Z",
       "attempts": 1,
-      "stars": 1115,
+      "stars": 1116,
       "checkedAt": "2026-11-10T19:46:41.581Z",
       "lastReview": {
         "repo": "momozi1996/momo-code",
@@ -99256,7 +99268,7 @@
       "status": "error",
       "discoveredAt": "2026-11-13T18:34:49.934Z",
       "attempts": 1,
-      "stars": 0,
+      "stars": 1,
       "checkedAt": "2026-11-17T20:58:28.739Z",
       "retryAt": "2026-11-18T20:58:28.739Z"
     },
@@ -103176,7 +103188,7 @@
       "status": "review",
       "discoveredAt": "2026-11-13T19:46:04.048Z",
       "attempts": 1,
-      "stars": 94,
+      "stars": 110,
       "checkedAt": "2026-11-17T20:58:28.739Z",
       "lastReview": {
         "repo": "crokily/pi-durable-bot",
@@ -111127,7 +111139,7 @@
       "status": "review",
       "discoveredAt": "2026-11-14T06:28:29.913Z",
       "attempts": 1,
-      "stars": 141,
+      "stars": 147,
       "checkedAt": "2026-11-19T20:40:42.538Z",
       "lastReview": {
         "repo": "delexw/motion-graphics-agent",
@@ -123982,7 +123994,7 @@
       "status": "review",
       "discoveredAt": "2026-11-14T22:28:00.367Z",
       "attempts": 1,
-      "stars": 486,
+      "stars": 495,
       "checkedAt": "2026-11-21T07:13:41.471Z",
       "lastReview": {
         "repo": "higress-group/hiroute",
@@ -126515,7 +126527,7 @@
       "status": "review",
       "discoveredAt": "2026-11-15T06:37:47.704Z",
       "attempts": 1,
-      "stars": 15,
+      "stars": 20,
       "checkedAt": "2026-11-26T08:24:57.691Z",
       "lastReview": {
         "repo": "artguru-tech-team/factory-oss",
@@ -130485,16 +130497,49 @@
       "modelReviewedAt": "2026-11-29T20:35:21.949Z"
     },
     "zhyph/claude-starter": {
-      "status": "pending",
+      "status": "review",
       "discoveredAt": "2026-11-16T22:08:03.572Z",
-      "attempts": 0,
-      "stars": 0
+      "attempts": 1,
+      "stars": 0,
+      "checkedAt": "2026-12-01T02:13:19.870Z",
+      "lastReview": {
+        "repo": "zhyph/claude-starter",
+        "status": "review",
+        "reason": "insufficient-provider-context",
+        "sha": "8bbd712d8ef559734bc4e8a366999c83374cc28d",
+        "evidenceUrl": "https://github.com/zhyph/claude-starter/blob/8bbd712d8ef559734bc4e8a366999c83374cc28d/README.md",
+        "evidenceSha256": "d93147eca3dd5d9ec1f56afa7a0e1f2a968506f339b8fc2eb8ca18fc265563b4",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-01T02:13:19.870Z"
+      },
+      "retryAt": "2026-12-08T02:13:19.870Z"
     },
     "tohtana/jev-gpu-tests": {
-      "status": "pending",
+      "status": "review",
       "discoveredAt": "2026-11-16T22:08:03.572Z",
-      "attempts": 0,
-      "stars": 0
+      "attempts": 1,
+      "stars": 0,
+      "checkedAt": "2026-12-01T02:13:19.870Z",
+      "lastReview": {
+        "repo": "tohtana/jev-gpu-tests",
+        "status": "review",
+        "score": {
+          "jevAbout": 0.95,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.88,
+          "category": "sdk"
+        },
+        "sha": "ede62f220af380060f316af45c3579f33abb001a",
+        "evidenceUrl": "https://github.com/tohtana/jev-gpu-tests/blob/ede62f220af380060f316af45c3579f33abb001a/README.md",
+        "evidenceSha256": "dd2074684d9a936ae09e0a18046bffe4811c9c5ddce84d694659e2c0f9ace993",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-01T02:13:19.870Z"
+      },
+      "retryAt": "2026-12-08T02:13:19.870Z",
+      "reviewFingerprint": "2e0beb0e981c17c1e749c8ba2aaa7e38fc21c0e7db0be20155e956ac04eb89f7",
+      "modelReviewedAt": "2026-12-01T02:13:19.870Z"
     },
     "printaga/hermes-coach": {
       "status": "review",
@@ -130525,10 +130570,30 @@
       "modelReviewedAt": "2026-11-29T20:35:21.949Z"
     },
     "torricofranco/ops-engine": {
-      "status": "pending",
+      "status": "review",
       "discoveredAt": "2026-11-16T22:08:03.572Z",
-      "attempts": 0,
-      "stars": 0
+      "attempts": 1,
+      "stars": 0,
+      "checkedAt": "2026-12-01T02:13:19.870Z",
+      "lastReview": {
+        "repo": "torricofranco/ops-engine",
+        "status": "review",
+        "score": {
+          "jevAbout": 0.87,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.09,
+          "category": "agents"
+        },
+        "sha": "bd90b4a912301fa7d477503a6dc282cb0cbec451",
+        "evidenceUrl": "https://github.com/torricofranco/ops-engine/blob/bd90b4a912301fa7d477503a6dc282cb0cbec451/README.md",
+        "evidenceSha256": "18efec960154cf501cf9cde17805894b8b0fda9e97ca2b1f458ed78d012a5240",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-01T02:13:19.870Z"
+      },
+      "retryAt": "2026-12-08T02:13:19.870Z",
+      "reviewFingerprint": "7c95398294f9d49216e943429ced8a6d77d388271864f6b8e88b32df485e18d9",
+      "modelReviewedAt": "2026-12-01T02:13:19.870Z"
     },
     "nefelim584/jev_judge": {
       "status": "error",
@@ -130631,16 +130696,49 @@
       "retryAt": "2026-11-30T07:31:52.555Z"
     },
     "rrharvey/console-hub": {
-      "status": "pending",
+      "status": "review",
       "discoveredAt": "2026-11-16T22:08:03.572Z",
-      "attempts": 0,
-      "stars": 0
+      "attempts": 1,
+      "stars": 0,
+      "checkedAt": "2026-12-01T02:13:19.870Z",
+      "lastReview": {
+        "repo": "rrharvey/console-hub",
+        "status": "review",
+        "reason": "insufficient-provider-context",
+        "sha": "28e1577abf37fba1451f3fe7df0c3c2aa268aaf6",
+        "evidenceUrl": "https://github.com/rrharvey/console-hub/blob/28e1577abf37fba1451f3fe7df0c3c2aa268aaf6/README.md",
+        "evidenceSha256": "26e46d2ff4951bbe53f252f3d4c01f510c5d60e7ac3900ae84717b588c7fc8c7",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-01T02:13:19.870Z"
+      },
+      "retryAt": "2026-12-08T02:13:19.870Z"
     },
     "yamadashy/slack-emoji-suggest": {
-      "status": "pending",
+      "status": "review",
       "discoveredAt": "2026-11-16T22:08:03.572Z",
-      "attempts": 0,
-      "stars": 0
+      "attempts": 1,
+      "stars": 0,
+      "checkedAt": "2026-12-01T02:13:19.870Z",
+      "lastReview": {
+        "repo": "yamadashy/slack-emoji-suggest",
+        "status": "review",
+        "score": {
+          "jevAbout": 0.9,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.53,
+          "category": "applications"
+        },
+        "sha": "6185d2e2f1dd813a974c032e1ab95c04b6f7af35",
+        "evidenceUrl": "https://github.com/yamadashy/slack-emoji-suggest/blob/6185d2e2f1dd813a974c032e1ab95c04b6f7af35/README.md",
+        "evidenceSha256": "dde197012151f578311d4a586277b1e7f7707d724f33c4b312462e9dc2de91a9",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-01T02:13:19.870Z"
+      },
+      "retryAt": "2026-12-08T02:13:19.870Z",
+      "reviewFingerprint": "44996ee0d56551ad34a1e9c35ad8d9d01bec91be33abee22e66abc0f924ee098",
+      "modelReviewedAt": "2026-12-01T02:13:19.870Z"
     },
     "samber/awesome-ai-native": {
       "status": "review",
@@ -130917,10 +131015,32 @@
       "retryAt": "2026-12-07T08:29:04.600Z"
     },
     "vincenzofiore/rootology": {
-      "status": "pending",
+      "status": "review",
       "discoveredAt": "2026-11-16T22:08:03.572Z",
-      "attempts": 0,
-      "stars": 0
+      "attempts": 1,
+      "stars": 0,
+      "checkedAt": "2026-12-01T02:13:19.870Z",
+      "lastReview": {
+        "repo": "vincenzofiore/rootology",
+        "status": "review",
+        "score": {
+          "jevAbout": 0.9,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.42,
+          "category": "research",
+          "needsReview": true,
+          "conflictingEvidence": false
+        },
+        "sha": "e6eb52adb66b17f55abfcd2464e0d4adf548f855",
+        "evidenceUrl": "https://github.com/vincenzofiore/rootology/blob/e6eb52adb66b17f55abfcd2464e0d4adf548f855/README.md",
+        "evidenceSha256": "da0dea2cf665f1d24e40bb8d013d51e4eeccebef099cbd5d9bd5bcb4c8a37142",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-01T02:13:19.870Z"
+      },
+      "retryAt": "2026-12-08T02:13:19.870Z",
+      "reviewFingerprint": "f903553251c6ccec3be511f9229fffa1aeab0f11aa3c4dd2def4212f3207e6d6",
+      "modelReviewedAt": "2026-12-01T02:13:19.870Z"
     },
     "rodrigodosanjosoliveira/pipeline-ai": {
       "status": "review",
@@ -131074,10 +131194,23 @@
       "modelReviewedAt": "2026-11-30T08:29:04.600Z"
     },
     "roger-chris/medjev": {
-      "status": "pending",
+      "status": "review",
       "discoveredAt": "2026-11-16T22:08:03.572Z",
-      "attempts": 0,
-      "stars": 0
+      "attempts": 1,
+      "stars": 0,
+      "checkedAt": "2026-12-01T02:13:19.870Z",
+      "lastReview": {
+        "repo": "roger-chris/medjev",
+        "status": "review",
+        "reason": "insufficient-provider-context",
+        "sha": "ba4caeb85e93f24d873fb23571a078ac074275dc",
+        "evidenceUrl": "https://github.com/roger-chris/medjev/blob/ba4caeb85e93f24d873fb23571a078ac074275dc/README.md",
+        "evidenceSha256": "d6e0bc5a22a93fb679b3f0c0793fcfebcef8d05b6e714dd17fa421cabc391a5f",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-01T02:13:19.870Z"
+      },
+      "retryAt": "2026-12-08T02:13:19.870Z"
     },
     "mohamed-ahmed-abo-el-enen/agentic_utils": {
       "status": "review",
@@ -131099,10 +131232,23 @@
       "retryAt": "2026-12-07T08:29:04.600Z"
     },
     "tdjones/ha-mentat": {
-      "status": "pending",
+      "status": "review",
       "discoveredAt": "2026-11-16T22:08:03.572Z",
-      "attempts": 0,
-      "stars": 0
+      "attempts": 1,
+      "stars": 0,
+      "checkedAt": "2026-12-01T02:13:19.870Z",
+      "lastReview": {
+        "repo": "tdjones/ha-mentat",
+        "status": "review",
+        "reason": "insufficient-provider-context",
+        "sha": "6b4bd133655904cf2c663c4c2164789b0075e7bc",
+        "evidenceUrl": "https://github.com/tdjones/ha-mentat/blob/6b4bd133655904cf2c663c4c2164789b0075e7bc/README.md",
+        "evidenceSha256": "46f3919420361276297387408e889d4ad2c8aaedb9bb371a33948d33b5188dd7",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-01T02:13:19.870Z"
+      },
+      "retryAt": "2026-12-08T02:13:19.870Z"
     },
     "raptatinha/twr-jev-nov2026": {
       "status": "review",
@@ -131162,10 +131308,23 @@
       "retryAt": "2026-12-06T20:35:21.949Z"
     },
     "swami8791/jev-judge-mcp": {
-      "status": "pending",
+      "status": "review",
       "discoveredAt": "2026-11-16T22:08:03.572Z",
-      "attempts": 0,
-      "stars": 0
+      "attempts": 1,
+      "stars": 0,
+      "checkedAt": "2026-12-01T02:13:19.870Z",
+      "lastReview": {
+        "repo": "swami8791/jev-judge-mcp",
+        "status": "review",
+        "reason": "insufficient-provider-context",
+        "sha": "4c2ae5015edadd77b10a6f908a706f7086fa7372",
+        "evidenceUrl": "https://github.com/swami8791/jev-judge-mcp/blob/4c2ae5015edadd77b10a6f908a706f7086fa7372/README.md",
+        "evidenceSha256": "7cb0650b896f0d9f2529a61ad7e3e3f054537ed07a902c473a326df010c8c904",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-01T02:13:19.870Z"
+      },
+      "retryAt": "2026-12-08T02:13:19.870Z"
     },
     "truefrontier/webcli": {
       "status": "pending",
@@ -131288,16 +131447,18 @@
       "stars": 0
     },
     "dustinkeeton/obsidian-synapse": {
-      "status": "pending",
+      "status": "error",
       "discoveredAt": "2026-11-17T07:58:16.007Z",
-      "attempts": 0,
+      "attempts": 1,
       "stars": 3,
       "codeHints": [
         {
           "query": "\"api.typesafe.ai\" in:file",
           "path": "src/shared/AGENTS.md"
         }
-      ]
+      ],
+      "checkedAt": "2026-12-01T02:13:19.870Z",
+      "retryAt": "2026-12-02T02:13:19.870Z"
     },
     "yash-kavaiya/educational-reel-agent": {
       "status": "pending",
@@ -138716,7 +138877,7 @@
       "status": "pending",
       "discoveredAt": "2026-11-22T19:43:55.503Z",
       "attempts": 0,
-      "stars": 0
+      "stars": 3
     },
     "trpc-group/trpc-agent-go": {
       "status": "pending",
@@ -142225,7 +142386,7 @@
       "status": "pending",
       "discoveredAt": "2026-11-25T08:40:04.432Z",
       "attempts": 0,
-      "stars": 9
+      "stars": 10
     },
     "higanoneko/magpie-tokenrhythm-opensquilla": {
       "status": "pending",
@@ -144001,7 +144162,7 @@
       "status": "pending",
       "discoveredAt": "2026-11-27T21:21:17.457Z",
       "attempts": 0,
-      "stars": 0
+      "stars": 1
     },
     "david-engelmann/arvin": {
       "status": "pending",
@@ -145457,224 +145618,301 @@
       "discoveredAt": "2026-11-30T08:29:04.600Z",
       "attempts": 0,
       "stars": 0
+    },
+    "sudeepb02/awesome-erc8004": {
+      "status": "pending",
+      "discoveredAt": "2026-12-01T02:13:19.870Z",
+      "attempts": 0,
+      "stars": 84
+    },
+    "happytalkman/opensplunk": {
+      "status": "pending",
+      "discoveredAt": "2026-12-01T02:13:19.870Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "234150476/sub2api": {
+      "status": "pending",
+      "discoveredAt": "2026-12-01T02:13:19.870Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "kczpl/yet-another-go-boilerplate": {
+      "status": "pending",
+      "discoveredAt": "2026-12-01T02:13:19.870Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "theraj71/land-record-digitization-validation-system": {
+      "status": "pending",
+      "discoveredAt": "2026-12-01T02:13:19.870Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "alvinagustus/unclesprite": {
+      "status": "pending",
+      "discoveredAt": "2026-12-01T02:13:19.870Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "royharden/recruiter-jev-reranker": {
+      "status": "pending",
+      "discoveredAt": "2026-12-01T02:13:19.870Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "royharden/retro-rpg-character-creator": {
+      "status": "pending",
+      "discoveredAt": "2026-12-01T02:13:19.870Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "royharden/ask-your-data-nl-sql": {
+      "status": "pending",
+      "discoveredAt": "2026-12-01T02:13:19.870Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "16sulphur/gutcheck": {
+      "status": "pending",
+      "discoveredAt": "2026-12-01T02:13:19.870Z",
+      "attempts": 0,
+      "stars": 3
+    },
+    "shu1yue/kook-tavern": {
+      "status": "pending",
+      "discoveredAt": "2026-12-01T02:13:19.870Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "yuncengfeihou/dream-workshop": {
+      "status": "pending",
+      "discoveredAt": "2026-12-01T02:13:19.870Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "lepe99/harness-kit": {
+      "status": "pending",
+      "discoveredAt": "2026-12-01T02:13:19.870Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "yihan6481-boop/scrollless": {
+      "status": "pending",
+      "discoveredAt": "2026-12-01T02:13:19.870Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "waltergropius/poetry_harness": {
+      "status": "pending",
+      "discoveredAt": "2026-12-01T02:13:19.870Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "blakemartz/weathertop": {
+      "status": "pending",
+      "discoveredAt": "2026-12-01T02:13:19.870Z",
+      "attempts": 0,
+      "stars": 1
+    },
+    "hacker943410-debug/ai-harness": {
+      "status": "pending",
+      "discoveredAt": "2026-12-01T02:13:19.870Z",
+      "attempts": 0,
+      "stars": 2
+    },
+    "fraktaldefidao/jev-gateway": {
+      "status": "pending",
+      "discoveredAt": "2026-12-01T02:13:19.870Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "daniel-munoz/decisions-mcp": {
+      "status": "pending",
+      "discoveredAt": "2026-12-01T02:13:19.870Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "younndai/savepoint": {
+      "status": "pending",
+      "discoveredAt": "2026-12-01T02:13:19.870Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "comnik/autoground": {
+      "status": "pending",
+      "discoveredAt": "2026-12-01T02:13:19.870Z",
+      "attempts": 0,
+      "stars": 3
+    },
+    "rajdeepratan/veilgate": {
+      "status": "pending",
+      "discoveredAt": "2026-12-01T02:13:19.870Z",
+      "attempts": 0,
+      "stars": 0
     }
   },
-  "nextReviewLane": "pending",
+  "nextReviewLane": "retry",
   "pendingSearchPage": {
-    "query": "\"Jev\" \"System One\" in:readme fork:false",
-    "page": 7,
-    "nextPage": 8,
+    "query": "\"typesafe.ai\" in:readme fork:false",
+    "page": 1,
+    "nextPage": 2,
     "sourceStatus": "search-cap",
     "items": [
       {
-        "repo": "sudeepb02/awesome-erc8004",
-        "databaseId": 1071040869,
-        "stars": 84
-      },
-      {
-        "repo": "oagentkit/llm",
-        "databaseId": 1423556930,
+        "repo": "naveenkshijo/zellovest",
+        "databaseId": 1387270169,
         "stars": 0
       },
       {
-        "repo": "mohhh-ok/blog-examples",
-        "databaseId": 1268013511,
+        "repo": "olubodemichael/ai-eval",
+        "databaseId": 1469300703,
         "stars": 0
       },
       {
-        "repo": "aegntic/don-bot",
-        "databaseId": 1463460590,
+        "repo": "arize-ai/client_python",
+        "databaseId": 245285461,
+        "stars": 58
+      },
+      {
+        "repo": "ousiassllc/nefos-inbox",
+        "databaseId": 1442435828,
+        "stars": 0
+      },
+      {
+        "repo": "sebastianrueckerai/ai-software-factory-infra",
+        "databaseId": 1431034099,
+        "stars": 0
+      },
+      {
+        "repo": "gobing-ai/spur",
+        "databaseId": 1257857984,
         "stars": 1
       },
       {
-        "repo": "happytalkman/opensplunk",
-        "databaseId": 1474150861,
+        "repo": "mwatkins03-netizen/keys-to-effective-listening",
+        "databaseId": 1478558418,
         "stars": 0
       },
       {
-        "repo": "234150476/sub2api",
-        "databaseId": 1275925291,
+        "repo": "araray/llmcore",
+        "databaseId": 979708032,
+        "stars": 5
+      },
+      {
+        "repo": "w7500890-world/sub3api",
+        "databaseId": 1475992131,
         "stars": 0
       },
       {
-        "repo": "chenlinning/ximoai",
-        "databaseId": 1229764723,
+        "repo": "vbgood-cloud/rhermes",
+        "databaseId": 1265933562,
+        "stars": 2
+      },
+      {
+        "repo": "nowork-studio/awesome-ai-startups",
+        "databaseId": 1233573842,
+        "stars": 167
+      },
+      {
+        "repo": "dustystudy/prowler-aws-template",
+        "databaseId": 1391565283,
         "stars": 0
       },
       {
-        "repo": "kczpl/yet-another-go-boilerplate",
-        "databaseId": 1297247154,
+        "repo": "h2oai/benchmarks",
+        "databaseId": 1421523893,
+        "stars": 7
+      },
+      {
+        "repo": "markojak/grasp",
+        "databaseId": 1474727304,
         "stars": 0
       },
       {
-        "repo": "theraj71/land-record-digitization-validation-system",
-        "databaseId": 1475222151,
-        "stars": 0
-      },
-      {
-        "repo": "greasebig/awesome-agent-everything",
-        "databaseId": 1249260620,
+        "repo": "jkrumm/email-gateway",
+        "databaseId": 796856476,
         "stars": 1
       },
       {
-        "repo": "alvinagustus/unclesprite",
-        "databaseId": 1471757546,
+        "repo": "appitstudio/awesome-jev",
+        "databaseId": 1376243548,
+        "stars": 117
+      },
+      {
+        "repo": "antonio59/digital-tap",
+        "databaseId": 1004357209,
         "stars": 0
       },
       {
-        "repo": "sd945656252-gif/api-transit-station",
-        "databaseId": 1436866274,
-        "stars": 0
-      },
-      {
-        "repo": "ziptie-soft/local-decider",
-        "databaseId": 1452608039,
-        "stars": 0
-      },
-      {
-        "repo": "thdanhnguyen/k5-day15-l3a-police",
-        "databaseId": 1473932109,
-        "stars": 0
-      },
-      {
-        "repo": "sivasuthan9/fovea",
-        "databaseId": 1431779688,
-        "stars": 20
-      },
-      {
-        "repo": "khs0927/jev-browser-control-plane",
-        "databaseId": 1383744512,
+        "repo": "bhakthan/tokn-dist",
+        "databaseId": 1305026609,
         "stars": 1
       },
       {
-        "repo": "samuellhuber/dszig",
-        "databaseId": 1440708858,
+        "repo": "gomerinho/scio",
+        "databaseId": 1470822729,
         "stars": 0
       },
       {
-        "repo": "jla97/skills",
-        "databaseId": 1176137679,
+        "repo": "acastro2/alex-skills",
+        "databaseId": 1247917859,
         "stars": 0
       },
       {
-        "repo": "jrobnc/hivekit",
-        "databaseId": 1283029104,
+        "repo": "uncovering-world/track-your-regions",
+        "databaseId": 566829519,
+        "stars": 2
+      },
+      {
+        "repo": "completetech-llc-ai-research/jev-context-fabric",
+        "databaseId": 1378004522,
         "stars": 1
       },
       {
-        "repo": "vigilans/multimodal-mcp",
-        "databaseId": 1448364835,
+        "repo": "avunu/vertical-auto-repair-addons",
+        "databaseId": 1443582257,
         "stars": 0
       },
       {
-        "repo": "tboydar/jevai-typesafe-info-zh-tw",
-        "databaseId": 1417131385,
-        "stars": 0
+        "repo": "jigsaw-code/sensemaking-tools",
+        "databaseId": 845156573,
+        "stars": 121
       },
       {
-        "repo": "solosw/solcode",
-        "databaseId": 1289335711,
-        "stars": 4
-      },
-      {
-        "repo": "royharden/recruiter-jev-reranker",
-        "databaseId": 1412794005,
-        "stars": 0
-      },
-      {
-        "repo": "utensil/awesome-stars",
-        "databaseId": 171871908,
-        "stars": 34
-      },
-      {
-        "repo": "ianluo/skills",
-        "databaseId": 1229998456,
-        "stars": 0
-      },
-      {
-        "repo": "royharden/retro-rpg-character-creator",
-        "databaseId": 1413754923,
-        "stars": 0
-      },
-      {
-        "repo": "gruckion/awesome-stars",
-        "databaseId": 942708782,
-        "stars": 1
-      },
-      {
-        "repo": "levinhne/awesome-stars",
-        "databaseId": 1361188089,
-        "stars": 0
-      },
-      {
-        "repo": "royharden/ask-your-data-nl-sql",
-        "databaseId": 1412795852,
-        "stars": 0
-      },
-      {
-        "repo": "andrzejzgdyni/hello-word",
-        "databaseId": 441666349,
-        "stars": 0
-      },
-      {
-        "repo": "blygger/blygger-studio",
-        "databaseId": 1393352461,
-        "stars": 10
-      },
-      {
-        "repo": "16sulphur/gutcheck",
-        "databaseId": 1384030984,
+        "repo": "ruliana/tessela",
+        "databaseId": 1435130958,
         "stars": 3
       },
       {
-        "repo": "shu1yue/kook-tavern",
-        "databaseId": 1470396974,
+        "repo": "supercorp-ai/supercov",
+        "databaseId": 1343957927,
+        "stars": 175
+      },
+      {
+        "repo": "nesnilnehc/ai-era-software",
+        "databaseId": 1378129796,
         "stars": 0
       },
       {
-        "repo": "kearril/tacit-memory",
-        "databaseId": 1466247608,
-        "stars": 3
+        "repo": "hashgraph-online/awesome-codex-plugins",
+        "databaseId": 1194181229,
+        "stars": 1632
       },
       {
-        "repo": "siddhantkoli/siddhantkoli",
-        "databaseId": 1447827628,
+        "repo": "midyan/instruct-agents",
+        "databaseId": 1409370860,
         "stars": 0
       },
       {
-        "repo": "rjvim/ai-skills",
-        "databaseId": 1289750733,
+        "repo": "slgotting/steezen-stt",
+        "databaseId": 1400771371,
         "stars": 0
       },
       {
-        "repo": "yuncengfeihou/dream-workshop",
-        "databaseId": 1475278586,
+        "repo": "dracero/detector_caidas",
+        "databaseId": 1478371437,
         "stars": 0
-      },
-      {
-        "repo": "steveopen1/artex-ld",
-        "databaseId": 1465198814,
-        "stars": 10
-      },
-      {
-        "repo": "wiredmind2/jev",
-        "databaseId": 1377756414,
-        "stars": 0
-      },
-      {
-        "repo": "higress-group/hiroute",
-        "databaseId": 1366906256,
-        "stars": 495
-      },
-      {
-        "repo": "nazirulhak000/omnicut",
-        "databaseId": 1392974792,
-        "stars": 0
-      },
-      {
-        "repo": "damodaranselvaraj/airport-ai-talking-avatar",
-        "databaseId": 1427984873,
-        "stars": 1
       }
     ]
   }
