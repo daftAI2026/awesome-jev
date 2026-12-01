@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "baselineSha": "36a3924f55a84d0fe475267e09a2d8c24e7dd01f",
-  "at": "2026-11-30T09:48:50.292Z",
+  "baselineSha": "45a51c2c45cfaf8e3b02dec4b4f8b2b65eeafc21",
+  "at": "2026-12-01T03:48:21.379Z",
   "totalProjects": 3426,
   "metadata": {
-    "ok": 3277,
-    "failed": 149,
+    "ok": 3276,
+    "failed": 150,
     "batches": 70,
     "cost": 70,
     "other": 3326,
-    "remaining": 149,
+    "remaining": 150,
     "attempted": 3426,
-    "fresh": 3277,
-    "unavailable": 149,
+    "fresh": 3276,
+    "unavailable": 150,
     "deferredRemaining": 0,
     "top100": {
       "ok": 99,
@@ -22,18 +22,7 @@
         "alex314618-create/jevrev"
       ]
     },
-    "resolved": [
-      {
-        "from": "taomakes/typesafe-go",
-        "to": "tao200967/typesafe-go",
-        "databaseId": 1378943313
-      },
-      {
-        "from": "gambetaclub/claude-mods",
-        "to": "gambetaclub/claude-plugins",
-        "databaseId": 1410463873
-      }
-    ]
+    "resolved": []
   },
   "receipts": [
     {
@@ -404,6 +393,11 @@
     {
       "id": "gh-14-kevincodesavvy-jev-model-router",
       "repo": "kevincodesavvy/jev-model-router",
+      "reason": "github-unavailable-repository"
+    },
+    {
+      "id": "gh-10-wenindoubt-home-assistant-jev",
+      "repo": "wenindoubt/home-assistant-jev",
       "reason": "github-unavailable-repository"
     },
     {
@@ -783,9 +777,9 @@
     }
   ],
   "lifecycle": {
-    "migrated": 2,
+    "migrated": 0,
     "review": 0,
-    "unavailable": 1,
+    "unavailable": 0,
     "restored": 0,
     "checked": 50
   }
