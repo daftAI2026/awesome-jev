@@ -1,17 +1,17 @@
 {
   "status": "partial",
-  "baselineSha": "45a51c2c45cfaf8e3b02dec4b4f8b2b65eeafc21",
-  "at": "2026-12-01T03:48:21.379Z",
-  "totalProjects": 3426,
+  "baselineSha": "65d64bbfc10357313466713ae4420fee4e404240",
+  "at": "2026-12-02T04:20:54.911Z",
+  "totalProjects": 3492,
   "metadata": {
-    "ok": 3276,
+    "ok": 3342,
     "failed": 150,
-    "batches": 70,
-    "cost": 70,
-    "other": 3326,
+    "batches": 71,
+    "cost": 71,
+    "other": 3392,
     "remaining": 150,
-    "attempted": 3426,
-    "fresh": 3276,
+    "attempted": 3492,
+    "fresh": 3342,
     "unavailable": 150,
     "deferredRemaining": 0,
     "top100": {
@@ -22,7 +22,13 @@
         "alex314618-create/jevrev"
       ]
     },
-    "resolved": []
+    "resolved": [
+      {
+        "from": "schalkneethling/jev-lint",
+        "to": "schalkneethling/semantic-lint",
+        "databaseId": 1378720367
+      }
+    ]
   },
   "receipts": [
     {
@@ -777,7 +783,7 @@
     }
   ],
   "lifecycle": {
-    "migrated": 0,
+    "migrated": 1,
     "review": 0,
     "unavailable": 0,
     "restored": 0,
