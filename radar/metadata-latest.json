@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "baselineSha": "65d64bbfc10357313466713ae4420fee4e404240",
-  "at": "2026-12-02T04:20:54.911Z",
+  "baselineSha": "b06c167188c18b370b49623fffd639a3f053a2af",
+  "at": "2026-12-03T08:57:25.314Z",
   "totalProjects": 3492,
   "metadata": {
-    "ok": 3342,
-    "failed": 150,
+    "ok": 3341,
+    "failed": 151,
     "batches": 71,
     "cost": 71,
     "other": 3392,
-    "remaining": 150,
+    "remaining": 151,
     "attempted": 3492,
-    "fresh": 3342,
-    "unavailable": 150,
+    "fresh": 3341,
+    "unavailable": 151,
     "deferredRemaining": 0,
     "top100": {
       "ok": 99,
@@ -24,9 +24,19 @@
     },
     "resolved": [
       {
-        "from": "schalkneethling/jev-lint",
-        "to": "schalkneethling/semantic-lint",
-        "databaseId": 1378720367
+        "from": "shakibuzzaman3104/claude-jev-funnel",
+        "to": "tronmanx/claude-jev-funnel",
+        "databaseId": 1385048120
+      },
+      {
+        "from": "aikeluargalee-tech/jev-v8",
+        "to": "aikeluargalee-archive/jev-v8",
+        "databaseId": 1413871427
+      },
+      {
+        "from": "brendanh18/jev_fsd",
+        "to": "brendanh18/openstreetdrive",
+        "databaseId": 1376454096
       }
     ]
   },
@@ -384,6 +394,11 @@
     {
       "id": "gh-5-yinjs-claude-jev",
       "repo": "yinjs/claude-jev",
+      "reason": "github-unavailable-repository"
+    },
+    {
+      "id": "gh-7-pymodel-jev-skill",
+      "repo": "pymodel/jev-skill",
       "reason": "github-unavailable-repository"
     },
     {
@@ -783,9 +798,9 @@
     }
   ],
   "lifecycle": {
-    "migrated": 1,
+    "migrated": 3,
     "review": 0,
-    "unavailable": 0,
+    "unavailable": 3,
     "restored": 0,
     "checked": 50
   }
