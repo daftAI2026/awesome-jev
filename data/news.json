@@ -7843,5 +7843,35 @@
     "reason": null,
     "originalUrl": "https://x.com/typesafeai/status/2128248583728066656",
     "aihotUrl": "https://aihot.news/items/i6869xoejgi1j4v5tjw3n2zrv"
+  },
+  {
+    "id": "zquigc9qpy235s7mfwqc5kzf6",
+    "title": "蚂蚁 inclusionAI 发布 SingVL-27B GGUF 量化版本",
+    "originalTitle": "inclusionAI/SingVL_S1_27B_GGUF",
+    "summary": "蚂蚁 inclusionAI 在 HuggingFace 发布 SingVL-27B 的 GGUF 版本，这是基于 Qwen3.5 的 27B 参数多模态决策模型，可对文本或 JSON 及最多四张图片回答命名问题。",
+    "sourceName": "蚂蚁 inclusionAI：HuggingFace 新模型",
+    "publishedAt": "2026-12-04T03:37:01.000Z",
+    "discoveredAt": "2026-12-04T05:40:27.976Z",
+    "category": "ai-models",
+    "score": 47,
+    "selected": false,
+    "reason": null,
+    "originalUrl": "https://huggingface.co/inclusionAI/SingVL_S1_27B_GGUF",
+    "aihotUrl": "https://aihot.news/items/zquigc9qpy235s7mfwqc5kzf6"
+  },
+  {
+    "id": "dh1svakirmjgktemg40kmalgh",
+    "title": "Jev 模型实为营收工具",
+    "originalTitle": "> wow sick ai, neolab or revenue?",
+    "summary": "哇，好厉害的 AI，是 neolab 还是营收？\nJev 是个好模型，先生\n往里看\n是营收",
+    "sourceName": "X：TypeSafe AI (@typesafeai)",
+    "publishedAt": "2026-12-03T23:32:14.000Z",
+    "discoveredAt": "2026-12-03T23:54:27.151Z",
+    "category": null,
+    "score": 16,
+    "selected": false,
+    "reason": null,
+    "originalUrl": "https://x.com/typesafeai/status/2128633440249786622",
+    "aihotUrl": "https://aihot.news/items/dh1svakirmjgktemg40kmalgh"
   }
 ]
