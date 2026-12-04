@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "baselineSha": "b06c167188c18b370b49623fffd639a3f053a2af",
-  "at": "2026-12-03T08:57:25.314Z",
+  "baselineSha": "ad663dcd2846c8235ffd0a70c489850f3359c067",
+  "at": "2026-12-04T08:17:26.285Z",
   "totalProjects": 3492,
   "metadata": {
-    "ok": 3341,
-    "failed": 151,
+    "ok": 3342,
+    "failed": 150,
     "batches": 71,
     "cost": 71,
     "other": 3392,
-    "remaining": 151,
+    "remaining": 150,
     "attempted": 3492,
-    "fresh": 3341,
-    "unavailable": 151,
+    "fresh": 3342,
+    "unavailable": 150,
     "deferredRemaining": 0,
     "top100": {
       "ok": 99,
@@ -22,23 +22,7 @@
         "alex314618-create/jevrev"
       ]
     },
-    "resolved": [
-      {
-        "from": "shakibuzzaman3104/claude-jev-funnel",
-        "to": "tronmanx/claude-jev-funnel",
-        "databaseId": 1385048120
-      },
-      {
-        "from": "aikeluargalee-tech/jev-v8",
-        "to": "aikeluargalee-archive/jev-v8",
-        "databaseId": 1413871427
-      },
-      {
-        "from": "brendanh18/jev_fsd",
-        "to": "brendanh18/openstreetdrive",
-        "databaseId": 1376454096
-      }
-    ]
+    "resolved": []
   },
   "receipts": [
     {
@@ -279,11 +263,6 @@
     {
       "id": "gh-14-nitish-kumar30-jev",
       "repo": "nitish-kumar30/jev",
-      "reason": "github-unavailable-repository"
-    },
-    {
-      "id": "gh-16-prof-fabiosantos-ai-incident-atlas",
-      "repo": "prof-fabiosantos/ai-incident-atlas",
       "reason": "github-unavailable-repository"
     },
     {
@@ -798,10 +777,10 @@
     }
   ],
   "lifecycle": {
-    "migrated": 3,
+    "migrated": 0,
     "review": 0,
-    "unavailable": 3,
-    "restored": 0,
+    "unavailable": 0,
+    "restored": 1,
     "checked": 50
   }
 }
