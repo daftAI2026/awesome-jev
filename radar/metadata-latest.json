@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "baselineSha": "ad663dcd2846c8235ffd0a70c489850f3359c067",
-  "at": "2026-12-04T08:17:26.285Z",
-  "totalProjects": 3492,
+  "baselineSha": "56151d44ae1cab6e661c29785700a38e18550b94",
+  "at": "2026-12-04T21:28:01.352Z",
+  "totalProjects": 3534,
   "metadata": {
-    "ok": 3342,
-    "failed": 150,
-    "batches": 71,
-    "cost": 71,
-    "other": 3392,
-    "remaining": 150,
-    "attempted": 3492,
-    "fresh": 3342,
-    "unavailable": 150,
+    "ok": 3382,
+    "failed": 152,
+    "batches": 72,
+    "cost": 72,
+    "other": 3434,
+    "remaining": 152,
+    "attempted": 3534,
+    "fresh": 3382,
+    "unavailable": 152,
     "deferredRemaining": 0,
     "top100": {
       "ok": 99,
@@ -22,7 +22,13 @@
         "alex314618-create/jevrev"
       ]
     },
-    "resolved": []
+    "resolved": [
+      {
+        "from": "celolopes/jev-dev-harness",
+        "to": "jev-merge-queue-lab/jev-dev-harness",
+        "databaseId": 1379653251
+      }
+    ]
   },
   "receipts": [
     {
@@ -286,6 +292,11 @@
       "reason": "github-unavailable-repository"
     },
     {
+      "id": "gh-11-davesheffer-coding-orchestrator",
+      "repo": "davesheffer/coding-orchestrator",
+      "reason": "github-unavailable-repository"
+    },
+    {
       "id": "gh-7-hraness-sys1",
       "repo": "hraness/sys1",
       "reason": "github-unavailable-repository"
@@ -433,6 +444,11 @@
     {
       "id": "gh-6-yedran-botinversion",
       "repo": "yedran/botinversion",
+      "reason": "github-unavailable-repository"
+    },
+    {
+      "id": "gh-6-1arley-jev-advisor-gateway",
+      "repo": "1arley/jev-advisor-gateway",
       "reason": "github-unavailable-repository"
     },
     {
@@ -777,10 +793,10 @@
     }
   ],
   "lifecycle": {
-    "migrated": 0,
+    "migrated": 1,
     "review": 0,
     "unavailable": 0,
-    "restored": 1,
+    "restored": 0,
     "checked": 50
   }
 }

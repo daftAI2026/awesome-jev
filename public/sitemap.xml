@@ -3091,12 +3091,6 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/celestios/synthetic_colony" />
   </url>
   <url>
-    <loc>https://awesomejev.cc/projects/celolopes/jev-dev-harness</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/celolopes/jev-dev-harness" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/celolopes/jev-dev-harness" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/celolopes/jev-dev-harness" />
-  </url>
-  <url>
     <loc>https://awesomejev.cc/projects/cephalization/jev-triage</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/cephalization/jev-triage" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/cephalization/jev-triage" />
@@ -9209,6 +9203,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/jev-engineering/paper-package" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/jev-engineering/paper-package" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/jev-engineering/paper-package" />
+  </url>
+  <url>
+    <loc>https://awesomejev.cc/projects/jev-merge-queue-lab/jev-dev-harness</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/jev-merge-queue-lab/jev-dev-harness" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/jev-merge-queue-lab/jev-dev-harness" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/jev-merge-queue-lab/jev-dev-harness" />
   </url>
   <url>
     <loc>https://awesomejev.cc/projects/jev-sec/jev-ids</loc>
@@ -28759,12 +28759,6 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/celestios/synthetic_colony" />
   </url>
   <url>
-    <loc>https://awesomejev.cc/zh/projects/celolopes/jev-dev-harness</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/celolopes/jev-dev-harness" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/celolopes/jev-dev-harness" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/celolopes/jev-dev-harness" />
-  </url>
-  <url>
     <loc>https://awesomejev.cc/zh/projects/cephalization/jev-triage</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/cephalization/jev-triage" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/cephalization/jev-triage" />
@@ -34877,6 +34871,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/jev-engineering/paper-package" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/jev-engineering/paper-package" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/jev-engineering/paper-package" />
+  </url>
+  <url>
+    <loc>https://awesomejev.cc/zh/projects/jev-merge-queue-lab/jev-dev-harness</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/jev-merge-queue-lab/jev-dev-harness" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/jev-merge-queue-lab/jev-dev-harness" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/jev-merge-queue-lab/jev-dev-harness" />
   </url>
   <url>
     <loc>https://awesomejev.cc/zh/projects/jev-sec/jev-ids</loc>
@@ -54427,12 +54427,6 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/celestios/synthetic_colony" />
   </url>
   <url>
-    <loc>https://awesomejev.cc/ja/projects/celolopes/jev-dev-harness</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/celolopes/jev-dev-harness" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/celolopes/jev-dev-harness" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/celolopes/jev-dev-harness" />
-  </url>
-  <url>
     <loc>https://awesomejev.cc/ja/projects/cephalization/jev-triage</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/cephalization/jev-triage" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/cephalization/jev-triage" />
@@ -60545,6 +60539,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/jev-engineering/paper-package" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/jev-engineering/paper-package" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/jev-engineering/paper-package" />
+  </url>
+  <url>
+    <loc>https://awesomejev.cc/ja/projects/jev-merge-queue-lab/jev-dev-harness</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/jev-merge-queue-lab/jev-dev-harness" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/jev-merge-queue-lab/jev-dev-harness" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/jev-merge-queue-lab/jev-dev-harness" />
   </url>
   <url>
     <loc>https://awesomejev.cc/ja/projects/jev-sec/jev-ids</loc>
