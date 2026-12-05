@@ -1,7 +1,7 @@
 {
   "status": "partial",
-  "baselineSha": "56151d44ae1cab6e661c29785700a38e18550b94",
-  "at": "2026-12-04T21:28:01.352Z",
+  "baselineSha": "8bb3e902ca34b651e2310b7d6342ee6c2d4c2aaa",
+  "at": "2026-12-05T08:58:42.476Z",
   "totalProjects": 3534,
   "metadata": {
     "ok": 3382,
@@ -22,13 +22,7 @@
         "alex314618-create/jevrev"
       ]
     },
-    "resolved": [
-      {
-        "from": "celolopes/jev-dev-harness",
-        "to": "jev-merge-queue-lab/jev-dev-harness",
-        "databaseId": 1379653251
-      }
-    ]
+    "resolved": []
   },
   "receipts": [
     {
@@ -793,7 +787,7 @@
     }
   ],
   "lifecycle": {
-    "migrated": 1,
+    "migrated": 0,
     "review": 0,
     "unavailable": 0,
     "restored": 0,
