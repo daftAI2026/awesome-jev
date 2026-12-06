@@ -194504,5 +194504,1827 @@
         "checkedAt": "2026-12-04T07:58:09.431Z"
       }
     }
+  },
+  {
+    "id": "gh-6-tky-27-jevslop",
+    "type": "github",
+    "title": "JevSlop",
+    "summary": "Jevによるnote記事のAI Slop判定サイト",
+    "tags": [
+      "jev",
+      "ai-slop",
+      "typescript"
+    ],
+    "category": "applications",
+    "url": "https://github.com/TKY-27/JevSlop",
+    "sourceMeta": {
+      "repo": "TKY-27/JevSlop",
+      "author": "TKY-27",
+      "stars": 4,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubIdentity": {
+        "databaseId": 1375881187,
+        "nodeId": "R_kgDOUgJH4w"
+      },
+      "date": "2026-09-18",
+      "jevAbout": 0.97,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.92,
+      "jevEvidence": {
+        "repo": "tky-27/jevslop",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.97,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.92,
+          "category": "applications"
+        },
+        "sha": "c5841b2101dff50ed842a9353ab167804a05d8f9",
+        "evidenceUrl": "https://github.com/tky-27/jevslop/blob/c5841b2101dff50ed842a9353ab167804a05d8f9/README.md",
+        "evidenceSha256": "4e8dd0fb0e7d31aa2c6ea20a7d570fcb7628c39af47d0a2e82a1e2ca437078cd",
+        "evidenceLinks": [
+          {
+            "url": "https://github.com/tky-27/jevslop/blob/c5841b2101dff50ed842a9353ab167804a05d8f9/SECURITY.md",
+            "path": "SECURITY.md",
+            "sha256": "58a939601e9f07ff635344699f8aa75c8cfbda66567d7e1306967ca4fd4c9294"
+          }
+        ],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-06T07:38:58.019Z"
+      }
+    }
+  },
+  {
+    "id": "gh-11-appmixer-ai-appmixer-connectors",
+    "type": "github",
+    "title": "appmixer-connectors",
+    "summary": "appmixer-connectors: TypeSafe Jev ecosystem repository.",
+    "tags": [
+      "jev",
+      "javascript"
+    ],
+    "category": "sdk",
+    "url": "https://github.com/Appmixer-ai/appmixer-connectors",
+    "sourceMeta": {
+      "repo": "Appmixer-ai/appmixer-connectors",
+      "author": "Appmixer-ai",
+      "stars": 7,
+      "forks": 46,
+      "language": "JavaScript",
+      "githubIdentity": {
+        "databaseId": 731149475,
+        "nodeId": "R_kgDOK5R0ow"
+      },
+      "date": "2023-12-13",
+      "jevAbout": 0.94,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.96,
+      "jevEvidence": {
+        "repo": "appmixer-ai/appmixer-connectors",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.94,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.96,
+          "category": "sdk"
+        },
+        "sha": "8181acd585fc56528de4c8d2313a10ccf0f5098d",
+        "evidenceUrl": "https://github.com/appmixer-ai/appmixer-connectors/blob/8181acd585fc56528de4c8d2313a10ccf0f5098d/README.md",
+        "evidenceSha256": "f5d5d8c27b9a18db394984619427e8374ee4433855e86e0faf1b8a1a0eb0defc",
+        "evidenceLinks": [
+          {
+            "url": "https://github.com/appmixer-ai/appmixer-connectors/blob/8181acd585fc56528de4c8d2313a10ccf0f5098d/src/appmixer/ai/typesafe/lib.js",
+            "path": "src/appmixer/ai/typesafe/lib.js",
+            "sha256": "6e9a3d331422f33e2de140fa4ecd0a840c6d59d77ac68812e06346c0399f8ecc"
+          }
+        ],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-06T07:38:58.019Z"
+      }
+    }
+  },
+  {
+    "id": "gh-6-unimtx-typesafe-sdk-go",
+    "type": "github",
+    "title": "typesafe-sdk-go",
+    "summary": "A Go SDK for the TypeSafe API, enabling quick integration with Jev.",
+    "tags": [
+      "jev",
+      "ai",
+      "go",
+      "golang",
+      "sdk",
+      "typesafe"
+    ],
+    "category": "sdk",
+    "url": "https://github.com/unimtx/typesafe-sdk-go",
+    "sourceMeta": {
+      "repo": "unimtx/typesafe-sdk-go",
+      "author": "unimtx",
+      "stars": 1,
+      "forks": 0,
+      "language": "Go",
+      "githubIdentity": {
+        "databaseId": 1376951082,
+        "nodeId": "R_kgDOUhKbKg"
+      },
+      "date": "2026-09-19",
+      "jevAbout": 0.95,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.97,
+      "jevEvidence": {
+        "repo": "unimtx/typesafe-sdk-go",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.95,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.97,
+          "category": "sdk"
+        },
+        "sha": "c87b35da062b5fd0d7f7c72c8b2830b2750670ea",
+        "evidenceUrl": "https://github.com/unimtx/typesafe-sdk-go/blob/c87b35da062b5fd0d7f7c72c8b2830b2750670ea/README.md",
+        "evidenceSha256": "4ffaaff2ee994f4ed776da7bba139a2eea4bc15ab000bb832756aa872ff16af7",
+        "evidenceLinks": [
+          {
+            "url": "https://github.com/unimtx/typesafe-sdk-go/blob/c87b35da062b5fd0d7f7c72c8b2830b2750670ea/DESIGN.md",
+            "path": "DESIGN.md",
+            "sha256": "9cfbf6084f6a4cd434a7f15ce0ca5f5a456e1e1ee33af513ed9100568d71953c"
+          }
+        ],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-06T07:38:58.019Z"
+      }
+    }
+  },
+  {
+    "id": "gh-12-hillphelmuth-decisionsdotnet",
+    "type": "github",
+    "title": "DecisionsDotNet",
+    "summary": "Type-safe .NET SDK for LLM decision models (\"System One\" models like Jev.): ask yes/no, choice and score questions and get calibrated probabilities. OpenRouter, OpenAI, Azure OpenAI, Foundry, TypeSafe Jev.",
+    "tags": [
+      "jev",
+      "ai",
+      "classification",
+      "csharp",
+      "csharp-library",
+      "decisions",
+      "decisions-api",
+      "dotnet"
+    ],
+    "category": "sdk",
+    "url": "https://github.com/HillPhelmuth/DecisionsDotNet",
+    "sourceMeta": {
+      "repo": "HillPhelmuth/DecisionsDotNet",
+      "author": "HillPhelmuth",
+      "stars": 1,
+      "forks": 0,
+      "language": "C#",
+      "githubIdentity": {
+        "databaseId": 1405118958,
+        "nodeId": "R_kgDOU8Bp7g"
+      },
+      "date": "2026-10-05",
+      "jevAbout": 0.97,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.98,
+      "jevEvidence": {
+        "repo": "hillphelmuth/decisionsdotnet",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.97,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.98,
+          "category": "sdk"
+        },
+        "sha": "244b62c7bf7917729f331195b83e2ca73654e968",
+        "evidenceUrl": "https://github.com/hillphelmuth/decisionsdotnet/blob/244b62c7bf7917729f331195b83e2ca73654e968/README.md",
+        "evidenceSha256": "5f86cbeab701cddcd62d52bb6cc07c5a4f051280477492ec615ab0cd2aa805e2",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-06T07:38:58.019Z"
+      }
+    }
+  },
+  {
+    "id": "gh-6-hexorx-sandi",
+    "type": "github",
+    "title": "sandi",
+    "summary": "sandi: TypeSafe Jev ecosystem repository.",
+    "tags": [
+      "jev",
+      "typescript"
+    ],
+    "category": "sdk",
+    "url": "https://github.com/hexorx/sandi",
+    "sourceMeta": {
+      "repo": "hexorx/sandi",
+      "author": "hexorx",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubIdentity": {
+        "databaseId": 1463647514,
+        "nodeId": "R_kgDOVz19Gg"
+      },
+      "date": "2026-11-19",
+      "jevAbout": 0.93,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.96,
+      "jevEvidence": {
+        "repo": "hexorx/sandi",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.93,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.96,
+          "category": "sdk"
+        },
+        "sha": "848fbc6a3039c9f83c57d3c35eb963fd15552dd5",
+        "evidenceUrl": "https://github.com/hexorx/sandi/blob/848fbc6a3039c9f83c57d3c35eb963fd15552dd5/README.md",
+        "evidenceSha256": "ced912dca1cd86d1947183ed613ef615be2a56a0b501bd613a8b3a22876f87db",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-06T07:38:58.019Z"
+      }
+    }
+  },
+  {
+    "id": "gh-10-huanguan-q-typesafe-sdk-moonbit",
+    "type": "github",
+    "title": "typesafe-sdk-moonbit",
+    "summary": "typesafe-sdk-moonbit: TypeSafe Jev ecosystem repository.",
+    "tags": [
+      "jev",
+      "moonbit"
+    ],
+    "category": "sdk",
+    "url": "https://github.com/huanguan-Q/typesafe-sdk-moonbit",
+    "sourceMeta": {
+      "repo": "huanguan-Q/typesafe-sdk-moonbit",
+      "author": "huanguan-Q",
+      "stars": 0,
+      "forks": 0,
+      "language": "MoonBit",
+      "githubIdentity": {
+        "databaseId": 1433372830,
+        "nodeId": "R_kgDOVW-Ing"
+      },
+      "date": "2026-10-25",
+      "jevAbout": 0.97,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.96,
+      "jevEvidence": {
+        "repo": "huanguan-q/typesafe-sdk-moonbit",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.97,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.96,
+          "category": "sdk"
+        },
+        "sha": "f9d18a1500fbd473bc0ea48a66f71d0ab0dcca29",
+        "evidenceUrl": "https://github.com/huanguan-q/typesafe-sdk-moonbit/blob/f9d18a1500fbd473bc0ea48a66f71d0ab0dcca29/README.md",
+        "evidenceSha256": "b8ebbc9e5d7141942cc8a05362e2c4cd01ddb8ed1cec7dd74811d34d75c05ee9",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-06T07:38:58.019Z"
+      }
+    }
+  },
+  {
+    "id": "gh-7-swarina-quarry",
+    "type": "github",
+    "title": "quarry",
+    "summary": "Ask your own questions of every job posting. Candidate-side job search with typed, calibrated answers.",
+    "tags": [
+      "jev",
+      "calibration",
+      "cloudflare-workers",
+      "job-search",
+      "typescript"
+    ],
+    "category": "applications",
+    "url": "https://github.com/swarina/quarry",
+    "sourceMeta": {
+      "repo": "swarina/quarry",
+      "author": "swarina",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubIdentity": {
+        "databaseId": 1389473035,
+        "nodeId": "R_kgDOUtGtCw"
+      },
+      "date": "2026-09-26",
+      "jevAbout": 0.95,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.92,
+      "jevEvidence": {
+        "repo": "swarina/quarry",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.95,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.92,
+          "category": "applications"
+        },
+        "sha": "d04509d944cc7dc45e6e3331334845ad16719f70",
+        "evidenceUrl": "https://github.com/swarina/quarry/blob/d04509d944cc7dc45e6e3331334845ad16719f70/README.md",
+        "evidenceSha256": "4854b841280b8ef2687a50e209110f253af4bb8c9256c7ec722d677feb5ca3ae",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-06T07:38:58.019Z"
+      }
+    }
+  },
+  {
+    "id": "gh-12-swastikmethi-jev-llm",
+    "type": "github",
+    "title": "JEV-LLM",
+    "summary": "JEV-LLM: TypeSafe Jev ecosystem repository.",
+    "tags": [
+      "jev",
+      "python"
+    ],
+    "category": "agents",
+    "url": "https://github.com/SwastikMethi/JEV-LLM",
+    "sourceMeta": {
+      "repo": "SwastikMethi/JEV-LLM",
+      "author": "SwastikMethi",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "githubIdentity": {
+        "databaseId": 1467756086,
+        "nodeId": "R_kgDOV3wuNg"
+      },
+      "date": "2026-11-22",
+      "jevAbout": 0.92,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.94,
+      "jevEvidence": {
+        "repo": "swastikmethi/jev-llm",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.92,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.94,
+          "category": "agents"
+        },
+        "sha": "7392bc724f89b8bd99f51ce0d69b79cff516cf46",
+        "evidenceUrl": "https://github.com/swastikmethi/jev-llm/blob/7392bc724f89b8bd99f51ce0d69b79cff516cf46/README.md",
+        "evidenceSha256": "4f37904d630fb64009c6bf366d3a8056f89310e8aaef1989c854c3775fbd3f58",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-06T07:38:58.019Z"
+      }
+    }
+  },
+  {
+    "id": "gh-9-zsiegel92-jevlint",
+    "type": "github",
+    "title": "jevlint",
+    "summary": "jevlint: TypeSafe Jev ecosystem repository.",
+    "tags": [
+      "jev",
+      "rust"
+    ],
+    "category": "developer",
+    "url": "https://github.com/zsiegel92/jevlint",
+    "sourceMeta": {
+      "repo": "zsiegel92/jevlint",
+      "author": "zsiegel92",
+      "stars": 0,
+      "forks": 0,
+      "language": "Rust",
+      "githubIdentity": {
+        "databaseId": 1378889779,
+        "nodeId": "R_kgDOUjAwMw"
+      },
+      "date": "2026-09-21",
+      "jevAbout": 0.93,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.94,
+      "jevEvidence": {
+        "repo": "zsiegel92/jevlint",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.93,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.94,
+          "category": "developer"
+        },
+        "sha": "b4936b1c33f4c80bb503cfc938b93f258b8d7174",
+        "evidenceUrl": "https://github.com/zsiegel92/jevlint/blob/b4936b1c33f4c80bb503cfc938b93f258b8d7174/README.md",
+        "evidenceSha256": "91b2a702b12ed94765c719b366d48c249918bcd096826b4a7b57b2a8cde44f07",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-06T07:38:58.019Z"
+      }
+    }
+  },
+  {
+    "id": "gh-11-chaitanya-y-typesafe-jev-workflows",
+    "type": "github",
+    "title": "typesafe-jev-workflows",
+    "summary": "32 compact TypeSafe Jev workflow examples in a local app, with editable inputs, typed judgments, decision rules and tests.",
+    "tags": [
+      "jev",
+      "javascript"
+    ],
+    "category": "resources",
+    "url": "https://github.com/chaitanya-y/typesafe-jev-workflows",
+    "sourceMeta": {
+      "repo": "chaitanya-y/typesafe-jev-workflows",
+      "author": "chaitanya-y",
+      "stars": 1,
+      "forks": 0,
+      "language": "JavaScript",
+      "githubIdentity": {
+        "databaseId": 1467998171,
+        "nodeId": "R_kgDOV3_f2w"
+      },
+      "date": "2026-11-22",
+      "jevAbout": 0.96,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.98,
+      "jevEvidence": {
+        "repo": "chaitanya-y/typesafe-jev-workflows",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.96,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.98,
+          "category": "resources"
+        },
+        "sha": "d0d321ad8a6670c88e4e98bcc9cc8b0c7fbb0eaf",
+        "evidenceUrl": "https://github.com/chaitanya-y/typesafe-jev-workflows/blob/d0d321ad8a6670c88e4e98bcc9cc8b0c7fbb0eaf/README.md",
+        "evidenceSha256": "5a1f44ccc8e14ddea005c6d0307536a76134a7a5683d29103be23362d62ae21f",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-06T07:38:58.019Z"
+      }
+    }
+  },
+  {
+    "id": "gh-11-billcharlie-jev-workshop",
+    "type": "github",
+    "title": "jev-workshop",
+    "summary": "Jev 決策模型工作坊｜講義與可直接複製的範例",
+    "tags": [
+      "jev"
+    ],
+    "category": "resources",
+    "url": "https://github.com/BillCharlie/jev-workshop",
+    "sourceMeta": {
+      "repo": "BillCharlie/jev-workshop",
+      "author": "BillCharlie",
+      "stars": 0,
+      "forks": 1,
+      "language": null,
+      "githubIdentity": {
+        "databaseId": 1425384750,
+        "nodeId": "R_kgDOVPWlLg"
+      },
+      "date": "2026-10-19",
+      "jevAbout": 0.98,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.94,
+      "jevEvidence": {
+        "repo": "billcharlie/jev-workshop",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.98,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.94,
+          "category": "resources"
+        },
+        "sha": "cde43f4b56997e6f8d8557430c9cef12b1e76a16",
+        "evidenceUrl": "https://github.com/billcharlie/jev-workshop/blob/cde43f4b56997e6f8d8557430c9cef12b1e76a16/README.md",
+        "evidenceSha256": "fa8e766022c50cc8dbee20f8b90ea3a759bbd03e43b1e2a5f2534cff30ec0735",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-06T07:38:58.019Z"
+      }
+    }
+  },
+  {
+    "id": "gh-9-ffattiger-new-api-plugin-typesafe",
+    "type": "github",
+    "title": "new-api-plugin-typesafe",
+    "summary": "TypeSafe AI System One (Jev) task plugin for QuantumNous/new-api — native /v1/systemone, synchronous evaluation, token billing",
+    "tags": [
+      "jev",
+      "llm-gateway",
+      "new-api",
+      "new-api-plugin",
+      "openai-api",
+      "plugin",
+      "javascript"
+    ],
+    "category": "sdk",
+    "url": "https://github.com/FFatTiger/new-api-plugin-typesafe",
+    "sourceMeta": {
+      "repo": "FFatTiger/new-api-plugin-typesafe",
+      "author": "FFatTiger",
+      "stars": 7,
+      "forks": 0,
+      "language": "JavaScript",
+      "githubIdentity": {
+        "databaseId": 1375538757,
+        "nodeId": "R_kgDOUf0ORQ"
+      },
+      "date": "2026-09-18",
+      "jevAbout": 0.97,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.92,
+      "jevEvidence": {
+        "repo": "ffattiger/new-api-plugin-typesafe",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.97,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.92,
+          "category": "sdk"
+        },
+        "sha": "8d5e60eed63975022e024f5d169b1725fb36dd3c",
+        "evidenceUrl": "https://github.com/ffattiger/new-api-plugin-typesafe/blob/8d5e60eed63975022e024f5d169b1725fb36dd3c/README.md",
+        "evidenceSha256": "c58d74cf4ff7e111784fb73a8276d1d4fd6f5be10c135b70a2c89a93b223e47f",
+        "evidenceLinks": [
+          {
+            "url": "https://github.com/ffattiger/new-api-plugin-typesafe/blob/8d5e60eed63975022e024f5d169b1725fb36dd3c/README.md",
+            "path": "README.md",
+            "sha256": "6a9bf105dc87eb002f2ef5004fbf0a6aaf31af6875b7d6022fc53d8be490b4c1"
+          }
+        ],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-06T07:38:58.019Z"
+      }
+    }
+  },
+  {
+    "id": "gh-12-kilian-group-decisionrag",
+    "type": "github",
+    "title": "DecisionRAG",
+    "summary": "DecisionRAG: TypeSafe Jev ecosystem repository.",
+    "tags": [
+      "jev",
+      "python"
+    ],
+    "category": "research",
+    "url": "https://github.com/kilian-group/DecisionRAG",
+    "sourceMeta": {
+      "repo": "kilian-group/DecisionRAG",
+      "author": "kilian-group",
+      "stars": 1,
+      "forks": 0,
+      "language": "Python",
+      "githubIdentity": {
+        "databaseId": 1456650239,
+        "nodeId": "R_kgDOVtK3_w"
+      },
+      "date": "2026-11-13",
+      "jevAbout": 0.95,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.96,
+      "jevEvidence": {
+        "repo": "kilian-group/decisionrag",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.95,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.96,
+          "category": "research"
+        },
+        "sha": "87c14f6582914052763b56fade1f70a493268eb7",
+        "evidenceUrl": "https://github.com/kilian-group/decisionrag/blob/87c14f6582914052763b56fade1f70a493268eb7/README.md",
+        "evidenceSha256": "27db5f61b85b563c86956af78ecd5b89e2eb277378646f9936ca62074c8b2368",
+        "evidenceLinks": [
+          {
+            "url": "https://github.com/kilian-group/decisionrag/blob/87c14f6582914052763b56fade1f70a493268eb7/decisionrag/judge/openrouter.py",
+            "path": "decisionrag/judge/openrouter.py",
+            "sha256": "759f90e72c5751fa87254b4cb74c0ab88d0d4b5dc50b8c72a2c20edd720abead"
+          }
+        ],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-06T07:38:58.019Z"
+      }
+    }
+  },
+  {
+    "id": "gh-9-trungdq88-youtube-sponsor-detection",
+    "type": "github",
+    "title": "youtube-sponsor-detection",
+    "summary": "Detect youtube sponsor segment with live audio and transcript powered by Jev",
+    "tags": [
+      "jev",
+      "javascript"
+    ],
+    "category": "applications",
+    "url": "https://github.com/trungdq88/youtube-sponsor-detection",
+    "sourceMeta": {
+      "repo": "trungdq88/youtube-sponsor-detection",
+      "author": "trungdq88",
+      "stars": 118,
+      "forks": 16,
+      "language": "JavaScript",
+      "githubIdentity": {
+        "databaseId": 1375177733,
+        "nodeId": "R_kgDOUfeMBQ"
+      },
+      "date": "2026-09-17",
+      "jevAbout": 0.98,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.97,
+      "jevEvidence": {
+        "repo": "trungdq88/youtube-sponsor-detection",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.98,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.97,
+          "category": "applications"
+        },
+        "sha": "de01f0568d043035889a296a61ce21e0accc8b16",
+        "evidenceUrl": "https://github.com/trungdq88/youtube-sponsor-detection/blob/de01f0568d043035889a296a61ce21e0accc8b16/README.md",
+        "evidenceSha256": "cbefbd75683d8709edd30e4f8ba1f546bb8bc5fbd6703d7485a06bee7d429a5f",
+        "evidenceLinks": [
+          {
+            "url": "https://github.com/trungdq88/youtube-sponsor-detection/blob/de01f0568d043035889a296a61ce21e0accc8b16/server.js",
+            "path": "server.js",
+            "sha256": "ce150809ac6fa9059dd15f330acc1d2cee745a635a23022b314d497d1b063370"
+          }
+        ],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-06T07:38:58.019Z"
+      }
+    }
+  },
+  {
+    "id": "gh-7-danvega-jev-comment-moderation",
+    "type": "github",
+    "title": "jev-comment-moderation",
+    "summary": "Comment moderation with the Spring AI 2.1 Decision API and TypeSafe Jev",
+    "tags": [
+      "jev",
+      "java"
+    ],
+    "category": "resources",
+    "url": "https://github.com/danvega/jev-comment-moderation",
+    "sourceMeta": {
+      "repo": "danvega/jev-comment-moderation",
+      "author": "danvega",
+      "stars": 1,
+      "forks": 2,
+      "language": "Java",
+      "githubIdentity": {
+        "databaseId": 1469197769,
+        "nodeId": "R_kgDOV5ItyQ"
+      },
+      "date": "2026-11-23",
+      "jevAbout": 0.97,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.92,
+      "jevEvidence": {
+        "repo": "danvega/jev-comment-moderation",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.97,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.92,
+          "category": "resources"
+        },
+        "sha": "6b93d0c7c75092273d54587eca75c0f12eb85492",
+        "evidenceUrl": "https://github.com/danvega/jev-comment-moderation/blob/6b93d0c7c75092273d54587eca75c0f12eb85492/README.md",
+        "evidenceSha256": "b8cd0b0bae7ac8b579ddd552b7d21207afd4d3c1bbd79b311493195a072f509f",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-06T07:38:58.019Z"
+      }
+    }
+  },
+  {
+    "id": "gh-9-eventumai-jev-builds",
+    "type": "github",
+    "title": "jev-builds",
+    "summary": "Decision model builds: Jev, TypeSafe's System One model, measured against a baseline by engineers who build with Eventum.",
+    "tags": [
+      "jev",
+      "decision-models",
+      "evaluation",
+      "system-one",
+      "typesafe"
+    ],
+    "category": "directories",
+    "url": "https://github.com/EventumAI/jev-builds",
+    "sourceMeta": {
+      "repo": "EventumAI/jev-builds",
+      "author": "EventumAI",
+      "stars": 1,
+      "forks": 0,
+      "language": null,
+      "githubIdentity": {
+        "databaseId": 1460871955,
+        "nodeId": "R_kgDOVxMjEw"
+      },
+      "date": "2026-11-17",
+      "jevAbout": 0.98,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.98,
+      "jevEvidence": {
+        "repo": "eventumai/jev-builds",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.98,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.98,
+          "category": "directories"
+        },
+        "sha": "e17320c068b6a0b4daef5a46c0dc0e7aaa7a4aaf",
+        "evidenceUrl": "https://github.com/eventumai/jev-builds/blob/e17320c068b6a0b4daef5a46c0dc0e7aaa7a4aaf/README.md",
+        "evidenceSha256": "c1c8ba8f4d8e10fc01830e468ba257f857fd4e9eb176f4cdb9130a9457339641",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-06T07:38:58.019Z"
+      }
+    }
+  },
+  {
+    "id": "gh-5-m-esm-fast-jev-compaction",
+    "type": "github",
+    "title": "fast-jev-compaction",
+    "summary": "Private fork of alepee/fast-jev-compaction: Jev-scored /compact for Claude Code, with a content-free event log, replay and report CLIs",
+    "tags": [
+      "jev",
+      "typescript"
+    ],
+    "category": "developer",
+    "url": "https://github.com/m-esm/fast-jev-compaction",
+    "sourceMeta": {
+      "repo": "m-esm/fast-jev-compaction",
+      "author": "m-esm",
+      "stars": 1,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubIdentity": {
+        "databaseId": 1378763350,
+        "nodeId": "R_kgDOUi5CVg"
+      },
+      "date": "2026-09-20",
+      "jevAbout": 0.96,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.92,
+      "jevEvidence": {
+        "repo": "m-esm/fast-jev-compaction",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.96,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.92,
+          "category": "developer"
+        },
+        "sha": "0069bc549014a49077ad10761c3ff5ecac4f100c",
+        "evidenceUrl": "https://github.com/m-esm/fast-jev-compaction/blob/0069bc549014a49077ad10761c3ff5ecac4f100c/README.md",
+        "evidenceSha256": "220ae0ac3c3ab7bc6a99bad39480d9546430f88dc541b8bcb6d7f8112594e6b0",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-06T07:38:58.019Z"
+      }
+    }
+  },
+  {
+    "id": "gh-12-wang-junjian-tetris-jev",
+    "type": "github",
+    "title": "tetris-jev",
+    "summary": "让 AI 自己玩游戏！Jev 集成开发：俄罗斯方块",
+    "tags": [
+      "jev",
+      "javascript"
+    ],
+    "category": "applications",
+    "url": "https://github.com/wang-junjian/tetris-jev",
+    "sourceMeta": {
+      "repo": "wang-junjian/tetris-jev",
+      "author": "wang-junjian",
+      "stars": 2,
+      "forks": 0,
+      "language": "JavaScript",
+      "githubIdentity": {
+        "databaseId": 1383006837,
+        "nodeId": "R_kgDOUm8CdQ"
+      },
+      "date": "2026-09-23",
+      "jevAbout": 0.97,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.98,
+      "jevEvidence": {
+        "repo": "wang-junjian/tetris-jev",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.97,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.98,
+          "category": "applications"
+        },
+        "sha": "5da707711376b15c666d5783b58ef8b1239057a0",
+        "evidenceUrl": "https://github.com/wang-junjian/tetris-jev/blob/5da707711376b15c666d5783b58ef8b1239057a0/README.md",
+        "evidenceSha256": "d3d0642aa61469c6c9f61b326b0aeedfe4e2ea30718411e23f8a4154798c568d",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-06T07:38:58.019Z"
+      }
+    }
+  },
+  {
+    "id": "gh-11-alphastack1-ts-primitives-demo",
+    "type": "github",
+    "title": "TS-PRIMITIVES-DEMO",
+    "summary": "An interactive demo of TypeSafe's four Jev primitives.",
+    "tags": [
+      "jev",
+      "javascript"
+    ],
+    "category": "resources",
+    "url": "https://github.com/alphastack1/TS-PRIMITIVES-DEMO",
+    "sourceMeta": {
+      "repo": "alphastack1/TS-PRIMITIVES-DEMO",
+      "author": "alphastack1",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "githubIdentity": {
+        "databaseId": 1468968510,
+        "nodeId": "R_kgDOV46uPg"
+      },
+      "date": "2026-11-23",
+      "jevAbout": 0.97,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.98,
+      "jevEvidence": {
+        "repo": "alphastack1/ts-primitives-demo",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.97,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.98,
+          "category": "resources"
+        },
+        "sha": "6dc0bb42619324a25e5ddea4db231a156deec3c9",
+        "evidenceUrl": "https://github.com/alphastack1/ts-primitives-demo/blob/6dc0bb42619324a25e5ddea4db231a156deec3c9/README.md",
+        "evidenceSha256": "154e83e8ef680c6a6aac23858768b7c8dacf803941a83b749c9ea5f82bf8416f",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-06T07:38:58.019Z"
+      }
+    }
+  },
+  {
+    "id": "gh-13-ashishdhillon-jevrag-workbench",
+    "type": "github",
+    "title": "jevrag-workbench",
+    "summary": "Side-by-side evaluation workbench comparing Naive Vector RAG vs. 3-Stage Jev-Gated Modular RAG",
+    "tags": [
+      "jev",
+      "typescript"
+    ],
+    "category": "research",
+    "url": "https://github.com/ashishdhillon/jevrag-workbench",
+    "sourceMeta": {
+      "repo": "ashishdhillon/jevrag-workbench",
+      "author": "ashishdhillon",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubIdentity": {
+        "databaseId": 1468355250,
+        "nodeId": "R_kgDOV4VSsg"
+      },
+      "date": "2026-11-23",
+      "jevAbout": 0.9,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.94,
+      "jevEvidence": {
+        "repo": "ashishdhillon/jevrag-workbench",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.9,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.94,
+          "category": "research"
+        },
+        "sha": "e1e7d4c0791789f7eb550f166251b49a6af3beb0",
+        "evidenceUrl": "https://github.com/ashishdhillon/jevrag-workbench/blob/e1e7d4c0791789f7eb550f166251b49a6af3beb0/README.md",
+        "evidenceSha256": "92a5835005da88c630b9084a2246e2a5d79def9b7fffd0147e02579862ae1a7f",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-06T07:38:58.019Z"
+      }
+    }
+  },
+  {
+    "id": "gh-10-craigels07-whos-jev-demo",
+    "type": "github",
+    "title": "whos-jev-demo",
+    "summary": "Who's Jev demo",
+    "tags": [
+      "jev",
+      "typescript"
+    ],
+    "category": "resources",
+    "url": "https://github.com/Craigels07/whos-jev-demo",
+    "sourceMeta": {
+      "repo": "Craigels07/whos-jev-demo",
+      "author": "Craigels07",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubIdentity": {
+        "databaseId": 1401868650,
+        "nodeId": "R_kgDOU47Rag"
+      },
+      "date": "2026-10-02",
+      "jevAbout": 0.98,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.98,
+      "jevEvidence": {
+        "repo": "craigels07/whos-jev-demo",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.98,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.98,
+          "category": "resources"
+        },
+        "sha": "228c36c86e88a6df81025a692bcffdf911d375a1",
+        "evidenceUrl": "https://github.com/craigels07/whos-jev-demo/blob/228c36c86e88a6df81025a692bcffdf911d375a1/README.md",
+        "evidenceSha256": "eb7f84edf7319dc740c6af2dcaf6846d9e5a4fee69c16a007e23e71736d7cf44",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-06T07:38:58.019Z"
+      }
+    }
+  },
+  {
+    "id": "gh-7-hushink-olaya",
+    "type": "github",
+    "title": "olaya",
+    "summary": "olaya: TypeSafe Jev ecosystem repository.",
+    "tags": [
+      "jev",
+      "rust"
+    ],
+    "category": "alternatives",
+    "url": "https://github.com/hushink/olaya",
+    "sourceMeta": {
+      "repo": "hushink/olaya",
+      "author": "hushink",
+      "stars": 0,
+      "forks": 0,
+      "language": "Rust",
+      "githubIdentity": {
+        "databaseId": 1466694726,
+        "nodeId": "R_kgDOV2v8Rg"
+      },
+      "date": "2026-11-21",
+      "jevAbout": 0.96,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.98,
+      "jevEvidence": {
+        "repo": "hushink/olaya",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.96,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.98,
+          "category": "alternatives"
+        },
+        "sha": "c14b862f6654dd616908dca0ef586e99cbc875f3",
+        "evidenceUrl": "https://github.com/hushink/olaya/blob/c14b862f6654dd616908dca0ef586e99cbc875f3/README.md",
+        "evidenceSha256": "18d080ed9c03f8781488701534c9dc88caa8ab611b9de4fe1dce598e34c3e778",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-06T07:38:58.019Z"
+      }
+    }
+  },
+  {
+    "id": "gh-23-perseoagencyautomations-n8n-nodes-jev-gate",
+    "type": "github",
+    "title": "n8n-nodes-jev-gate",
+    "summary": "Nó da comunidade do n8n para o Jev (TypeSafe), com portão de confiança: segue as respostas seguras, manda o resto para revisão e calibra o limite com os seus dados.",
+    "tags": [
+      "jev",
+      "confidence-threshold",
+      "human-in-the-loop",
+      "llm",
+      "n8n",
+      "n8n-community-node-package",
+      "npm-package",
+      "typesafe"
+    ],
+    "category": "agents",
+    "url": "https://github.com/PerseoAgencyAutomations/n8n-nodes-jev-gate",
+    "sourceMeta": {
+      "repo": "PerseoAgencyAutomations/n8n-nodes-jev-gate",
+      "author": "PerseoAgencyAutomations",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubIdentity": {
+        "databaseId": 1382556406,
+        "nodeId": "R_kgDOUmgi9g"
+      },
+      "date": "2026-09-23",
+      "jevAbout": 0.96,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.98,
+      "jevEvidence": {
+        "repo": "perseoagencyautomations/n8n-nodes-jev-gate",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.96,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.98,
+          "category": "agents"
+        },
+        "sha": "e8bb331ed4f0996828926ee3701c4f4c33dddb64",
+        "evidenceUrl": "https://github.com/perseoagencyautomations/n8n-nodes-jev-gate/blob/e8bb331ed4f0996828926ee3701c4f4c33dddb64/README.md",
+        "evidenceSha256": "a49bc7d80003af2699415b62e0199fbad551d2badf47d3ed1f9a5ce5fc79afe0",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-06T07:38:58.019Z"
+      }
+    }
+  },
+  {
+    "id": "gh-10-quietlight-nu_plugin_jev",
+    "type": "github",
+    "title": "nu_plugin_jev",
+    "summary": "Nushell plugin: TypeSafe Jev typed judgments",
+    "tags": [
+      "jev",
+      "rust"
+    ],
+    "category": "sdk",
+    "url": "https://github.com/quietlight/nu_plugin_jev",
+    "sourceMeta": {
+      "repo": "quietlight/nu_plugin_jev",
+      "author": "quietlight",
+      "stars": 0,
+      "forks": 0,
+      "language": "Rust",
+      "githubIdentity": {
+        "databaseId": 1468130938,
+        "nodeId": "R_kgDOV4Hmeg"
+      },
+      "date": "2026-11-23",
+      "jevAbout": 0.98,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.96,
+      "jevEvidence": {
+        "repo": "quietlight/nu_plugin_jev",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.98,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.96,
+          "category": "sdk"
+        },
+        "sha": "e84c16ec5101e7cf7ba380605093464806eafa0c",
+        "evidenceUrl": "https://github.com/quietlight/nu_plugin_jev/blob/e84c16ec5101e7cf7ba380605093464806eafa0c/README.md",
+        "evidenceSha256": "d5845d9647063501f493cd29b49f108b71c8558445c7cd690ba247658a5dca33",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-06T07:38:58.019Z"
+      }
+    }
+  },
+  {
+    "id": "gh-13-rhys-lindmark-model-router-workshop",
+    "type": "github",
+    "title": "model-router-workshop",
+    "summary": "Don't ask the model which model: route prompts with Jev's judgments and a truth table in code. A 15-minute AI Engineer workshop with slides, starter and solution.",
+    "tags": [
+      "jev",
+      "html"
+    ],
+    "category": "resources",
+    "url": "https://github.com/Rhys-Lindmark/model-router-workshop",
+    "sourceMeta": {
+      "repo": "Rhys-Lindmark/model-router-workshop",
+      "author": "Rhys-Lindmark",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "githubIdentity": {
+        "databaseId": 1468235388,
+        "nodeId": "R_kgDOV4N-fA"
+      },
+      "date": "2026-11-23",
+      "jevAbout": 0.96,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.94,
+      "jevEvidence": {
+        "repo": "rhys-lindmark/model-router-workshop",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.96,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.94,
+          "category": "resources"
+        },
+        "sha": "2024809cded2cb4daf81a510c2595305d1b7d2eb",
+        "evidenceUrl": "https://github.com/rhys-lindmark/model-router-workshop/blob/2024809cded2cb4daf81a510c2595305d1b7d2eb/README.md",
+        "evidenceSha256": "ac3e4e2e6e8f6166d5d8182a48ae2d840f650eb71269976987ae7871ce1cae61",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-06T07:38:58.019Z"
+      }
+    }
+  },
+  {
+    "id": "gh-6-xyyhhh-hermes-wechat-router",
+    "type": "github",
+    "title": "hermes-wechat-router",
+    "summary": "hermes-wechat-router: TypeSafe Jev ecosystem repository.",
+    "tags": [
+      "jev",
+      "python"
+    ],
+    "category": "agents",
+    "url": "https://github.com/xyyhhh/hermes-wechat-router",
+    "sourceMeta": {
+      "repo": "xyyhhh/hermes-wechat-router",
+      "author": "xyyhhh",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "githubIdentity": {
+        "databaseId": 1445378959,
+        "nodeId": "R_kgDOVia7jw"
+      },
+      "date": "2026-11-04",
+      "jevAbout": 0.95,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.91,
+      "jevEvidence": {
+        "repo": "xyyhhh/hermes-wechat-router",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.95,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.91,
+          "category": "agents"
+        },
+        "sha": "7b112fcbbaa0251e0e64491c4d3ac1286e23f0e5",
+        "evidenceUrl": "https://github.com/xyyhhh/hermes-wechat-router/blob/7b112fcbbaa0251e0e64491c4d3ac1286e23f0e5/README.md",
+        "evidenceSha256": "854e668b53dfc3eaa4440a39285f18a9880743a5fa86df011da70ca9e1531fad",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-06T07:38:58.019Z"
+      }
+    }
+  },
+  {
+    "id": "gh-13-pavlovdevelop-jev-system-seo",
+    "type": "github",
+    "title": "jev-system-seo",
+    "summary": "jev-system-seo: TypeSafe Jev ecosystem repository.",
+    "tags": [
+      "jev",
+      "typescript"
+    ],
+    "category": "applications",
+    "url": "https://github.com/pavlovdevelop/jev-system-seo",
+    "sourceMeta": {
+      "repo": "pavlovdevelop/jev-system-seo",
+      "author": "pavlovdevelop",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubIdentity": {
+        "databaseId": 1406297758,
+        "nodeId": "R_kgDOU9Jmng"
+      },
+      "date": "2026-10-05",
+      "jevAbout": 0.95,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.94,
+      "jevEvidence": {
+        "repo": "pavlovdevelop/jev-system-seo",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.95,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.94,
+          "category": "applications"
+        },
+        "sha": "f01ac2c73dcf02403a5ca6b25ca7f6ea8798c58e",
+        "evidenceUrl": "https://github.com/pavlovdevelop/jev-system-seo/blob/f01ac2c73dcf02403a5ca6b25ca7f6ea8798c58e/README.md",
+        "evidenceSha256": "2ce98cc58eafa44f0cf2d8fc552a1b4fb66920b4b48ec79a3fba0abc0a9231b4",
+        "evidenceLinks": [
+          {
+            "url": "https://github.com/pavlovdevelop/jev-system-seo/blob/f01ac2c73dcf02403a5ca6b25ca7f6ea8798c58e/tests/unit/jev-client.test.ts",
+            "path": "tests/unit/jev-client.test.ts",
+            "sha256": "730b161e7972a674c85bb13aa627808d620668d48fe40f7de44fc7278a051154"
+          },
+          {
+            "url": "https://github.com/pavlovdevelop/jev-system-seo/blob/f01ac2c73dcf02403a5ca6b25ca7f6ea8798c58e/src/server/audit/page-judge.ts",
+            "path": "src/server/audit/page-judge.ts",
+            "sha256": "81716a2b317dd804ee49fd8a3b6bec8f148d5718c7fccb73563a4801e74b63a5"
+          },
+          {
+            "url": "https://github.com/pavlovdevelop/jev-system-seo/blob/f01ac2c73dcf02403a5ca6b25ca7f6ea8798c58e/tests/helpers/fake-jev.ts",
+            "path": "tests/helpers/fake-jev.ts",
+            "sha256": "b97dac296edce1290575cdf98cb4d35d6cf13a0298159a53d95ae350e2f817c1"
+          }
+        ],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-06T07:38:58.019Z"
+      }
+    }
+  },
+  {
+    "id": "gh-7-shmulc8-jev-game-lab",
+    "type": "github",
+    "title": "jev-game-lab",
+    "summary": "Recorded JEV Snake and Tetris experiments, code baselines, and static replay viewers.",
+    "tags": [
+      "jev",
+      "html"
+    ],
+    "category": "research",
+    "url": "https://github.com/shmulc8/jev-game-lab",
+    "sourceMeta": {
+      "repo": "shmulc8/jev-game-lab",
+      "author": "shmulc8",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "githubIdentity": {
+        "databaseId": 1446212337,
+        "nodeId": "R_kgDOVjNy8Q"
+      },
+      "date": "2026-11-04",
+      "jevAbout": 0.96,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.97,
+      "jevEvidence": {
+        "repo": "shmulc8/jev-game-lab",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.96,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.97,
+          "category": "research"
+        },
+        "sha": "514028f3401b4b6e6daad932b4b0b225018064b7",
+        "evidenceUrl": "https://github.com/shmulc8/jev-game-lab/blob/514028f3401b4b6e6daad932b4b0b225018064b7/README.md",
+        "evidenceSha256": "c6e2dd531d4293647a201bfadebec5e7342336aeb022ad57dca9be879b467828",
+        "evidenceLinks": [
+          {
+            "url": "https://github.com/shmulc8/jev-game-lab/blob/514028f3401b4b6e6daad932b4b0b225018064b7/jevhttp.py",
+            "path": "jevhttp.py",
+            "sha256": "280598778940f47639bfccfde26c42fc863b7265fac1129366eb730ac079cc3b"
+          }
+        ],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-06T07:38:58.019Z"
+      }
+    }
+  },
+  {
+    "id": "gh-5-tdual-fuzzyif",
+    "type": "github",
+    "title": "fuzzyif",
+    "summary": "fuzzyif: TypeSafe Jev ecosystem repository.",
+    "tags": [
+      "jev",
+      "python"
+    ],
+    "category": "sdk",
+    "url": "https://github.com/Tdual/fuzzyif",
+    "sourceMeta": {
+      "repo": "Tdual/fuzzyif",
+      "author": "Tdual",
+      "stars": 2,
+      "forks": 1,
+      "language": "Python",
+      "githubIdentity": {
+        "databaseId": 1376794866,
+        "nodeId": "R_kgDOUhA48g"
+      },
+      "date": "2026-09-19",
+      "jevAbout": 0.95,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.98,
+      "jevEvidence": {
+        "repo": "tdual/fuzzyif",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.95,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.98,
+          "category": "sdk"
+        },
+        "sha": "7188aa9a6c4e7d7492cc5879ac574b2612412509",
+        "evidenceUrl": "https://github.com/tdual/fuzzyif/blob/7188aa9a6c4e7d7492cc5879ac574b2612412509/README.md",
+        "evidenceSha256": "8592a13f53e095c13a6dd7cff5326f0f1accce241cf2c3de884c964b49d23275",
+        "evidenceLinks": [
+          {
+            "url": "https://github.com/tdual/fuzzyif/blob/7188aa9a6c4e7d7492cc5879ac574b2612412509/tests/test_config.py",
+            "path": "tests/test_config.py",
+            "sha256": "844e2cf1cc5857748747b7b17f2f052d7130dae8744c525d24efbf11cfa1dc74"
+          }
+        ],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-06T07:38:58.019Z"
+      }
+    }
+  },
+  {
+    "id": "gh-18-william-ragnarsson-jev-events",
+    "type": "github",
+    "title": "jev-events",
+    "summary": "jev-events: TypeSafe Jev ecosystem repository.",
+    "tags": [
+      "jev",
+      "typescript"
+    ],
+    "category": "sdk",
+    "url": "https://github.com/william-ragnarsson/jev-events",
+    "sourceMeta": {
+      "repo": "william-ragnarsson/jev-events",
+      "author": "william-ragnarsson",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubIdentity": {
+        "databaseId": 1389923307,
+        "nodeId": "R_kgDOUtiL6w"
+      },
+      "date": "2026-09-27",
+      "jevAbout": 0.97,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.96,
+      "jevEvidence": {
+        "repo": "william-ragnarsson/jev-events",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.97,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.96,
+          "category": "sdk"
+        },
+        "sha": "7715d5cd1b05a84a5afca8eb946fe6a4ef3b7891",
+        "evidenceUrl": "https://github.com/william-ragnarsson/jev-events/blob/7715d5cd1b05a84a5afca8eb946fe6a4ef3b7891/README.md",
+        "evidenceSha256": "7d5d55a772cc0a0e53a2d278b0c619079eac83cc890f2743e19ff16245d11849",
+        "evidenceLinks": [
+          {
+            "url": "https://github.com/william-ragnarsson/jev-events/blob/7715d5cd1b05a84a5afca8eb946fe6a4ef3b7891/packages/core/src/monitor/run.ts",
+            "path": "packages/core/src/monitor/run.ts",
+            "sha256": "4f5685346a7361f0b6374bc9fc4cb9b8b48ff10713a323f32dd1910c7648122d"
+          },
+          {
+            "url": "https://github.com/william-ragnarsson/jev-events/blob/7715d5cd1b05a84a5afca8eb946fe6a4ef3b7891/packages/core/src/cli/format.ts",
+            "path": "packages/core/src/cli/format.ts",
+            "sha256": "c7270b8f7e5cedf3e565784a9f8b49167353862e102554f3dfb7a24626d08c8f"
+          }
+        ],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-06T07:38:58.019Z"
+      }
+    }
+  },
+  {
+    "id": "gh-11-eidos-space-eidos-smart-actions-plugin",
+    "type": "github",
+    "title": "eidos-smart-actions-plugin",
+    "summary": "Jev-powered classification, scoring and actions for Eidos Lite",
+    "tags": [
+      "jev",
+      "typescript"
+    ],
+    "category": "developer",
+    "url": "https://github.com/eidos-space/eidos-smart-actions-plugin",
+    "sourceMeta": {
+      "repo": "eidos-space/eidos-smart-actions-plugin",
+      "author": "eidos-space",
+      "stars": 1,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubIdentity": {
+        "databaseId": 1381761890,
+        "nodeId": "R_kgDOUlwDYg"
+      },
+      "date": "2026-09-22",
+      "jevAbout": 0.95,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.94,
+      "jevEvidence": {
+        "repo": "eidos-space/eidos-smart-actions-plugin",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.95,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.94,
+          "category": "developer"
+        },
+        "sha": "05d0654a1fb84045a3b95fb437f7d3097b9074bb",
+        "evidenceUrl": "https://github.com/eidos-space/eidos-smart-actions-plugin/blob/05d0654a1fb84045a3b95fb437f7d3097b9074bb/README.md",
+        "evidenceSha256": "864e3cfaae417fb21dc0a58f4864b83b077701cacd9c45b9775c11fa7221bb0f",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-06T07:38:58.019Z"
+      }
+    }
+  },
+  {
+    "id": "gh-7-azoies1-letsdecide",
+    "type": "github",
+    "title": "LetsDecide",
+    "summary": "LetsDecide: TypeSafe Jev ecosystem repository.",
+    "tags": [
+      "jev",
+      "rust"
+    ],
+    "category": "sdk",
+    "url": "https://github.com/Azoies1/LetsDecide",
+    "sourceMeta": {
+      "repo": "Azoies1/LetsDecide",
+      "author": "Azoies1",
+      "stars": 1,
+      "forks": 0,
+      "language": "Rust",
+      "githubIdentity": {
+        "databaseId": 1463399896,
+        "nodeId": "R_kgDOVzm12A"
+      },
+      "date": "2026-11-18",
+      "jevAbout": 0.97,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.97,
+      "jevEvidence": {
+        "repo": "azoies1/letsdecide",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.97,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.97,
+          "category": "sdk"
+        },
+        "sha": "09879711c54531aac30dbdabf42b2e1af2ef62d1",
+        "evidenceUrl": "https://github.com/azoies1/letsdecide/blob/09879711c54531aac30dbdabf42b2e1af2ef62d1/README.md",
+        "evidenceSha256": "59664f1aed06a2e90656ed877c7fe97bfa3fd429cd953ce0cea9a99ebddb41d7",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-06T07:38:58.019Z"
+      }
+    }
+  },
+  {
+    "id": "gh-8-lasimeri-xks-toolintercept-folder_mngmt",
+    "type": "github",
+    "title": "xks-toolintercept-folder_mngmt",
+    "summary": "Folder and naming decisions for coding agents, asked of a Jev-like model by a fixed standard (xks-folder/1): MCP server and Claude Code hook over any System One server",
+    "tags": [
+      "jev",
+      "rust"
+    ],
+    "category": "developer",
+    "url": "https://github.com/Lasimeri/xks-toolintercept-folder_mngmt",
+    "sourceMeta": {
+      "repo": "Lasimeri/xks-toolintercept-folder_mngmt",
+      "author": "Lasimeri",
+      "stars": 0,
+      "forks": 0,
+      "language": "Rust",
+      "githubIdentity": {
+        "databaseId": 1466848203,
+        "nodeId": "R_kgDOV25Tyw"
+      },
+      "date": "2026-11-21",
+      "jevAbout": 0.92,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.94,
+      "jevEvidence": {
+        "repo": "lasimeri/xks-toolintercept-folder_mngmt",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.92,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.94,
+          "category": "developer"
+        },
+        "sha": "6ccab6f667b2f082f39aa697037112220c3e7052",
+        "evidenceUrl": "https://github.com/lasimeri/xks-toolintercept-folder_mngmt/blob/6ccab6f667b2f082f39aa697037112220c3e7052/README.md",
+        "evidenceSha256": "31e23741837acee57cc434a4f6b5f135349bf6f8fe01f1c20524ba962e2c4c9c",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-06T07:38:58.019Z"
+      }
+    }
+  },
+  {
+    "id": "gh-12-rmartinshort-txt2sql_evaluation",
+    "type": "github",
+    "title": "txt2sql_evaluation",
+    "summary": "Evaluation harness for multi-step text2SQL generation",
+    "tags": [
+      "jev",
+      "python"
+    ],
+    "category": "research",
+    "url": "https://github.com/rmartinshort/txt2sql_evaluation",
+    "sourceMeta": {
+      "repo": "rmartinshort/txt2sql_evaluation",
+      "author": "rmartinshort",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "githubIdentity": {
+        "databaseId": 1459322647,
+        "nodeId": "R_kgDOVvt_Fw"
+      },
+      "date": "2026-11-15",
+      "jevAbout": 0.92,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.92,
+      "jevEvidence": {
+        "repo": "rmartinshort/txt2sql_evaluation",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.92,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.92,
+          "category": "research"
+        },
+        "sha": "c626a4efb08f243ab6c4f9702d0e847cc602bfe6",
+        "evidenceUrl": "https://github.com/rmartinshort/txt2sql_evaluation/blob/c626a4efb08f243ab6c4f9702d0e847cc602bfe6/README.md",
+        "evidenceSha256": "bc090c2b9232f1bb01e0dd8bf9228b3f00515d73395e208fb8f0e77f5af89921",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-06T07:38:58.019Z"
+      }
+    }
+  },
+  {
+    "id": "gh-9-gptchatly-forma",
+    "type": "github",
+    "title": "Forma",
+    "summary": "Forma: TypeSafe Jev ecosystem repository.",
+    "tags": [
+      "jev",
+      "javascript"
+    ],
+    "category": "applications",
+    "url": "https://github.com/GPTchatly/Forma",
+    "sourceMeta": {
+      "repo": "GPTchatly/Forma",
+      "author": "GPTchatly",
+      "stars": 29,
+      "forks": 3,
+      "language": "JavaScript",
+      "githubIdentity": {
+        "databaseId": 1396352624,
+        "nodeId": "R_kgDOUzqmcA"
+      },
+      "date": "2026-09-29",
+      "jevAbout": 0.92,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.92,
+      "jevEvidence": {
+        "repo": "gptchatly/forma",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.92,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.92,
+          "category": "applications"
+        },
+        "sha": "1f7c3bc449b4e3fda252e22b4587372b90cb9860",
+        "evidenceUrl": "https://github.com/gptchatly/forma/blob/1f7c3bc449b4e3fda252e22b4587372b90cb9860/README.md",
+        "evidenceSha256": "f9f85313c869ad6f4a1f0734055b458fd5093ae6167bfec141ac51310fa3ff7d",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-06T07:38:58.019Z"
+      }
+    }
+  },
+  {
+    "id": "gh-12-evan-py-chen-jev-survey",
+    "type": "github",
+    "title": "jev-survey",
+    "summary": "A Survey on Jev: Prior Research, Adaptation Costs, and Evidence of System One Models (preprint, v0.5)",
+    "tags": [
+      "jev",
+      "tex"
+    ],
+    "category": "research",
+    "url": "https://github.com/evan-py-chen/jev-survey",
+    "sourceMeta": {
+      "repo": "evan-py-chen/jev-survey",
+      "author": "evan-py-chen",
+      "stars": 1,
+      "forks": 0,
+      "language": "TeX",
+      "githubIdentity": {
+        "databaseId": 1417978384,
+        "nodeId": "R_kgDOVISiEA"
+      },
+      "date": "2026-10-13",
+      "jevAbout": 0.96,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.94,
+      "jevEvidence": {
+        "repo": "evan-py-chen/jev-survey",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.96,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.94,
+          "category": "research"
+        },
+        "sha": "7541a9153e0439e9d337b718eb2f72aa8859fead",
+        "evidenceUrl": "https://github.com/evan-py-chen/jev-survey/blob/7541a9153e0439e9d337b718eb2f72aa8859fead/README.md",
+        "evidenceSha256": "0310f591013b807bb9a360fd005ba4e51b2d23cf8c8bb0f4905c4f19f5fef6eb",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-06T07:38:58.019Z"
+      }
+    }
+  },
+  {
+    "id": "gh-6-denrzv-service-request-triage",
+    "type": "github",
+    "title": "service-request-triage",
+    "summary": "service-request-triage: TypeSafe Jev ecosystem repository.",
+    "tags": [
+      "jev",
+      "java"
+    ],
+    "category": "agents",
+    "url": "https://github.com/denrzv/service-request-triage",
+    "sourceMeta": {
+      "repo": "denrzv/service-request-triage",
+      "author": "denrzv",
+      "stars": 0,
+      "forks": 0,
+      "language": "Java",
+      "githubIdentity": {
+        "databaseId": 1463212954,
+        "nodeId": "R_kgDOVzbbmg"
+      },
+      "date": "2026-11-18",
+      "jevAbout": 0.96,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.92,
+      "jevEvidence": {
+        "repo": "denrzv/service-request-triage",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.96,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.92,
+          "category": "agents"
+        },
+        "sha": "f591099033805e16433db045f6bfadc72dbe53ec",
+        "evidenceUrl": "https://github.com/denrzv/service-request-triage/blob/f591099033805e16433db045f6bfadc72dbe53ec/README.md",
+        "evidenceSha256": "26cdbf0372ba7216872b6664040ce1a2131ceca952b1ab01f5b08c16da17add4",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-06T07:38:58.019Z"
+      }
+    }
+  },
+  {
+    "id": "gh-9-fajarnuha-klassify",
+    "type": "github",
+    "title": "klassify",
+    "summary": "Kotlin Multiplatform DSL and SDK for Decision Models",
+    "tags": [
+      "jev",
+      "kotlin"
+    ],
+    "category": "sdk",
+    "url": "https://github.com/fajarnuha/klassify",
+    "sourceMeta": {
+      "repo": "fajarnuha/klassify",
+      "author": "fajarnuha",
+      "stars": 0,
+      "forks": 0,
+      "language": "Kotlin",
+      "githubIdentity": {
+        "databaseId": 1382460028,
+        "nodeId": "R_kgDOUmaqfA"
+      },
+      "date": "2026-09-22",
+      "jevAbout": 0.94,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.92,
+      "jevEvidence": {
+        "repo": "fajarnuha/klassify",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.94,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.92,
+          "category": "sdk"
+        },
+        "sha": "6c8d031b5bfdf45d202d200fa14b81c672783ecb",
+        "evidenceUrl": "https://github.com/fajarnuha/klassify/blob/6c8d031b5bfdf45d202d200fa14b81c672783ecb/README.md",
+        "evidenceSha256": "910d5f958511a4a969eab0363fea5e0fd6dbc159915fc0b9278b7246ddd6d9d3",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-06T07:38:58.019Z"
+      }
+    }
+  },
+  {
+    "id": "gh-13-josephpconley-jev-demo",
+    "type": "github",
+    "title": "jev-demo",
+    "summary": "Intro to Jev: decision-model talk slides, CLI tools, and local web demo",
+    "tags": [
+      "jev",
+      "javascript"
+    ],
+    "category": "resources",
+    "url": "https://github.com/josephpconley/jev-demo",
+    "sourceMeta": {
+      "repo": "josephpconley/jev-demo",
+      "author": "josephpconley",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "githubIdentity": {
+        "databaseId": 1466150275,
+        "nodeId": "R_kgDOV2Otgw"
+      },
+      "date": "2026-11-21",
+      "jevAbout": 0.94,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.96,
+      "jevEvidence": {
+        "repo": "josephpconley/jev-demo",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.94,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.96,
+          "category": "resources"
+        },
+        "sha": "94ead35a1ef45545470c492bb627e10e2c1131e0",
+        "evidenceUrl": "https://github.com/josephpconley/jev-demo/blob/94ead35a1ef45545470c492bb627e10e2c1131e0/README.md",
+        "evidenceSha256": "1f30bc845c77d4bdfd3cdf503e61a8634da947d9f4862b8076ee2dd1e201e28e",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-06T07:38:58.019Z"
+      }
+    }
+  },
+  {
+    "id": "gh-8-lasimeri-xks_jev-like_model_base",
+    "type": "github",
+    "title": "XKS_Jev-like_Model_Base",
+    "summary": "Jev-like typed judgments (noul / choice / score) from a local LLM's next-token distribution, on the CPU: Rust + llama.cpp (AVX2/FMA), TUI, System One HTTP; byte-identical to Intel-Phi-Jev's xks",
+    "tags": [
+      "jev",
+      "rust"
+    ],
+    "category": "alternatives",
+    "url": "https://github.com/Lasimeri/XKS_Jev-like_Model_Base",
+    "sourceMeta": {
+      "repo": "Lasimeri/XKS_Jev-like_Model_Base",
+      "author": "Lasimeri",
+      "stars": 0,
+      "forks": 0,
+      "language": "Rust",
+      "githubIdentity": {
+        "databaseId": 1466807478,
+        "nodeId": "R_kgDOV220tg"
+      },
+      "date": "2026-11-21",
+      "jevAbout": 0.94,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.91,
+      "jevEvidence": {
+        "repo": "lasimeri/xks_jev-like_model_base",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.94,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.91,
+          "category": "alternatives"
+        },
+        "sha": "e6b62c2a1baf34df6b8a8a70227fde42718a8827",
+        "evidenceUrl": "https://github.com/lasimeri/xks_jev-like_model_base/blob/e6b62c2a1baf34df6b8a8a70227fde42718a8827/README.md",
+        "evidenceSha256": "10bdeba3d01fbf8048d037c546cebe3e9cfbf88b5d7aec299b501ce9c497cc9f",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-06T07:38:58.019Z"
+      }
+    }
   }
 ]
