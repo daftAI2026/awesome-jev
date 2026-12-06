@@ -413,7 +413,7 @@
         "checkedAt": "2026-11-05T01:48:37.461Z"
       },
       "retryAt": "2026-12-11T08:46:34.820Z",
-      "stars": 36200
+      "stars": 36208
     },
     "pai-cuhk/sleepjev": {
       "status": "review",
@@ -753,7 +753,7 @@
         "checkedAt": "2026-12-04T08:46:34.820Z"
       },
       "retryAt": "2026-12-11T08:46:34.820Z",
-      "stars": 1652,
+      "stars": 1654,
       "reviewFingerprint": "f15dae5c6bb26c43e7b9edec0666ac40b49a75488c0e42f749f9e03c261bbc67",
       "modelReviewedAt": "2026-12-04T08:46:34.820Z"
     },
@@ -1121,7 +1121,7 @@
         "checkedAt": "2026-12-04T08:46:34.820Z"
       },
       "retryAt": "2026-12-11T08:46:34.820Z",
-      "stars": 8376
+      "stars": 8377
     },
     "rotsl/layaagent": {
       "status": "error",
@@ -1348,8 +1348,8 @@
     "thegovind/blink": {
       "status": "review",
       "discoveredAt": "2026-09-26T13:52:54.166Z",
-      "attempts": 10,
-      "checkedAt": "2026-11-29T12:35:27.884Z",
+      "attempts": 11,
+      "checkedAt": "2026-12-06T12:37:45.909Z",
       "lastReview": {
         "repo": "thegovind/blink",
         "status": "review",
@@ -1363,9 +1363,9 @@
         "evidenceUrl": "https://github.com/thegovind/blink/blob/b726d6588d63db3ae94c46ee724b3e555334ee0d/README.md",
         "evidenceSha256": "3c63768ac8b2990a3349a5f2874818912b0227754ffc618c1f4bc7ccc78ddb1e",
         "model": "jev-latest",
-        "checkedAt": "2026-11-29T12:35:27.884Z"
+        "checkedAt": "2026-12-06T12:37:45.909Z"
       },
-      "retryAt": "2026-12-06T12:35:27.884Z",
+      "retryAt": "2026-12-13T12:37:45.909Z",
       "stars": 0,
       "reviewFingerprint": "e734f49344c6e4558c8f6315a62dc54c62bc4e93923a3f4b1a2c0d794545c847",
       "modelReviewedAt": "2026-11-15T01:19:04.235Z"
@@ -1400,8 +1400,8 @@
     "lakoreai/sev": {
       "status": "review",
       "discoveredAt": "2026-09-26T18:42:48.900Z",
-      "attempts": 10,
-      "checkedAt": "2026-11-29T12:35:27.884Z",
+      "attempts": 11,
+      "checkedAt": "2026-12-06T12:37:45.909Z",
       "lastReview": {
         "repo": "lakoreai/sev",
         "status": "review",
@@ -1415,9 +1415,9 @@
         "evidenceUrl": "https://github.com/lakoreai/sev/blob/fefcfc33d01c08104dc3de0374ad4e5daf07f923/README.md",
         "evidenceSha256": "a292dc1d15402941d9467956c2749021635c988d017576d13a2ffdf2ac65ac64",
         "model": "jev-latest",
-        "checkedAt": "2026-11-29T12:35:27.884Z"
+        "checkedAt": "2026-12-06T12:37:45.909Z"
       },
-      "retryAt": "2026-12-06T12:35:27.884Z",
+      "retryAt": "2026-12-13T12:37:45.909Z",
       "stars": 1,
       "reviewFingerprint": "a269c3a78503c73d801cda978ecbc9f56a36db58f324fc31ec63a24693a7f227",
       "modelReviewedAt": "2026-11-15T01:19:04.235Z"
@@ -2135,19 +2135,19 @@
     "laurentvv/compare-ia-decision": {
       "status": "review",
       "discoveredAt": "2026-10-03T14:24:54.800Z",
-      "attempts": 9,
-      "checkedAt": "2026-11-29T12:35:27.884Z",
+      "attempts": 10,
+      "checkedAt": "2026-12-06T12:37:45.909Z",
       "lastReview": {
         "repo": "laurentvv/compare-ia-decision",
         "status": "review",
         "reason": "missing-open-source-license",
-        "sha": "dd703bf5e0eb21f67a8e907293cd072b77848177",
-        "evidenceUrl": "https://github.com/laurentvv/compare-ia-decision/blob/dd703bf5e0eb21f67a8e907293cd072b77848177/README.md",
+        "sha": "9a10bec18cff705d3484b101620db3117f01bdb8",
+        "evidenceUrl": "https://github.com/laurentvv/compare-ia-decision/blob/9a10bec18cff705d3484b101620db3117f01bdb8/README.md",
         "evidenceSha256": "ffbc5e4d62b60e36626adb1586727bc39760603c41aa68f38b40a58ef493ec85",
         "model": "jev-latest",
-        "checkedAt": "2026-11-29T12:35:27.884Z"
+        "checkedAt": "2026-12-06T12:37:45.909Z"
       },
-      "retryAt": "2026-12-06T12:35:27.884Z",
+      "retryAt": "2026-12-13T12:37:45.909Z",
       "stars": 0
     },
     "wuchengwei1996/jev-zh-tw-eval": {
@@ -2617,8 +2617,8 @@
     "academicgowndigitalclock977/laya-coreml": {
       "status": "review",
       "discoveredAt": "2026-10-10T19:30:28.998Z",
-      "attempts": 8,
-      "checkedAt": "2026-11-29T12:35:27.884Z",
+      "attempts": 9,
+      "checkedAt": "2026-12-06T12:37:45.909Z",
       "lastReview": {
         "repo": "academicgowndigitalclock977/laya-coreml",
         "status": "review",
@@ -2627,9 +2627,9 @@
         "evidenceUrl": "https://github.com/academicgowndigitalclock977/laya-coreml/blob/337e4eae68b08a33e66343b16dae5e419a2493f5/README.md",
         "evidenceSha256": "77440c0e1c783391bbd27192fbdd2e109fd375816ca54fa4c1796b1c282748de",
         "model": "jev-latest",
-        "checkedAt": "2026-11-29T12:35:27.884Z"
+        "checkedAt": "2026-12-06T12:37:45.909Z"
       },
-      "retryAt": "2026-12-06T12:35:27.884Z",
+      "retryAt": "2026-12-13T12:37:45.909Z",
       "stars": 0
     },
     "destroyerdarkness/turbojev": {
@@ -3503,9 +3503,9 @@
     "evelynm11/coreai-kit": {
       "status": "error",
       "discoveredAt": "2026-10-18T18:16:43.477Z",
-      "attempts": 8,
+      "attempts": 9,
       "stars": 0,
-      "checkedAt": "2026-11-29T12:35:27.884Z",
+      "checkedAt": "2026-12-06T12:37:45.909Z",
       "lastReview": {
         "repo": "evelynm11/coreai-kit",
         "status": "review",
@@ -3516,14 +3516,14 @@
         "model": "jev-latest",
         "checkedAt": "2026-10-18T18:16:43.477Z"
       },
-      "retryAt": "2026-12-06T12:35:27.884Z"
+      "retryAt": "2026-12-13T12:37:45.909Z"
     },
     "rjang188/coreai-kit": {
       "status": "error",
       "discoveredAt": "2026-10-18T18:16:43.477Z",
-      "attempts": 8,
+      "attempts": 9,
       "stars": 0,
-      "checkedAt": "2026-11-29T12:35:27.884Z",
+      "checkedAt": "2026-12-06T12:37:45.909Z",
       "lastReview": {
         "repo": "rjang188/coreai-kit",
         "status": "review",
@@ -3534,7 +3534,7 @@
         "model": "jev-latest",
         "checkedAt": "2026-10-18T18:16:43.477Z"
       },
-      "retryAt": "2026-12-06T12:35:27.884Z"
+      "retryAt": "2026-12-13T12:37:45.909Z"
     },
     "dinosaur-mc/dsh-decision-tools": {
       "status": "review",
@@ -4818,9 +4818,9 @@
     "ronak-jain-afk/nirnay": {
       "status": "review",
       "discoveredAt": "2026-11-22T11:59:06.569Z",
-      "attempts": 2,
+      "attempts": 3,
       "stars": 0,
-      "checkedAt": "2026-11-29T12:35:27.884Z",
+      "checkedAt": "2026-12-06T12:37:45.909Z",
       "lastReview": {
         "repo": "ronak-jain-afk/nirnay",
         "status": "review",
@@ -4829,9 +4829,9 @@
         "evidenceUrl": "https://github.com/ronak-jain-afk/nirnay/blob/83a8960d384fab2b32b129820956420888226d64/README.md",
         "evidenceSha256": "d44bc172f6cbca44fb6532f98db00cbc97c5af3c6a024410aa95dcab0cad8298",
         "model": "jev-latest",
-        "checkedAt": "2026-11-29T12:35:27.884Z"
+        "checkedAt": "2026-12-06T12:37:45.909Z"
       },
-      "retryAt": "2026-12-06T12:35:27.884Z"
+      "retryAt": "2026-12-13T12:37:45.909Z"
     },
     "phoenix1331/laravel-system-one-fc": {
       "status": "review",
@@ -5073,20 +5073,20 @@
     "abhinand5/meddecide": {
       "status": "review",
       "discoveredAt": "2026-11-29T12:35:27.884Z",
-      "attempts": 1,
+      "attempts": 2,
       "stars": 2,
-      "checkedAt": "2026-11-29T12:35:27.884Z",
+      "checkedAt": "2026-12-06T12:37:45.909Z",
       "lastReview": {
         "repo": "abhinand5/meddecide",
         "status": "review",
         "reason": "missing-open-source-license",
-        "sha": "f061596a957159348421fbdb8c972f89a57a360f",
-        "evidenceUrl": "https://github.com/abhinand5/meddecide/blob/f061596a957159348421fbdb8c972f89a57a360f/README.md",
-        "evidenceSha256": "d73a8dbe53cd4e9ea1b285fed2ca49c88d6111609012fe7977610e9c6d72fed6",
+        "sha": "164f22127527bb2ef6dc6447353827bae2f8540a",
+        "evidenceUrl": "https://github.com/abhinand5/meddecide/blob/164f22127527bb2ef6dc6447353827bae2f8540a/README.md",
+        "evidenceSha256": "bb8f263c7cd375ddbc79b58dabccb99a9a8890798da9a070ff9aa07c9bd49d5b",
         "model": "jev-latest",
-        "checkedAt": "2026-11-29T12:35:27.884Z"
+        "checkedAt": "2026-12-06T12:37:45.909Z"
       },
-      "retryAt": "2026-12-06T12:35:27.884Z"
+      "retryAt": "2026-12-13T12:37:45.909Z"
     },
     "tmfnk/cnc-edge-decision-poc": {
       "status": "review",
