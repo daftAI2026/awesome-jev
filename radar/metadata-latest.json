@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "baselineSha": "ab9dd74ff0ba9ade28177df9936d5ccfbbd344ec",
-  "at": "2026-12-06T08:49:02.345Z",
+  "baselineSha": "05faeef7319890690f30eb4e3ade6e156bb267ee",
+  "at": "2026-12-06T21:14:48.170Z",
   "totalProjects": 3574,
   "metadata": {
-    "ok": 3422,
-    "failed": 152,
+    "ok": 3421,
+    "failed": 153,
     "batches": 73,
     "cost": 73,
     "other": 3474,
-    "remaining": 152,
+    "remaining": 153,
     "attempted": 3574,
-    "fresh": 3422,
-    "unavailable": 152,
+    "fresh": 3421,
+    "unavailable": 153,
     "deferredRemaining": 0,
     "top100": {
       "ok": 99,
@@ -751,6 +751,11 @@
       "reason": "github-unavailable-repository"
     },
     {
+      "id": "gh-12-skylence-org-claudecode-jev-marketplace",
+      "repo": "skylence-org/claudecode-jev-marketplace",
+      "reason": "github-unavailable-repository"
+    },
+    {
       "id": "gh-haseeb-heaven-jev-system-one",
       "repo": "haseeb-heaven/jev-system-one",
       "reason": "github-unavailable-repository"
@@ -789,7 +794,7 @@
   "lifecycle": {
     "migrated": 0,
     "review": 0,
-    "unavailable": 1,
+    "unavailable": 0,
     "restored": 0,
     "checked": 50
   }
