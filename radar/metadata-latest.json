@@ -1,17 +1,17 @@
 {
   "status": "partial",
-  "baselineSha": "a50c6773a779e50e75e73b9e8152f80ec9bfad98",
-  "at": "2026-12-05T21:16:22.247Z",
-  "totalProjects": 3534,
+  "baselineSha": "ab9dd74ff0ba9ade28177df9936d5ccfbbd344ec",
+  "at": "2026-12-06T08:49:02.345Z",
+  "totalProjects": 3574,
   "metadata": {
-    "ok": 3382,
+    "ok": 3422,
     "failed": 152,
-    "batches": 72,
-    "cost": 72,
-    "other": 3434,
+    "batches": 73,
+    "cost": 73,
+    "other": 3474,
     "remaining": 152,
-    "attempted": 3534,
-    "fresh": 3382,
+    "attempted": 3574,
+    "fresh": 3422,
     "unavailable": 152,
     "deferredRemaining": 0,
     "top100": {
@@ -789,7 +789,7 @@
   "lifecycle": {
     "migrated": 0,
     "review": 0,
-    "unavailable": 0,
+    "unavailable": 1,
     "restored": 0,
     "checked": 50
   }

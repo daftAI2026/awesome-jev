@@ -19495,12 +19495,6 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/wendaoheri/jev-browser" />
   </url>
   <url>
-    <loc>https://awesomejev.cc/projects/wenindoubt/home-assistant-jev</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/wenindoubt/home-assistant-jev" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/wenindoubt/home-assistant-jev" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/wenindoubt/home-assistant-jev" />
-  </url>
-  <url>
     <loc>https://awesomejev.cc/projects/westaicommerce/westai-openclaw-jev</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/westaicommerce/westai-openclaw-jev" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/westaicommerce/westai-openclaw-jev" />
@@ -24535,18 +24529,6 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/github" />
   </url>
   <url>
-    <loc>https://awesomejev.cc/tags/hacs</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/hacs" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/hacs" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/hacs" />
-  </url>
-  <url>
-    <loc>https://awesomejev.cc/tags/home-assistant</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/home-assistant" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/home-assistant" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/home-assistant" />
-  </url>
-  <url>
     <loc>https://awesomejev.cc/tags/laravel</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/laravel" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/laravel" />
@@ -24737,6 +24719,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/hackathon" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/hackathon" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/hackathon" />
+  </url>
+  <url>
+    <loc>https://awesomejev.cc/tags/hacs</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/hacs" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/hacs" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/hacs" />
+  </url>
+  <url>
+    <loc>https://awesomejev.cc/tags/home-assistant</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/home-assistant" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/home-assistant" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/home-assistant" />
   </url>
   <url>
     <loc>https://awesomejev.cc/tags/information-extraction</loc>
@@ -45409,12 +45403,6 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/wendaoheri/jev-browser" />
   </url>
   <url>
-    <loc>https://awesomejev.cc/zh/projects/wenindoubt/home-assistant-jev</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/wenindoubt/home-assistant-jev" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/wenindoubt/home-assistant-jev" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/wenindoubt/home-assistant-jev" />
-  </url>
-  <url>
     <loc>https://awesomejev.cc/zh/projects/westaicommerce/westai-openclaw-jev</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/westaicommerce/westai-openclaw-jev" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/westaicommerce/westai-openclaw-jev" />
@@ -50449,18 +50437,6 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/github" />
   </url>
   <url>
-    <loc>https://awesomejev.cc/zh/tags/hacs</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/hacs" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/hacs" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/hacs" />
-  </url>
-  <url>
-    <loc>https://awesomejev.cc/zh/tags/home-assistant</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/home-assistant" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/home-assistant" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/home-assistant" />
-  </url>
-  <url>
     <loc>https://awesomejev.cc/zh/tags/laravel</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/laravel" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/laravel" />
@@ -50651,6 +50627,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/hackathon" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/hackathon" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/hackathon" />
+  </url>
+  <url>
+    <loc>https://awesomejev.cc/zh/tags/hacs</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/hacs" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/hacs" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/hacs" />
+  </url>
+  <url>
+    <loc>https://awesomejev.cc/zh/tags/home-assistant</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/home-assistant" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/home-assistant" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/home-assistant" />
   </url>
   <url>
     <loc>https://awesomejev.cc/zh/tags/information-extraction</loc>
@@ -71323,12 +71311,6 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/wendaoheri/jev-browser" />
   </url>
   <url>
-    <loc>https://awesomejev.cc/ja/projects/wenindoubt/home-assistant-jev</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/wenindoubt/home-assistant-jev" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/wenindoubt/home-assistant-jev" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/wenindoubt/home-assistant-jev" />
-  </url>
-  <url>
     <loc>https://awesomejev.cc/ja/projects/westaicommerce/westai-openclaw-jev</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/westaicommerce/westai-openclaw-jev" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/westaicommerce/westai-openclaw-jev" />
@@ -76363,18 +76345,6 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/github" />
   </url>
   <url>
-    <loc>https://awesomejev.cc/ja/tags/hacs</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/hacs" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/hacs" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/hacs" />
-  </url>
-  <url>
-    <loc>https://awesomejev.cc/ja/tags/home-assistant</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/home-assistant" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/home-assistant" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/home-assistant" />
-  </url>
-  <url>
     <loc>https://awesomejev.cc/ja/tags/laravel</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/laravel" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/laravel" />
@@ -76565,6 +76535,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/hackathon" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/hackathon" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/hackathon" />
+  </url>
+  <url>
+    <loc>https://awesomejev.cc/ja/tags/hacs</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/hacs" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/hacs" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/hacs" />
+  </url>
+  <url>
+    <loc>https://awesomejev.cc/ja/tags/home-assistant</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/home-assistant" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/home-assistant" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/home-assistant" />
   </url>
   <url>
     <loc>https://awesomejev.cc/ja/tags/information-extraction</loc>
