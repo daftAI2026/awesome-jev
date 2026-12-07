@@ -7888,5 +7888,35 @@
     "reason": null,
     "originalUrl": "https://x.com/satyanadella/status/2129601701812592963",
     "aihotUrl": "https://aihot.news/items/i6ngf6ohtvmky1zrx6ynisvl4"
+  },
+  {
+    "id": "nze3txsdz1p076ddj4utt09re",
+    "title": "Agnes Sys1 1.0 玩贪吃蛇：决策模型演示",
+    "originalTitle": "𝐀𝐠𝐧𝐞𝐬 𝐒𝐲𝐬𝟏 𝟏.𝟎 𝐩𝐥𝐚𝐲𝐬 𝐒𝐧𝐚𝐤𝐞",
+    "summary": "Agnes Sys1 1.0 演示玩贪吃蛇：每回合读取棋盘、选择方向并返回可立即执行的结构化动作。该局拿到 14 分，耗时比 Jev 1.14 少约 28%，预估成本低 63%。Sys1 可用于为智能体选择下一步调用的工具或决定是否重试，在 Agnes Harness 中较大模型可在智能体需改变计划时接管。",
+    "sourceName": "X：Agnes AI (@agnesai_sapiens)",
+    "publishedAt": "2026-12-07T14:12:57.000Z",
+    "discoveredAt": "2026-12-07T14:32:32.948Z",
+    "category": "ai-models",
+    "score": 32,
+    "selected": false,
+    "reason": null,
+    "originalUrl": "https://x.com/agnesai_sapiens/status/2129942241846366484",
+    "aihotUrl": "https://aihot.news/items/nze3txsdz1p076ddj4utt09re"
+  },
+  {
+    "id": "e2thtch0btvlratblddpqwey5",
+    "title": "微软 CEO 纳德拉发文：企业用最好的前沿 AI 模型未必带来提升，动态调度更重要",
+    "originalTitle": "微软 CEO 纳德拉：企业使用最好的前沿 AI 模型未必会带来提升，动态调度更重要",
+    "summary": "微软 CEO 纳德拉于 12 月 6 日在个人博客发表长文《智能的两大前沿》，提出企业应追求成本与成果的匹配，而非在每项任务中都投入最强前沿模型。",
+    "sourceName": "IT之家·人工智能",
+    "publishedAt": "2026-12-07T12:46:45.900Z",
+    "discoveredAt": "2026-12-07T13:14:34.115Z",
+    "category": "opinion",
+    "score": 68,
+    "selected": false,
+    "reason": null,
+    "originalUrl": "https://www.ithome.com/1/038/280.htm",
+    "aihotUrl": "https://aihot.news/items/e2thtch0btvlratblddpqwey5"
   }
 ]
