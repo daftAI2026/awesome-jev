@@ -413,7 +413,7 @@
         "checkedAt": "2026-11-05T01:48:37.461Z"
       },
       "retryAt": "2026-12-11T08:46:34.820Z",
-      "stars": 36215
+      "stars": 36226
     },
     "pai-cuhk/sleepjev": {
       "status": "review",
@@ -753,7 +753,7 @@
         "checkedAt": "2026-12-04T08:46:34.820Z"
       },
       "retryAt": "2026-12-11T08:46:34.820Z",
-      "stars": 1654,
+      "stars": 1655,
       "reviewFingerprint": "f15dae5c6bb26c43e7b9edec0666ac40b49a75488c0e42f749f9e03c261bbc67",
       "modelReviewedAt": "2026-12-04T08:46:34.820Z"
     },
@@ -1121,7 +1121,7 @@
         "checkedAt": "2026-12-04T08:46:34.820Z"
       },
       "retryAt": "2026-12-11T08:46:34.820Z",
-      "stars": 8378
+      "stars": 8380
     },
     "rotsl/layaagent": {
       "status": "error",
@@ -2456,7 +2456,7 @@
         "checkedAt": "2026-12-04T08:46:34.820Z"
       },
       "retryAt": "2026-12-11T08:46:34.820Z",
-      "stars": 916,
+      "stars": 917,
       "reviewFingerprint": "c5a6b871f742d057e8082fb4ff47cc8fd83a116f77d2d09324686b7a5ad935b3",
       "modelReviewedAt": "2026-11-19T12:08:50.626Z"
     },
@@ -4214,7 +4214,7 @@
       "status": "review",
       "discoveredAt": "2026-10-23T14:27:13.049Z",
       "attempts": 7,
-      "stars": 1503,
+      "stars": 1506,
       "checkedAt": "2026-12-05T03:05:13.312Z",
       "lastReview": {
         "repo": "ollaya-dev/ollaya",
@@ -4417,7 +4417,7 @@
       "status": "review",
       "discoveredAt": "2026-10-29T10:25:20.732Z",
       "attempts": 6,
-      "stars": 961,
+      "stars": 962,
       "checkedAt": "2026-12-04T08:46:34.820Z",
       "lastReview": {
         "repo": "valen-team/valen",
@@ -4568,7 +4568,7 @@
       "status": "review",
       "discoveredAt": "2026-11-04T21:29:42.942Z",
       "attempts": 5,
-      "stars": 140,
+      "stars": 141,
       "checkedAt": "2026-12-03T12:02:50.949Z",
       "lastReview": {
         "repo": "lawrence3699/jev-style",
@@ -4595,7 +4595,7 @@
       "status": "review",
       "discoveredAt": "2026-11-07T10:41:04.169Z",
       "attempts": 5,
-      "stars": 19,
+      "stars": 20,
       "checkedAt": "2026-12-05T12:37:06.285Z",
       "lastReview": {
         "repo": "sgstq0811/verdictad-jev-ad",
@@ -5056,7 +5056,7 @@
       "status": "review",
       "discoveredAt": "2026-11-27T23:44:39.009Z",
       "attempts": 2,
-      "stars": 596,
+      "stars": 602,
       "checkedAt": "2026-12-05T03:05:13.312Z",
       "lastReview": {
         "repo": "omnijev/flide",
@@ -5187,7 +5187,32 @@
       "retryAt": "2026-12-11T08:46:34.820Z",
       "reviewFingerprint": "8f3cfc046c58632b4a1ef8f1c42cfc7c99a08d8dcf797b7c5ef09ef2c9203a8b",
       "modelReviewedAt": "2026-12-04T08:46:34.820Z"
+    },
+    "zhyxnjd/decision-model-for-trans": {
+      "status": "review",
+      "discoveredAt": "2026-12-07T14:13:56.009Z",
+      "attempts": 1,
+      "stars": 1,
+      "checkedAt": "2026-12-07T14:13:56.009Z",
+      "lastReview": {
+        "repo": "zhyxnjd/decision-model-for-trans",
+        "status": "review",
+        "score": {
+          "jevAbout": 0.12,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.31,
+          "category": "other"
+        },
+        "sha": "7f50aa0b5c1be708f3f47607e78cf8fcfa1fd4ff",
+        "evidenceUrl": "https://github.com/zhyxnjd/decision-model-for-trans/blob/7f50aa0b5c1be708f3f47607e78cf8fcfa1fd4ff/README.md",
+        "evidenceSha256": "505d20792a543c9cf875342ad627dbcb9812d80db1c86d82a79010bb6b9aad03",
+        "model": "jev-latest",
+        "checkedAt": "2026-12-07T14:13:56.009Z"
+      },
+      "retryAt": "2026-12-14T14:13:56.009Z",
+      "reviewFingerprint": "7cde9c860993b8828d48827fac83d3999c6433b2e6bda03de2c76833b8545bd3",
+      "modelReviewedAt": "2026-12-07T14:13:56.009Z"
     }
   },
-  "nextReviewLane": "pending"
+  "nextReviewLane": "retry"
 }
