@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "baselineSha": "05faeef7319890690f30eb4e3ade6e156bb267ee",
-  "at": "2026-12-06T21:14:48.170Z",
-  "totalProjects": 3574,
+  "baselineSha": "314d5c57868dbd17504dbaa1cf2818b2d3435602",
+  "at": "2026-12-07T09:45:20.618Z",
+  "totalProjects": 3615,
   "metadata": {
-    "ok": 3421,
-    "failed": 153,
-    "batches": 73,
-    "cost": 73,
-    "other": 3474,
-    "remaining": 153,
-    "attempted": 3574,
-    "fresh": 3421,
-    "unavailable": 153,
+    "ok": 3461,
+    "failed": 154,
+    "batches": 74,
+    "cost": 74,
+    "other": 3515,
+    "remaining": 154,
+    "attempted": 3615,
+    "fresh": 3461,
+    "unavailable": 154,
     "deferredRemaining": 0,
     "top100": {
       "ok": 99,
@@ -293,6 +293,11 @@
     {
       "id": "gh-7-hraness-sys1",
       "repo": "hraness/sys1",
+      "reason": "github-unavailable-repository"
+    },
+    {
+      "id": "gh-8-kuitai77-coin",
+      "repo": "kuitai77/coin",
       "reason": "github-unavailable-repository"
     },
     {
