@@ -7918,5 +7918,20 @@
     "reason": null,
     "originalUrl": "https://www.ithome.com/1/038/280.htm",
     "aihotUrl": "https://aihot.news/items/e2thtch0btvlratblddpqwey5"
+  },
+  {
+    "id": "w08uajm52s0cdeyc90v5esemq",
+    "title": "蚂蚁数科开源决策模型LingDT",
+    "originalTitle": "Introducing LingDT-Decision-Fast-1.0, Ant Digital’s new open-source decision model built on Ant Ling’s Ling-3.0-tiny.",
+    "summary": "推出 LingDT-Decision-Fast-1.0，这是蚂蚁数科基于蚂蚁百灵 Ling-3.0-tiny 构建的新开源决策模型。\n• 在 10 个信息抽取基准上宏平均达 66.65%，在 9 个受评模型中排名第 1\n• 在 15 个单选题基准上宏准确率达 85.56%，优于 Jev 1.13.0\n• 请求吞吐量最高达其 4B 前代的 2.83 倍\n更快的决策。原生信息抽取。为 AI 智能体而构建。\n详细基准结果请见我们的 Hugging Face 模型卡：",
+    "sourceName": "X：蚂蚁百灵 (@AntLingAGI)",
+    "publishedAt": "2026-12-08T02:16:56.000Z",
+    "discoveredAt": "2026-12-08T02:25:07.276Z",
+    "category": "ai-models",
+    "score": 41,
+    "selected": false,
+    "reason": null,
+    "originalUrl": "https://x.com/AntLingAGI/status/2130124438154977742",
+    "aihotUrl": "https://aihot.news/items/w08uajm52s0cdeyc90v5esemq"
   }
 ]
