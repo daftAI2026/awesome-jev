@@ -413,7 +413,7 @@
         "checkedAt": "2026-11-05T01:48:37.461Z"
       },
       "retryAt": "2026-12-11T08:46:34.820Z",
-      "stars": 36238
+      "stars": 36247
     },
     "pai-cuhk/sleepjev": {
       "status": "review",
@@ -753,7 +753,7 @@
         "checkedAt": "2026-12-04T08:46:34.820Z"
       },
       "retryAt": "2026-12-11T08:46:34.820Z",
-      "stars": 1655,
+      "stars": 1656,
       "reviewFingerprint": "f15dae5c6bb26c43e7b9edec0666ac40b49a75488c0e42f749f9e03c261bbc67",
       "modelReviewedAt": "2026-12-04T08:46:34.820Z"
     },
@@ -1121,7 +1121,7 @@
         "checkedAt": "2026-12-04T08:46:34.820Z"
       },
       "retryAt": "2026-12-11T08:46:34.820Z",
-      "stars": 8380
+      "stars": 8379
     },
     "rotsl/layaagent": {
       "status": "error",
@@ -2189,8 +2189,8 @@
     "bojansandhaus/jev-home-assistant-sentinel": {
       "status": "error",
       "discoveredAt": "2026-10-04T18:47:08.647Z",
-      "attempts": 9,
-      "checkedAt": "2026-12-01T06:07:32.458Z",
+      "attempts": 10,
+      "checkedAt": "2026-12-08T21:34:30.343Z",
       "lastReview": {
         "repo": "bojansandhaus/jev-home-assistant-sentinel",
         "status": "review",
@@ -2208,7 +2208,7 @@
         "model": "jev-latest",
         "checkedAt": "2026-11-02T11:41:04.572Z"
       },
-      "retryAt": "2026-12-08T06:07:32.458Z",
+      "retryAt": "2026-12-15T21:34:30.343Z",
       "stars": 1
     },
     "computational-social-science/limen": {
@@ -2456,7 +2456,7 @@
         "checkedAt": "2026-12-04T08:46:34.820Z"
       },
       "retryAt": "2026-12-11T08:46:34.820Z",
-      "stars": 917,
+      "stars": 918,
       "reviewFingerprint": "c5a6b871f742d057e8082fb4ff47cc8fd83a116f77d2d09324686b7a5ad935b3",
       "modelReviewedAt": "2026-11-19T12:08:50.626Z"
     },
@@ -2635,8 +2635,8 @@
     "destroyerdarkness/turbojev": {
       "status": "review",
       "discoveredAt": "2026-10-11T19:42:29.257Z",
-      "attempts": 8,
-      "checkedAt": "2026-12-01T06:07:32.458Z",
+      "attempts": 9,
+      "checkedAt": "2026-12-08T21:34:30.343Z",
       "lastReview": {
         "repo": "destroyerdarkness/turbojev",
         "status": "review",
@@ -2652,9 +2652,9 @@
         "evidenceUrl": "https://github.com/destroyerdarkness/turbojev/blob/5b0a5b6b838be20e7fced367e808dc5060b0a0dc/README.md",
         "evidenceSha256": "b06a7a996a1b1784af7885e065b1ef2bdc3173039c9a6aa681b4f9076e754dd7",
         "model": "jev-latest",
-        "checkedAt": "2026-12-01T06:07:32.458Z"
+        "checkedAt": "2026-12-08T21:34:30.343Z"
       },
-      "retryAt": "2026-12-08T06:07:32.458Z",
+      "retryAt": "2026-12-15T21:34:30.343Z",
       "stars": 0,
       "reviewFingerprint": "d6ec9ea8d0602dcd2dd697c95280dd89d0dc1a74262cab04526cfc4293b7fd50",
       "modelReviewedAt": "2026-11-16T23:50:49.431Z"
@@ -3539,9 +3539,9 @@
     "dinosaur-mc/dsh-decision-tools": {
       "status": "review",
       "discoveredAt": "2026-10-18T23:39:34.126Z",
-      "attempts": 7,
+      "attempts": 8,
       "stars": 0,
-      "checkedAt": "2026-12-01T06:07:32.458Z",
+      "checkedAt": "2026-12-08T21:34:30.343Z",
       "lastReview": {
         "repo": "dinosaur-mc/dsh-decision-tools",
         "status": "review",
@@ -3557,9 +3557,9 @@
         "evidenceUrl": "https://github.com/dinosaur-mc/dsh-decision-tools/blob/302b876c8b9110e4d4a6a6e7f8fad95e34addd33/README.md",
         "evidenceSha256": "dadad5de936c95340848b62920d6b0217a4f1e7cd1f941eea8fe36d4dc0cf445",
         "model": "jev-latest",
-        "checkedAt": "2026-12-01T06:07:32.458Z"
+        "checkedAt": "2026-12-08T21:34:30.343Z"
       },
-      "retryAt": "2026-12-08T06:07:32.458Z",
+      "retryAt": "2026-12-15T21:34:30.343Z",
       "reviewFingerprint": "eb26da79c8ba150b819af949ec272e9f0b24fef0618649451da4158029b5e5c9",
       "modelReviewedAt": "2026-11-16T23:50:49.431Z"
     },
@@ -3710,9 +3710,9 @@
     "sofiajohansson4765/coreai-kit": {
       "status": "error",
       "discoveredAt": "2026-10-19T16:38:17.720Z",
-      "attempts": 8,
+      "attempts": 9,
       "stars": 0,
-      "checkedAt": "2026-12-01T06:07:32.458Z",
+      "checkedAt": "2026-12-08T21:34:30.343Z",
       "lastReview": {
         "repo": "sofiajohansson4765/coreai-kit",
         "status": "review",
@@ -3723,14 +3723,14 @@
         "model": "jev-latest",
         "checkedAt": "2026-10-19T16:38:17.720Z"
       },
-      "retryAt": "2026-12-08T06:07:32.458Z"
+      "retryAt": "2026-12-15T21:34:30.343Z"
     },
     "gunduz58439/coreai-kit": {
       "status": "error",
       "discoveredAt": "2026-10-19T16:38:17.720Z",
-      "attempts": 8,
+      "attempts": 9,
       "stars": 0,
-      "checkedAt": "2026-12-01T06:07:32.458Z",
+      "checkedAt": "2026-12-08T21:34:30.343Z",
       "lastReview": {
         "repo": "gunduz58439/coreai-kit",
         "status": "review",
@@ -3741,14 +3741,14 @@
         "model": "jev-latest",
         "checkedAt": "2026-10-19T16:38:17.720Z"
       },
-      "retryAt": "2026-12-08T06:07:32.458Z"
+      "retryAt": "2026-12-15T21:34:30.343Z"
     },
     "mustafadupuis/coreai-kit": {
       "status": "error",
       "discoveredAt": "2026-10-19T16:38:17.720Z",
-      "attempts": 8,
+      "attempts": 9,
       "stars": 0,
-      "checkedAt": "2026-12-01T06:07:32.458Z",
+      "checkedAt": "2026-12-08T21:34:30.343Z",
       "lastReview": {
         "repo": "mustafadupuis/coreai-kit",
         "status": "review",
@@ -3759,14 +3759,14 @@
         "model": "jev-latest",
         "checkedAt": "2026-10-19T16:38:17.720Z"
       },
-      "retryAt": "2026-12-08T06:07:32.458Z"
+      "retryAt": "2026-12-15T21:34:30.343Z"
     },
     "meganhalas40/jevcore": {
       "status": "error",
       "discoveredAt": "2026-10-20T00:39:24.516Z",
-      "attempts": 8,
+      "attempts": 9,
       "stars": 0,
-      "checkedAt": "2026-12-01T06:07:32.458Z",
+      "checkedAt": "2026-12-08T21:34:30.343Z",
       "lastReview": {
         "repo": "meganhalas40/jevcore",
         "status": "review",
@@ -3777,14 +3777,14 @@
         "model": "jev-latest",
         "checkedAt": "2026-10-20T00:39:24.516Z"
       },
-      "retryAt": "2026-12-08T06:07:32.458Z"
+      "retryAt": "2026-12-15T21:34:30.343Z"
     },
     "gpastore7188/jev-social": {
       "status": "error",
       "discoveredAt": "2026-10-20T00:39:24.516Z",
-      "attempts": 8,
+      "attempts": 9,
       "stars": 0,
-      "checkedAt": "2026-12-01T06:07:32.458Z",
+      "checkedAt": "2026-12-08T21:34:30.343Z",
       "lastReview": {
         "repo": "gpastore7188/jev-social",
         "status": "review",
@@ -3795,14 +3795,14 @@
         "model": "jev-latest",
         "checkedAt": "2026-10-20T00:39:24.516Z"
       },
-      "retryAt": "2026-12-08T06:07:32.458Z"
+      "retryAt": "2026-12-15T21:34:30.343Z"
     },
     "evans13683/jev-social": {
       "status": "error",
       "discoveredAt": "2026-10-20T00:39:24.516Z",
-      "attempts": 8,
+      "attempts": 9,
       "stars": 0,
-      "checkedAt": "2026-12-01T06:07:32.458Z",
+      "checkedAt": "2026-12-08T21:34:30.343Z",
       "lastReview": {
         "repo": "evans13683/jev-social",
         "status": "review",
@@ -3813,14 +3813,14 @@
         "model": "jev-latest",
         "checkedAt": "2026-10-20T00:39:24.516Z"
       },
-      "retryAt": "2026-12-08T06:07:32.458Z"
+      "retryAt": "2026-12-15T21:34:30.343Z"
     },
     "lorenzofujita94/jev-social": {
       "status": "error",
       "discoveredAt": "2026-10-20T00:39:24.516Z",
-      "attempts": 8,
+      "attempts": 9,
       "stars": 0,
-      "checkedAt": "2026-12-01T06:07:32.458Z",
+      "checkedAt": "2026-12-08T21:34:30.343Z",
       "lastReview": {
         "repo": "lorenzofujita94/jev-social",
         "status": "review",
@@ -3831,14 +3831,14 @@
         "model": "jev-latest",
         "checkedAt": "2026-10-20T00:39:24.516Z"
       },
-      "retryAt": "2026-12-08T06:07:32.458Z"
+      "retryAt": "2026-12-15T21:34:30.343Z"
     },
     "analee08998/jev-social": {
       "status": "error",
       "discoveredAt": "2026-10-20T00:39:24.516Z",
-      "attempts": 8,
+      "attempts": 9,
       "stars": 0,
-      "checkedAt": "2026-12-01T06:07:32.458Z",
+      "checkedAt": "2026-12-08T21:34:30.343Z",
       "lastReview": {
         "repo": "analee08998/jev-social",
         "status": "review",
@@ -3849,14 +3849,14 @@
         "model": "jev-latest",
         "checkedAt": "2026-10-20T00:39:24.516Z"
       },
-      "retryAt": "2026-12-08T06:07:32.458Z"
+      "retryAt": "2026-12-15T21:34:30.343Z"
     },
     "catherinestavrou94306/jevcore": {
       "status": "error",
       "discoveredAt": "2026-10-20T00:39:24.516Z",
-      "attempts": 8,
+      "attempts": 9,
       "stars": 0,
-      "checkedAt": "2026-12-01T06:07:32.458Z",
+      "checkedAt": "2026-12-08T21:34:30.343Z",
       "lastReview": {
         "repo": "catherinestavrou94306/jevcore",
         "status": "review",
@@ -3867,14 +3867,14 @@
         "model": "jev-latest",
         "checkedAt": "2026-10-20T00:39:24.516Z"
       },
-      "retryAt": "2026-12-08T06:07:32.458Z"
+      "retryAt": "2026-12-15T21:34:30.343Z"
     },
     "kacper630/coreai-kit": {
       "status": "error",
       "discoveredAt": "2026-10-20T00:39:24.516Z",
-      "attempts": 8,
+      "attempts": 9,
       "stars": 0,
-      "checkedAt": "2026-12-01T06:07:32.458Z",
+      "checkedAt": "2026-12-08T21:34:30.343Z",
       "lastReview": {
         "repo": "kacper630/coreai-kit",
         "status": "review",
@@ -3885,14 +3885,14 @@
         "model": "jev-latest",
         "checkedAt": "2026-10-20T00:39:24.516Z"
       },
-      "retryAt": "2026-12-08T06:07:32.458Z"
+      "retryAt": "2026-12-15T21:34:30.343Z"
     },
     "kang83957/jev-social": {
       "status": "error",
       "discoveredAt": "2026-10-20T08:52:38.023Z",
-      "attempts": 8,
+      "attempts": 9,
       "stars": 0,
-      "checkedAt": "2026-12-01T06:07:32.458Z",
+      "checkedAt": "2026-12-08T21:34:30.343Z",
       "lastReview": {
         "repo": "kang83957/jev-social",
         "status": "review",
@@ -3903,14 +3903,14 @@
         "model": "jev-latest",
         "checkedAt": "2026-10-20T08:52:38.023Z"
       },
-      "retryAt": "2026-12-08T06:07:32.458Z"
+      "retryAt": "2026-12-15T21:34:30.343Z"
     },
     "kdunn86923/jevcore": {
       "status": "error",
       "discoveredAt": "2026-10-20T08:52:38.023Z",
-      "attempts": 8,
+      "attempts": 9,
       "stars": 0,
-      "checkedAt": "2026-12-01T06:07:32.458Z",
+      "checkedAt": "2026-12-08T21:34:30.343Z",
       "lastReview": {
         "repo": "kdunn86923/jevcore",
         "status": "review",
@@ -3921,14 +3921,14 @@
         "model": "jev-latest",
         "checkedAt": "2026-10-20T08:52:38.023Z"
       },
-      "retryAt": "2026-12-08T06:07:32.458Z"
+      "retryAt": "2026-12-15T21:34:30.343Z"
     },
     "lukascho22400/jevcore": {
       "status": "error",
       "discoveredAt": "2026-10-20T08:52:38.023Z",
-      "attempts": 8,
+      "attempts": 9,
       "stars": 0,
-      "checkedAt": "2026-12-01T06:07:32.458Z",
+      "checkedAt": "2026-12-08T21:34:30.343Z",
       "lastReview": {
         "repo": "lukascho22400/jevcore",
         "status": "review",
@@ -3939,14 +3939,14 @@
         "model": "jev-latest",
         "checkedAt": "2026-10-20T08:52:38.023Z"
       },
-      "retryAt": "2026-12-08T06:07:32.458Z"
+      "retryAt": "2026-12-15T21:34:30.343Z"
     },
     "heleneioannidis5960/jevcore": {
       "status": "error",
       "discoveredAt": "2026-10-20T08:52:38.023Z",
-      "attempts": 8,
+      "attempts": 9,
       "stars": 0,
-      "checkedAt": "2026-12-01T06:07:32.458Z",
+      "checkedAt": "2026-12-08T21:34:30.343Z",
       "lastReview": {
         "repo": "heleneioannidis5960/jevcore",
         "status": "review",
@@ -3957,14 +3957,14 @@
         "model": "jev-latest",
         "checkedAt": "2026-10-20T08:52:38.023Z"
       },
-      "retryAt": "2026-12-08T06:07:32.458Z"
+      "retryAt": "2026-12-15T21:34:30.343Z"
     },
     "luuk736/jev-social": {
       "status": "error",
       "discoveredAt": "2026-10-20T08:52:38.023Z",
-      "attempts": 8,
+      "attempts": 9,
       "stars": 0,
-      "checkedAt": "2026-12-01T06:07:32.458Z",
+      "checkedAt": "2026-12-08T21:34:30.343Z",
       "lastReview": {
         "repo": "luuk736/jev-social",
         "status": "review",
@@ -3975,14 +3975,14 @@
         "model": "jev-latest",
         "checkedAt": "2026-10-20T08:52:38.023Z"
       },
-      "retryAt": "2026-12-08T06:07:32.458Z"
+      "retryAt": "2026-12-15T21:34:30.343Z"
     },
     "susanne853/coreai-kit": {
       "status": "error",
       "discoveredAt": "2026-10-20T08:52:38.023Z",
-      "attempts": 8,
+      "attempts": 9,
       "stars": 0,
-      "checkedAt": "2026-12-01T06:07:32.458Z",
+      "checkedAt": "2026-12-08T21:34:30.343Z",
       "lastReview": {
         "repo": "susanne853/coreai-kit",
         "status": "review",
@@ -3993,7 +3993,7 @@
         "model": "jev-latest",
         "checkedAt": "2026-10-20T08:52:38.023Z"
       },
-      "retryAt": "2026-12-08T06:07:32.458Z"
+      "retryAt": "2026-12-15T21:34:30.343Z"
     },
     "devrecated/jev-alternative": {
       "status": "review",
@@ -4023,9 +4023,9 @@
     "demet52518/coreai-kit": {
       "status": "error",
       "discoveredAt": "2026-10-20T08:52:38.023Z",
-      "attempts": 8,
+      "attempts": 9,
       "stars": 0,
-      "checkedAt": "2026-12-01T06:07:32.458Z",
+      "checkedAt": "2026-12-08T21:34:30.343Z",
       "lastReview": {
         "repo": "demet52518/coreai-kit",
         "status": "review",
@@ -4036,7 +4036,7 @@
         "model": "jev-latest",
         "checkedAt": "2026-10-20T08:52:38.023Z"
       },
-      "retryAt": "2026-12-08T06:07:32.458Z"
+      "retryAt": "2026-12-15T21:34:30.343Z"
     },
     "witthayaryu/jevcore": {
       "status": "error",
@@ -4214,7 +4214,7 @@
       "status": "review",
       "discoveredAt": "2026-10-23T14:27:13.049Z",
       "attempts": 7,
-      "stars": 1506,
+      "stars": 1508,
       "checkedAt": "2026-12-05T03:05:13.312Z",
       "lastReview": {
         "repo": "ollaya-dev/ollaya",
@@ -4417,7 +4417,7 @@
       "status": "review",
       "discoveredAt": "2026-10-29T10:25:20.732Z",
       "attempts": 6,
-      "stars": 962,
+      "stars": 964,
       "checkedAt": "2026-12-04T08:46:34.820Z",
       "lastReview": {
         "repo": "valen-team/valen",
@@ -4461,9 +4461,9 @@
     "huzjie/drexforge": {
       "status": "review",
       "discoveredAt": "2026-11-02T11:41:04.572Z",
-      "attempts": 5,
+      "attempts": 6,
       "stars": 0,
-      "checkedAt": "2026-12-01T06:07:32.458Z",
+      "checkedAt": "2026-12-08T21:34:30.343Z",
       "lastReview": {
         "repo": "huzjie/drexforge",
         "status": "review",
@@ -4472,9 +4472,9 @@
         "evidenceUrl": "https://github.com/huzjie/drexforge/blob/2a028b591320eb6ceca66f237722b05acf0ce248/README.md",
         "evidenceSha256": "63d5f87de53efab7593d8d6134a8f3b7a63dad38e6615b27f502994118b1a9af",
         "model": "jev-latest",
-        "checkedAt": "2026-12-01T06:07:32.458Z"
+        "checkedAt": "2026-12-08T21:34:30.343Z"
       },
-      "retryAt": "2026-12-08T06:07:32.458Z"
+      "retryAt": "2026-12-15T21:34:30.343Z"
     },
     "justanotherkevin/awol": {
       "status": "review",
@@ -4568,7 +4568,7 @@
       "status": "review",
       "discoveredAt": "2026-11-04T21:29:42.942Z",
       "attempts": 5,
-      "stars": 141,
+      "stars": 142,
       "checkedAt": "2026-12-03T12:02:50.949Z",
       "lastReview": {
         "repo": "lawrence3699/jev-style",
@@ -4646,9 +4646,9 @@
     "ahly15-max/phocinae-largha-150m-v1": {
       "status": "review",
       "discoveredAt": "2026-11-09T12:07:57.392Z",
-      "attempts": 4,
+      "attempts": 5,
       "stars": 0,
-      "checkedAt": "2026-12-01T06:07:32.458Z",
+      "checkedAt": "2026-12-08T21:34:30.343Z",
       "lastReview": {
         "repo": "ahly15-max/phocinae-largha-150m-v1",
         "status": "review",
@@ -4662,9 +4662,9 @@
         "evidenceUrl": "https://github.com/ahly15-max/phocinae-largha-150m-v1/blob/0cbea983e4c175d567ffb854cd79535217b6e0a4/README.md",
         "evidenceSha256": "b8d5738f270f9567e0777e04ea314783b730f5aa7931ef1877fefd8ee6be9018",
         "model": "jev-latest",
-        "checkedAt": "2026-12-01T06:07:32.458Z"
+        "checkedAt": "2026-12-08T21:34:30.343Z"
       },
-      "retryAt": "2026-12-08T06:07:32.458Z",
+      "retryAt": "2026-12-15T21:34:30.343Z",
       "reviewFingerprint": "57455b9958aeadafe5f2e4707d784b299d43ce8a3b80362ab81e502bcab4e842",
       "modelReviewedAt": "2026-12-01T06:07:32.458Z"
     },
@@ -4696,9 +4696,9 @@
     "dreamblooms/jev-autolaya": {
       "status": "review",
       "discoveredAt": "2026-11-16T23:50:49.431Z",
-      "attempts": 3,
+      "attempts": 4,
       "stars": 2,
-      "checkedAt": "2026-12-01T06:07:32.458Z",
+      "checkedAt": "2026-12-08T21:34:30.343Z",
       "lastReview": {
         "repo": "dreamblooms/jev-autolaya",
         "status": "review",
@@ -4712,18 +4712,18 @@
         "evidenceUrl": "https://github.com/dreamblooms/jev-autolaya/blob/f6f26c629bd186e19acea62209793aee80013212/README.md",
         "evidenceSha256": "8bd407fb18fe2c20af86b4641e124aafc38cff37189985c1bc6d172522c90d3d",
         "model": "jev-latest",
-        "checkedAt": "2026-12-01T06:07:32.458Z"
+        "checkedAt": "2026-12-08T21:34:30.343Z"
       },
-      "retryAt": "2026-12-08T06:07:32.458Z",
+      "retryAt": "2026-12-15T21:34:30.343Z",
       "reviewFingerprint": "77ee9445c781cd47c326b0c44654814ccde88697aa4936b4163eee87328405b3",
       "modelReviewedAt": "2026-11-16T23:50:49.431Z"
     },
     "dreamblooms/ifreflex.cpp": {
       "status": "review",
       "discoveredAt": "2026-11-16T23:50:49.431Z",
-      "attempts": 3,
+      "attempts": 4,
       "stars": 1,
-      "checkedAt": "2026-12-01T06:07:32.458Z",
+      "checkedAt": "2026-12-08T21:34:30.343Z",
       "lastReview": {
         "repo": "dreamblooms/ifreflex.cpp",
         "status": "review",
@@ -4739,18 +4739,18 @@
         "evidenceUrl": "https://github.com/dreamblooms/ifreflex.cpp/blob/df33724b234a3ff67b3388679b672c9bd4cff0cf/README.md",
         "evidenceSha256": "79ba7985189e694dbb44aadfcd8ac01c1f4d4972e7245c9633123f42dbe9d21a",
         "model": "jev-latest",
-        "checkedAt": "2026-12-01T06:07:32.458Z"
+        "checkedAt": "2026-12-08T21:34:30.343Z"
       },
-      "retryAt": "2026-12-08T06:07:32.458Z",
+      "retryAt": "2026-12-15T21:34:30.343Z",
       "reviewFingerprint": "fcb6f5c91a50d905968e13bbb97700ebc6c8ce2a47d70db4ee13f98aa2ea31a0",
       "modelReviewedAt": "2026-11-16T23:50:49.431Z"
     },
     "dreamblooms/dohnuts.cpp": {
       "status": "review",
       "discoveredAt": "2026-11-16T23:50:49.431Z",
-      "attempts": 3,
+      "attempts": 4,
       "stars": 12,
-      "checkedAt": "2026-12-01T06:07:32.458Z",
+      "checkedAt": "2026-12-08T21:34:30.343Z",
       "lastReview": {
         "repo": "dreamblooms/dohnuts.cpp",
         "status": "review",
@@ -4766,9 +4766,9 @@
         "evidenceUrl": "https://github.com/dreamblooms/dohnuts.cpp/blob/7439e1deaa75c6eeb41e91c11d3670423af447cc/README.md",
         "evidenceSha256": "4efb24cb5d0572049bfb06c4fd444ed091292a49d1e5f349313cdf52df94b2d1",
         "model": "jev-latest",
-        "checkedAt": "2026-12-01T06:07:32.458Z"
+        "checkedAt": "2026-12-08T21:34:30.343Z"
       },
-      "retryAt": "2026-12-08T06:07:32.458Z",
+      "retryAt": "2026-12-15T21:34:30.343Z",
       "reviewFingerprint": "7bd8872b27700d2cc509d8cc2596d3301a8e88cf41aea105f6ea51c7af158e9a",
       "modelReviewedAt": "2026-11-16T23:50:49.431Z"
     },
@@ -4863,9 +4863,9 @@
     "samstealth/system-one-model-tweaks": {
       "status": "review",
       "discoveredAt": "2026-11-24T02:35:14.226Z",
-      "attempts": 2,
+      "attempts": 3,
       "stars": 0,
-      "checkedAt": "2026-12-01T06:07:32.458Z",
+      "checkedAt": "2026-12-08T21:34:30.343Z",
       "lastReview": {
         "repo": "samstealth/system-one-model-tweaks",
         "status": "review",
@@ -4879,9 +4879,9 @@
         "evidenceUrl": "https://github.com/samstealth/system-one-model-tweaks/blob/2e90c9761b6e187521bd7160a137362c755d7888/README.md",
         "evidenceSha256": "c407c4ac9ebf1c4e3b691697c032a6c492ff66f180ee70013b30270ee9ced750",
         "model": "jev-latest",
-        "checkedAt": "2026-12-01T06:07:32.458Z"
+        "checkedAt": "2026-12-08T21:34:30.343Z"
       },
-      "retryAt": "2026-12-08T06:07:32.458Z",
+      "retryAt": "2026-12-15T21:34:30.343Z",
       "reviewFingerprint": "d8cde389586ba176d5e55ed25fdcdeb7643ceb91b9f8d43862fca628dffd06d8",
       "modelReviewedAt": "2026-12-01T06:07:32.458Z"
     },
@@ -4906,9 +4906,9 @@
     "samadpls/onepass": {
       "status": "error",
       "discoveredAt": "2026-11-25T00:06:38.391Z",
-      "attempts": 3,
+      "attempts": 4,
       "stars": 3,
-      "checkedAt": "2026-12-04T08:46:34.820Z",
+      "checkedAt": "2026-12-08T21:34:30.343Z",
       "lastReview": {
         "repo": "samadpls/onepass",
         "status": "review",
@@ -4924,7 +4924,7 @@
         "model": "jev-latest",
         "checkedAt": "2026-11-25T00:06:38.391Z"
       },
-      "retryAt": "2026-12-08T08:46:34.820Z",
+      "retryAt": "2026-12-15T21:34:30.343Z",
       "reviewFingerprint": "07636d2503855385b554a7a4233d7a5804dda9b84057bf13adadb4376ab3ed64",
       "modelReviewedAt": "2026-11-25T00:06:38.391Z"
     },
@@ -5056,7 +5056,7 @@
       "status": "review",
       "discoveredAt": "2026-11-27T23:44:39.009Z",
       "attempts": 2,
-      "stars": 603,
+      "stars": 607,
       "checkedAt": "2026-12-05T03:05:13.312Z",
       "lastReview": {
         "repo": "omnijev/flide",
@@ -5141,27 +5141,27 @@
     "pepperveneer21/train-jev": {
       "status": "review",
       "discoveredAt": "2026-12-01T06:07:32.458Z",
-      "attempts": 1,
+      "attempts": 2,
       "stars": 0,
-      "checkedAt": "2026-12-01T06:07:32.458Z",
+      "checkedAt": "2026-12-08T21:34:30.343Z",
       "lastReview": {
         "repo": "pepperveneer21/train-jev",
         "status": "review",
         "score": {
-          "jevAbout": 0.93,
+          "jevAbout": 0.91,
           "jevKeep": "keep",
-          "jevKeepConfidence": 0.66,
+          "jevKeepConfidence": 0.43,
           "category": "alternatives"
         },
-        "sha": "88bcc9d21eb4f3ec07da8183bb3f5898abe36bc5",
-        "evidenceUrl": "https://github.com/pepperveneer21/train-jev/blob/88bcc9d21eb4f3ec07da8183bb3f5898abe36bc5/README.md",
-        "evidenceSha256": "ce62b051bdadcf2233b15ac5ddbc6aa35bdd2b5332743569c8e80ff6300f87e7",
+        "sha": "7f9bc18144edf203d6615ea350becf68866c18e5",
+        "evidenceUrl": "https://github.com/pepperveneer21/train-jev/blob/7f9bc18144edf203d6615ea350becf68866c18e5/README.md",
+        "evidenceSha256": "cb47dfc70d548030d1a8872bb06ad45cfe6469a54a34aa34b9e5adfca4f4b097",
         "model": "jev-latest",
-        "checkedAt": "2026-12-01T06:07:32.458Z"
+        "checkedAt": "2026-12-08T21:34:30.343Z"
       },
-      "retryAt": "2026-12-08T06:07:32.458Z",
-      "reviewFingerprint": "dbdde3121d6b931ad8ca3fe1bb0d6d8c56d80d331a899fea8dbc737c49259380",
-      "modelReviewedAt": "2026-12-01T06:07:32.458Z"
+      "retryAt": "2026-12-15T21:34:30.343Z",
+      "reviewFingerprint": "a756287252fad6bc8eaea41aa4cda37895d1dd32a7df6c1ec87c40c339799598",
+      "modelReviewedAt": "2026-12-08T21:34:30.343Z"
     },
     "deanna-mason/letter-agent": {
       "status": "review",
