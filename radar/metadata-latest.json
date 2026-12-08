@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "baselineSha": "6165a2cd8e9b58394ab5a310ca57e1f2c6259913",
-  "at": "2026-12-08T02:56:18.103Z",
+  "baselineSha": "52282724ab77b3a0f2d1f3fe440b7e7ae4583b7b",
+  "at": "2026-12-08T19:28:41.810Z",
   "totalProjects": 3615,
   "metadata": {
-    "ok": 3460,
-    "failed": 155,
+    "ok": 3458,
+    "failed": 157,
     "batches": 74,
     "cost": 74,
     "other": 3515,
-    "remaining": 155,
+    "remaining": 157,
     "attempted": 3615,
-    "fresh": 3460,
-    "unavailable": 155,
+    "fresh": 3458,
+    "unavailable": 157,
     "deferredRemaining": 0,
     "top100": {
       "ok": 99,
@@ -22,18 +22,7 @@
         "alex314618-create/jevrev"
       ]
     },
-    "resolved": [
-      {
-        "from": "samanpandey-in/jevrail",
-        "to": "samanx10/jevrail",
-        "databaseId": 1380851045
-      },
-      {
-        "from": "omniai-lab-cuhksz/jev_survey",
-        "to": "omniai-lab-cuhksz/real_jev",
-        "databaseId": 1435182063
-      }
-    ]
+    "resolved": []
   },
   "receipts": [
     {
@@ -239,6 +228,11 @@
     {
       "id": "gh-7-mathixu-jev-dotnet-sdk",
       "repo": "mathixu/jev-dotnet-sdk",
+      "reason": "github-unavailable-repository"
+    },
+    {
+      "id": "gh-19-orel-doudou-records-ask-me-reasoning-jev",
+      "repo": "orel-doudou-records/ask-me-reasoning-jev",
       "reason": "github-unavailable-repository"
     },
     {
@@ -787,6 +781,11 @@
       "reason": "github-unavailable-repository"
     },
     {
+      "id": "gh-deepbluedynamics-typesafe-arena",
+      "repo": "deepbluedynamics/typesafe-arena",
+      "reason": "github-unavailable-repository"
+    },
+    {
       "id": "gh-ndolinschi-cartshield",
       "repo": "ndolinschi/cartshield",
       "reason": "github-unavailable-repository"
@@ -813,9 +812,9 @@
     }
   ],
   "lifecycle": {
-    "migrated": 2,
-    "review": 1,
-    "unavailable": 0,
+    "migrated": 0,
+    "review": 0,
+    "unavailable": 2,
     "restored": 0,
     "checked": 50
   }
