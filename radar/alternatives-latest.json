@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-07T14:13:56.009Z",
+  "at": "2026-12-08T04:38:07.814Z",
   "model": "jev-latest",
   "status": "partial",
   "sources": [
@@ -20,26 +20,43 @@
     "ok": 0,
     "failed": 0
   },
-  "reviewed": 1,
+  "reviewed": 2,
   "added": 0,
   "pending": 239,
   "overflow": 0,
   "evicted": 0,
   "receipts": [
     {
-      "repo": "zhyxnjd/decision-model-for-trans",
+      "repo": "samadpls/onepass-decision-model",
       "status": "review",
       "score": {
-        "jevAbout": 0.12,
+        "jevAbout": 0.94,
         "jevKeep": "keep",
-        "jevKeepConfidence": 0.31,
-        "category": "other"
+        "jevKeepConfidence": 0.73,
+        "category": "alternatives"
       },
-      "sha": "7f50aa0b5c1be708f3f47607e78cf8fcfa1fd4ff",
-      "evidenceUrl": "https://github.com/zhyxnjd/decision-model-for-trans/blob/7f50aa0b5c1be708f3f47607e78cf8fcfa1fd4ff/README.md",
-      "evidenceSha256": "505d20792a543c9cf875342ad627dbcb9812d80db1c86d82a79010bb6b9aad03",
+      "sha": "d2d403df93136823f01f918e60a3f432740a857b",
+      "evidenceUrl": "https://github.com/samadpls/onepass-decision-model/blob/d2d403df93136823f01f918e60a3f432740a857b/README.md",
+      "evidenceSha256": "354779659c2a501863ca05e2f3b8976b8105b4778ce3b00b6c2693dbfcd875b6",
       "model": "jev-latest",
-      "checkedAt": "2026-12-07T14:13:56.009Z"
+      "checkedAt": "2026-12-08T04:38:07.814Z"
+    },
+    {
+      "repo": "phoenix1331/laravel-system-one-fc",
+      "status": "review",
+      "score": {
+        "jevAbout": 0.65,
+        "jevKeep": "keep",
+        "jevKeepConfidence": 0.16,
+        "category": "other",
+        "needsReview": true,
+        "conflictingEvidence": false
+      },
+      "sha": "e46eaf1dccf0885dc69a672f86a0e6aef46ac8cd",
+      "evidenceUrl": "https://github.com/phoenix1331/laravel-system-one-fc/blob/e46eaf1dccf0885dc69a672f86a0e6aef46ac8cd/README.md",
+      "evidenceSha256": "68164eb40a188c407d80fbf96abb3b73cc94a18b4767dc0becf9afe3b9bc7ae1",
+      "model": "jev-latest",
+      "checkedAt": "2026-12-08T04:38:07.814Z"
     }
   ],
   "identity": {
@@ -49,7 +66,8 @@
     "cost": 0,
     "resolved": []
   },
-  "discoveryPending": 1,
+  "discoveryPending": 0,
+  "reusedReviews": 2,
   "buffered": 0,
   "queue": {
     "pending": 0,
