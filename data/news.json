@@ -7933,5 +7933,35 @@
     "reason": null,
     "originalUrl": "https://x.com/AntLingAGI/status/2130124438154977742",
     "aihotUrl": "https://aihot.news/items/w08uajm52s0cdeyc90v5esemq"
+  },
+  {
+    "id": "rac68xlkga9i6j8rea6a03w2j",
+    "title": "Google AI Edge Gallery 新增 Decision Lab，端侧毫秒级结构决策登陆 ML Kit 与 MediaPipe",
+    "originalTitle": "On-device structured decisions in Google AI Edge Gallery",
+    "summary": "Google 发布 Google AI Edge Gallery 更新，新增 Decision Lab，让开发者可在移动、桌面和 Web 上本地运行毫秒级、经校准的端侧结构化决策（Boolean、Choice、Score），离线且零逐 token 云成本。",
+    "sourceName": "Google Developers Blog（RSS）",
+    "publishedAt": "2026-12-07T16:00:00.000Z",
+    "discoveredAt": "2026-12-08T18:39:49.131Z",
+    "category": "ai-products",
+    "score": 63,
+    "selected": false,
+    "reason": null,
+    "originalUrl": "https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery/",
+    "aihotUrl": "https://aihot.news/items/rac68xlkga9i6j8rea6a03w2j"
+  },
+  {
+    "id": "fipmt6uqqtftg3wsag4zir6ar",
+    "title": "OpenRouter 发布 2026 State of AI 报告，3.1 quadrillion tokens 用量见证价格下降 84%",
+    "originalTitle": "Our State of AI report is live - the story of 2026 told through 3.1 quadrillion tokens.",
+    "summary": "OpenRouter 发布 2026 年 State of AI 报告，通过 3.1 quadrillion tokens 的使用数据回顾 2026 年，报告地址 https://openrouter.ai/state-of-ai/2026。要点是 Jevons 效应成立：token 用量随支出爆发式增长，单价下降 84%，但近几个月出现裂缝。",
+    "sourceName": "X：OpenRouter (@OpenRouter)",
+    "publishedAt": "2026-12-08T16:01:02.000Z",
+    "discoveredAt": "2026-12-08T16:27:18.037Z",
+    "category": "industry",
+    "score": 58,
+    "selected": false,
+    "reason": null,
+    "originalUrl": "https://x.com/OpenRouter/status/2130331829920207278",
+    "aihotUrl": "https://aihot.news/items/fipmt6uqqtftg3wsag4zir6ar"
   }
 ]
