@@ -7963,5 +7963,20 @@
     "reason": null,
     "originalUrl": "https://x.com/OpenRouter/status/2130331829920207278",
     "aihotUrl": "https://aihot.news/items/fipmt6uqqtftg3wsag4zir6ar"
+  },
+  {
+    "id": "z053pawwe3klko5i1grrqy71z",
+    "title": "蚂蚁百灵开源 LingDT-Decision-Fast-1.0 决策与信息抽取模型",
+    "originalTitle": "蚂蚁百灵开源决策与信息抽取模型 LingDT-Decision-Fast-1.0，支持二元判断、单选、评分和原生信息抽取",
+    "summary": "蚂蚁数科基于百灵 Ling-3.0-tiny 后训练推出决策与信息抽取模型 LingDT-Decision-Fast-1.0，已开源并上线 OpenRouter，支持二元判断、单选、评分和原生信息抽取四类能力。",
+    "sourceName": "IT之家·人工智能",
+    "publishedAt": "2026-12-09T03:44:33.833Z",
+    "discoveredAt": "2026-12-09T04:10:05.895Z",
+    "category": "ai-models",
+    "score": 46,
+    "selected": false,
+    "reason": null,
+    "originalUrl": "https://www.ithome.com/1/039/096.htm",
+    "aihotUrl": "https://aihot.news/items/z053pawwe3klko5i1grrqy71z"
   }
 ]
