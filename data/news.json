@@ -7978,5 +7978,20 @@
     "reason": null,
     "originalUrl": "https://www.ithome.com/1/039/096.htm",
     "aihotUrl": "https://aihot.news/items/z053pawwe3klko5i1grrqy71z"
+  },
+  {
+    "id": "qytq98nxkhhzzc42ec4wvh3hu",
+    "title": "Ramp 与 Citadel 数据显示 AI 的 Jevons paradox 或正失灵：token 消费涨 89% 但支出持平",
+    "originalTitle": "AI’s Jevons paradox may be losing steam",
+    "summary": "TechCrunch 引述 Citadel Securities 与 Ramp 的研究称，自 7 月底以来企业 token 支出保持持平，但消费量增长 89%，平均每 token 价格下降 47%，支撑 AI 基建投资逻辑的 Jevons paradox 正出现裂缝。",
+    "sourceName": "TechCrunch：AI（RSS）",
+    "publishedAt": "2026-12-09T20:04:30.000Z",
+    "discoveredAt": "2026-12-09T20:37:44.962Z",
+    "category": "opinion",
+    "score": 67,
+    "selected": false,
+    "reason": null,
+    "originalUrl": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+    "aihotUrl": "https://aihot.news/items/qytq98nxkhhzzc42ec4wvh3hu"
   }
 ]
