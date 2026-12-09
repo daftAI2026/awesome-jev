@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-08T21:34:30.343Z",
+  "at": "2026-12-09T06:09:03.130Z",
   "model": "jev-latest",
   "status": "partial",
   "sources": [
@@ -11,8 +11,8 @@
     },
     {
       "query": "topic:typed-decisions fork:false",
-      "fetched": 147,
-      "total": 147,
+      "fetched": 148,
+      "total": 148,
       "status": "bounded"
     }
   ],
@@ -20,246 +20,12 @@
     "ok": 0,
     "failed": 0
   },
-  "reviewed": 28,
+  "reviewed": 0,
   "added": 0,
   "pending": 239,
   "overflow": 0,
   "evicted": 0,
-  "receipts": [
-    {
-      "repo": "dreamblooms/dohnuts.cpp",
-      "status": "review",
-      "score": {
-        "jevAbout": 0.88,
-        "jevKeep": "keep",
-        "jevKeepConfidence": 0.55,
-        "category": "alternatives",
-        "needsReview": true,
-        "conflictingEvidence": false
-      },
-      "sha": "7439e1deaa75c6eeb41e91c11d3670423af447cc",
-      "evidenceUrl": "https://github.com/dreamblooms/dohnuts.cpp/blob/7439e1deaa75c6eeb41e91c11d3670423af447cc/README.md",
-      "evidenceSha256": "4efb24cb5d0572049bfb06c4fd444ed091292a49d1e5f349313cdf52df94b2d1",
-      "model": "jev-latest",
-      "checkedAt": "2026-12-08T21:34:30.343Z"
-    },
-    {
-      "repo": "dreamblooms/jev-autolaya",
-      "status": "review",
-      "score": {
-        "jevAbout": 0.51,
-        "jevKeep": "keep",
-        "jevKeepConfidence": 0.4,
-        "category": "alternatives"
-      },
-      "sha": "f6f26c629bd186e19acea62209793aee80013212",
-      "evidenceUrl": "https://github.com/dreamblooms/jev-autolaya/blob/f6f26c629bd186e19acea62209793aee80013212/README.md",
-      "evidenceSha256": "8bd407fb18fe2c20af86b4641e124aafc38cff37189985c1bc6d172522c90d3d",
-      "model": "jev-latest",
-      "checkedAt": "2026-12-08T21:34:30.343Z"
-    },
-    {
-      "repo": "bojansandhaus/jev-home-assistant-sentinel",
-      "status": "error",
-      "reason": "github-http-404"
-    },
-    {
-      "repo": "dreamblooms/ifreflex.cpp",
-      "status": "review",
-      "score": {
-        "jevAbout": 0.95,
-        "jevKeep": "keep",
-        "jevKeepConfidence": 0.77,
-        "category": "alternatives",
-        "needsReview": true,
-        "conflictingEvidence": false
-      },
-      "sha": "df33724b234a3ff67b3388679b672c9bd4cff0cf",
-      "evidenceUrl": "https://github.com/dreamblooms/ifreflex.cpp/blob/df33724b234a3ff67b3388679b672c9bd4cff0cf/README.md",
-      "evidenceSha256": "79ba7985189e694dbb44aadfcd8ac01c1f4d4972e7245c9633123f42dbe9d21a",
-      "model": "jev-latest",
-      "checkedAt": "2026-12-08T21:34:30.343Z"
-    },
-    {
-      "repo": "ahly15-max/phocinae-largha-150m-v1",
-      "status": "review",
-      "score": {
-        "jevAbout": 0.66,
-        "jevKeep": "review",
-        "jevKeepConfidence": 0.42,
-        "category": "other"
-      },
-      "sha": "0cbea983e4c175d567ffb854cd79535217b6e0a4",
-      "evidenceUrl": "https://github.com/ahly15-max/phocinae-largha-150m-v1/blob/0cbea983e4c175d567ffb854cd79535217b6e0a4/README.md",
-      "evidenceSha256": "b8d5738f270f9567e0777e04ea314783b730f5aa7931ef1877fefd8ee6be9018",
-      "model": "jev-latest",
-      "checkedAt": "2026-12-08T21:34:30.343Z"
-    },
-    {
-      "repo": "analee08998/jev-social",
-      "status": "error",
-      "reason": "github-http-404"
-    },
-    {
-      "repo": "catherinestavrou94306/jevcore",
-      "status": "error",
-      "reason": "github-http-404"
-    },
-    {
-      "repo": "demet52518/coreai-kit",
-      "status": "error",
-      "reason": "github-http-404"
-    },
-    {
-      "repo": "destroyerdarkness/turbojev",
-      "status": "review",
-      "score": {
-        "jevAbout": 0.79,
-        "jevKeep": "keep",
-        "jevKeepConfidence": 0.77,
-        "category": "alternatives",
-        "needsReview": true,
-        "conflictingEvidence": false
-      },
-      "sha": "5b0a5b6b838be20e7fced367e808dc5060b0a0dc",
-      "evidenceUrl": "https://github.com/destroyerdarkness/turbojev/blob/5b0a5b6b838be20e7fced367e808dc5060b0a0dc/README.md",
-      "evidenceSha256": "b06a7a996a1b1784af7885e065b1ef2bdc3173039c9a6aa681b4f9076e754dd7",
-      "model": "jev-latest",
-      "checkedAt": "2026-12-08T21:34:30.343Z"
-    },
-    {
-      "repo": "dinosaur-mc/dsh-decision-tools",
-      "status": "review",
-      "score": {
-        "jevAbout": 0.55,
-        "jevKeep": "keep",
-        "jevKeepConfidence": 0.11,
-        "category": "alternatives",
-        "needsReview": true,
-        "conflictingEvidence": false
-      },
-      "sha": "302b876c8b9110e4d4a6a6e7f8fad95e34addd33",
-      "evidenceUrl": "https://github.com/dinosaur-mc/dsh-decision-tools/blob/302b876c8b9110e4d4a6a6e7f8fad95e34addd33/README.md",
-      "evidenceSha256": "dadad5de936c95340848b62920d6b0217a4f1e7cd1f941eea8fe36d4dc0cf445",
-      "model": "jev-latest",
-      "checkedAt": "2026-12-08T21:34:30.343Z"
-    },
-    {
-      "repo": "evans13683/jev-social",
-      "status": "error",
-      "reason": "github-http-404"
-    },
-    {
-      "repo": "gpastore7188/jev-social",
-      "status": "error",
-      "reason": "github-http-404"
-    },
-    {
-      "repo": "gunduz58439/coreai-kit",
-      "status": "error",
-      "reason": "github-http-404"
-    },
-    {
-      "repo": "heleneioannidis5960/jevcore",
-      "status": "error",
-      "reason": "github-http-404"
-    },
-    {
-      "repo": "huzjie/drexforge",
-      "status": "review",
-      "reason": "insufficient-alternative-context",
-      "sha": "2a028b591320eb6ceca66f237722b05acf0ce248",
-      "evidenceUrl": "https://github.com/huzjie/drexforge/blob/2a028b591320eb6ceca66f237722b05acf0ce248/README.md",
-      "evidenceSha256": "63d5f87de53efab7593d8d6134a8f3b7a63dad38e6615b27f502994118b1a9af",
-      "model": "jev-latest",
-      "checkedAt": "2026-12-08T21:34:30.343Z"
-    },
-    {
-      "repo": "kacper630/coreai-kit",
-      "status": "error",
-      "reason": "github-http-404"
-    },
-    {
-      "repo": "kang83957/jev-social",
-      "status": "error",
-      "reason": "github-http-404"
-    },
-    {
-      "repo": "kdunn86923/jevcore",
-      "status": "error",
-      "reason": "github-http-404"
-    },
-    {
-      "repo": "lorenzofujita94/jev-social",
-      "status": "error",
-      "reason": "github-http-404"
-    },
-    {
-      "repo": "lukascho22400/jevcore",
-      "status": "error",
-      "reason": "github-http-404"
-    },
-    {
-      "repo": "luuk736/jev-social",
-      "status": "error",
-      "reason": "github-http-404"
-    },
-    {
-      "repo": "meganhalas40/jevcore",
-      "status": "error",
-      "reason": "github-http-404"
-    },
-    {
-      "repo": "mustafadupuis/coreai-kit",
-      "status": "error",
-      "reason": "github-http-404"
-    },
-    {
-      "repo": "pepperveneer21/train-jev",
-      "status": "review",
-      "score": {
-        "jevAbout": 0.91,
-        "jevKeep": "keep",
-        "jevKeepConfidence": 0.43,
-        "category": "alternatives"
-      },
-      "sha": "7f9bc18144edf203d6615ea350becf68866c18e5",
-      "evidenceUrl": "https://github.com/pepperveneer21/train-jev/blob/7f9bc18144edf203d6615ea350becf68866c18e5/README.md",
-      "evidenceSha256": "cb47dfc70d548030d1a8872bb06ad45cfe6469a54a34aa34b9e5adfca4f4b097",
-      "model": "jev-latest",
-      "checkedAt": "2026-12-08T21:34:30.343Z"
-    },
-    {
-      "repo": "samstealth/system-one-model-tweaks",
-      "status": "review",
-      "score": {
-        "jevAbout": 0.35,
-        "jevKeep": "drop",
-        "jevKeepConfidence": 0.14,
-        "category": "other"
-      },
-      "sha": "2e90c9761b6e187521bd7160a137362c755d7888",
-      "evidenceUrl": "https://github.com/samstealth/system-one-model-tweaks/blob/2e90c9761b6e187521bd7160a137362c755d7888/README.md",
-      "evidenceSha256": "c407c4ac9ebf1c4e3b691697c032a6c492ff66f180ee70013b30270ee9ced750",
-      "model": "jev-latest",
-      "checkedAt": "2026-12-08T21:34:30.343Z"
-    },
-    {
-      "repo": "sofiajohansson4765/coreai-kit",
-      "status": "error",
-      "reason": "github-http-404"
-    },
-    {
-      "repo": "susanne853/coreai-kit",
-      "status": "error",
-      "reason": "github-http-404"
-    },
-    {
-      "repo": "samadpls/onepass",
-      "status": "error",
-      "reason": "github-network-or-timeout"
-    }
-  ],
+  "receipts": [],
   "identity": {
     "ok": 0,
     "failed": 0,
@@ -268,7 +34,6 @@
     "resolved": []
   },
   "discoveryPending": 0,
-  "reusedReviews": 7,
   "buffered": 0,
   "queue": {
     "pending": 0,
@@ -277,5 +42,8 @@
     "drop": 0,
     "buffered": 0
   },
-  "totalProjects": 3612
+  "totalProjects": 3615,
+  "publication": {
+    "rebasedOn": "72e1e886fa4966838e6dc47af60a278aecd50173"
+  }
 }

@@ -126,7 +126,7 @@
         "checkedAt": "2026-12-04T08:46:34.820Z"
       },
       "retryAt": "2026-12-11T08:46:34.820Z",
-      "stars": 4,
+      "stars": 3,
       "reviewFingerprint": "3177c46051109a9aa5b5f3806ee4b8e495ba27612ac3e1cf77809988987a7478",
       "modelReviewedAt": "2026-11-19T22:46:15.671Z"
     },
@@ -413,7 +413,7 @@
         "checkedAt": "2026-11-05T01:48:37.461Z"
       },
       "retryAt": "2026-12-11T08:46:34.820Z",
-      "stars": 36247
+      "stars": 36259
     },
     "pai-cuhk/sleepjev": {
       "status": "review",
@@ -753,7 +753,7 @@
         "checkedAt": "2026-12-04T08:46:34.820Z"
       },
       "retryAt": "2026-12-11T08:46:34.820Z",
-      "stars": 1656,
+      "stars": 1657,
       "reviewFingerprint": "f15dae5c6bb26c43e7b9edec0666ac40b49a75488c0e42f749f9e03c261bbc67",
       "modelReviewedAt": "2026-12-04T08:46:34.820Z"
     },
@@ -4214,7 +4214,7 @@
       "status": "review",
       "discoveredAt": "2026-10-23T14:27:13.049Z",
       "attempts": 7,
-      "stars": 1508,
+      "stars": 1509,
       "checkedAt": "2026-12-05T03:05:13.312Z",
       "lastReview": {
         "repo": "ollaya-dev/ollaya",
@@ -4417,7 +4417,7 @@
       "status": "review",
       "discoveredAt": "2026-10-29T10:25:20.732Z",
       "attempts": 6,
-      "stars": 964,
+      "stars": 967,
       "checkedAt": "2026-12-04T08:46:34.820Z",
       "lastReview": {
         "repo": "valen-team/valen",
