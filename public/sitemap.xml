@@ -14821,6 +14821,12 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/poesterlin/calendar-curator" />
   </url>
   <url>
+    <loc>https://awesomejev.cc/projects/poeticmayhem/jev-poc-lead-gen</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/poeticmayhem/jev-poc-lead-gen" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/poeticmayhem/jev-poc-lead-gen" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/poeticmayhem/jev-poc-lead-gen" />
+  </url>
+  <url>
     <loc>https://awesomejev.cc/projects/polku-learning/jev-browser</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/polku-learning/jev-browser" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/polku-learning/jev-browser" />
@@ -19283,12 +19289,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/veronalabs/spamlens" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/veronalabs/spamlens" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/veronalabs/spamlens" />
-  </url>
-  <url>
-    <loc>https://awesomejev.cc/projects/versehem/jev-poc-lead-gen</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/versehem/jev-poc-lead-gen" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/versehem/jev-poc-lead-gen" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/versehem/jev-poc-lead-gen" />
   </url>
   <url>
     <loc>https://awesomejev.cc/projects/vesko-st/classifier-builder</loc>
@@ -40993,6 +40993,12 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/poesterlin/calendar-curator" />
   </url>
   <url>
+    <loc>https://awesomejev.cc/zh/projects/poeticmayhem/jev-poc-lead-gen</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/poeticmayhem/jev-poc-lead-gen" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/poeticmayhem/jev-poc-lead-gen" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/poeticmayhem/jev-poc-lead-gen" />
+  </url>
+  <url>
     <loc>https://awesomejev.cc/zh/projects/polku-learning/jev-browser</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/polku-learning/jev-browser" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/polku-learning/jev-browser" />
@@ -45455,12 +45461,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/veronalabs/spamlens" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/veronalabs/spamlens" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/veronalabs/spamlens" />
-  </url>
-  <url>
-    <loc>https://awesomejev.cc/zh/projects/versehem/jev-poc-lead-gen</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/versehem/jev-poc-lead-gen" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/versehem/jev-poc-lead-gen" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/versehem/jev-poc-lead-gen" />
   </url>
   <url>
     <loc>https://awesomejev.cc/zh/projects/vesko-st/classifier-builder</loc>
@@ -67165,6 +67165,12 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/poesterlin/calendar-curator" />
   </url>
   <url>
+    <loc>https://awesomejev.cc/ja/projects/poeticmayhem/jev-poc-lead-gen</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/poeticmayhem/jev-poc-lead-gen" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/poeticmayhem/jev-poc-lead-gen" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/poeticmayhem/jev-poc-lead-gen" />
+  </url>
+  <url>
     <loc>https://awesomejev.cc/ja/projects/polku-learning/jev-browser</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/polku-learning/jev-browser" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/polku-learning/jev-browser" />
@@ -71627,12 +71633,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/veronalabs/spamlens" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/veronalabs/spamlens" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/veronalabs/spamlens" />
-  </url>
-  <url>
-    <loc>https://awesomejev.cc/ja/projects/versehem/jev-poc-lead-gen</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/versehem/jev-poc-lead-gen" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/versehem/jev-poc-lead-gen" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/versehem/jev-poc-lead-gen" />
   </url>
   <url>
     <loc>https://awesomejev.cc/ja/projects/vesko-st/classifier-builder</loc>

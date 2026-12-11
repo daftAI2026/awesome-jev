@@ -1,7 +1,7 @@
 {
   "status": "partial",
-  "baselineSha": "abd8145daa23b6b731e60cdffc516b5183a01871",
-  "at": "2026-12-11T00:00:38.616Z",
+  "baselineSha": "3ec292bbcb97ffc1cd6b527936f7d1d7ca7647af",
+  "at": "2026-12-11T16:20:03.675Z",
   "totalProjects": 3615,
   "metadata": {
     "ok": 3457,
@@ -24,14 +24,9 @@
     },
     "resolved": [
       {
-        "from": "ernosto0/jevkit",
-        "to": "cinaraksoy/jevkit",
-        "databaseId": 1379676746
-      },
-      {
-        "from": "tontoko/jev-browser",
-        "to": "polku-learning/jev-browser",
-        "databaseId": 1374194684
+        "from": "versehem/jev-poc-lead-gen",
+        "to": "poeticmayhem/jev-poc-lead-gen",
+        "databaseId": 1375493971
       }
     ]
   },
@@ -828,9 +823,9 @@
     }
   ],
   "lifecycle": {
-    "migrated": 2,
-    "review": 0,
-    "unavailable": 1,
+    "migrated": 1,
+    "review": 1,
+    "unavailable": 0,
     "restored": 0,
     "checked": 50
   }
