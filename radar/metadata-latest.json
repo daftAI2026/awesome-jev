@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "baselineSha": "c90ff00980c07ba31f8b0b11e5e983f9c59596fa",
-  "at": "2026-12-10T04:04:38.839Z",
+  "baselineSha": "abd8145daa23b6b731e60cdffc516b5183a01871",
+  "at": "2026-12-11T00:00:38.616Z",
   "totalProjects": 3615,
   "metadata": {
-    "ok": 3458,
-    "failed": 157,
+    "ok": 3457,
+    "failed": 158,
     "batches": 74,
     "cost": 74,
     "other": 3515,
-    "remaining": 157,
+    "remaining": 158,
     "attempted": 3615,
-    "fresh": 3458,
-    "unavailable": 157,
+    "fresh": 3457,
+    "unavailable": 158,
     "deferredRemaining": 0,
     "top100": {
       "ok": 99,
@@ -22,7 +22,18 @@
         "alex314618-create/jevrev"
       ]
     },
-    "resolved": []
+    "resolved": [
+      {
+        "from": "ernosto0/jevkit",
+        "to": "cinaraksoy/jevkit",
+        "databaseId": 1379676746
+      },
+      {
+        "from": "tontoko/jev-browser",
+        "to": "polku-learning/jev-browser",
+        "databaseId": 1374194684
+      }
+    ]
   },
   "receipts": [
     {
@@ -806,13 +817,18 @@
       "reason": "github-unavailable-repository"
     },
     {
+      "id": "gh-ravinder82-jev-flash-router",
+      "repo": "ravinder82/jev-flash-router",
+      "reason": "github-unavailable-repository"
+    },
+    {
       "id": "gh-ndolinschi-jevplay",
       "repo": "ndolinschi/jevplay",
       "reason": "github-unavailable-repository"
     }
   ],
   "lifecycle": {
-    "migrated": 0,
+    "migrated": 2,
     "review": 0,
     "unavailable": 1,
     "restored": 0,
