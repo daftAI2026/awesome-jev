@@ -7993,5 +7993,50 @@
     "reason": null,
     "originalUrl": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
     "aihotUrl": "https://aihot.news/items/qytq98nxkhhzzc42ec4wvh3hu"
+  },
+  {
+    "id": "tsr6bdciqv708fo5hnp16ofnf",
+    "title": "TypeSafe AI 演示用 Jev 做重排序",
+    "originalTitle": null,
+    "summary": "“这份文档是否包含与该查询相关的上下文？”\n\n当问题自己写出来时，用 Jev 做重排序就很简单了！",
+    "sourceName": "X：TypeSafe AI (@typesafeai)",
+    "publishedAt": "2026-12-10T23:58:35.000Z",
+    "discoveredAt": "2026-12-11T00:09:04.982Z",
+    "category": "ai-products",
+    "score": 22,
+    "selected": false,
+    "reason": null,
+    "originalUrl": "https://x.com/typesafeai/status/2131176783580180512",
+    "aihotUrl": "https://aihot.news/items/tsr6bdciqv708fo5hnp16ofnf"
+  },
+  {
+    "id": "jn3xu632qzwwq6lqpq6i2ng2b",
+    "title": "Delphi 推出知识人脉网络",
+    "originalTitle": "Delphi just launched a network for finding the right person and perspective for your question",
+    "summary": "ChatGPT 和 Claude 建立在被窃取的人类知识之上，现在又每月 20 美元卖回给你，数百万人被揉成一个“应声虫”。\n今天我们推出 Delphi 网络：已有 15000+ 人把知识带到 Delphi，从哈佛教授、职业运动员到创业者和畅销书作者。\n描述你正在经历的事，找到经历过的人，看看他们怎么想。\nDelphi 旨在给你真相，哪怕它刺耳。\n免费使用，点这里：http://delphi.co",
+    "sourceName": "X：TypeSafe AI (@typesafeai)",
+    "publishedAt": "2026-12-10T23:37:16.000Z",
+    "discoveredAt": "2026-12-10T23:38:03.787Z",
+    "category": "ai-products",
+    "score": 59,
+    "selected": false,
+    "reason": null,
+    "originalUrl": "https://x.com/typesafeai/status/2131171419103092817",
+    "aihotUrl": "https://aihot.news/items/jn3xu632qzwwq6lqpq6i2ng2b"
+  },
+  {
+    "id": "pnf7ef9x1no0m82qwcmfrdibm",
+    "title": "决策模型安全护栏实测：Gemini 领先，Jev 漏放近半攻击，Clef 成本翻倍",
+    "originalTitle": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+    "summary": "Latent Space 用 1,135 条合法与劫持工具调用，对比 Gemini、Jev、Clef 三种决策模型在 Agent 工具调用护栏上的表现。",
+    "sourceName": "Latent Space（RSS）",
+    "publishedAt": "2026-12-10T14:00:00.000Z",
+    "discoveredAt": "2026-12-10T14:07:15.138Z",
+    "category": "paper",
+    "score": 63,
+    "selected": false,
+    "reason": null,
+    "originalUrl": "https://latent.space/p/decision-models-security/",
+    "aihotUrl": "https://aihot.news/items/pnf7ef9x1no0m82qwcmfrdibm"
   }
 ]
