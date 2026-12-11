@@ -8038,5 +8038,50 @@
     "reason": null,
     "originalUrl": "https://latent.space/p/decision-models-security/",
     "aihotUrl": "https://aihot.news/items/pnf7ef9x1no0m82qwcmfrdibm"
+  },
+  {
+    "id": "hgrzshntrs2n4p0ee566cl1hc",
+    "title": "SGLang v1.0.0 原生支持生成式检索，同延迟下 GPU 负载提升 4–9 倍",
+    "originalTitle": "Generative Retrieval in SGLang: Production-Scale Constrained Beam Search",
+    "summary": "NVIDIA 与 SGLang 团队在 SGLang v1.0.0 中直接支持生成式检索模型的宽束搜索与目录约束解码，无需专用推理引擎。在 LinkedIn 两个生产工作负载上，单张 H200 的 QPS 分别从 3 提升到 28、从 6 提升到 24，同延迟下每 GPU 负载提升 4–9 倍。",
+    "sourceName": "LMSYS Blog",
+    "publishedAt": "2026-12-10T16:00:00.000Z",
+    "discoveredAt": "2026-12-11T17:35:08.535Z",
+    "category": "ai-products",
+    "score": 56,
+    "selected": false,
+    "reason": null,
+    "originalUrl": "https://www.lmsys.org/blog/2026-12-11-sglang-generative-retrieval",
+    "aihotUrl": "https://aihot.news/items/hgrzshntrs2n4p0ee566cl1hc"
+  },
+  {
+    "id": "wi18qxhkzpgz5aij90wapo081",
+    "title": "OpenAI首次公布ChatGPT与Codex单次请求能耗与用水数据",
+    "originalTitle": "OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load",
+    "summary": "OpenAI首次公布ChatGPT与Codex请求的电力与水资源消耗，数据来自2026年7月0.1%请求的随机抽样，覆盖其略超四分之一的推理算力。中位数请求耗电0.33瓦时、现场冷却用水0.002毫升，第90百分位分别升至2.7瓦时和1.0毫升，平均值接近第90百分位，显示少数重度用户拉高整体资源负载。2026年3月至7月单次请求平均耗电下降27%、直接用水下降49%。",
+    "sourceName": "The Decoder：AI News（RSS）",
+    "publishedAt": "2026-12-11T16:19:10.000Z",
+    "discoveredAt": "2026-12-11T17:10:11.265Z",
+    "category": "industry",
+    "score": 65,
+    "selected": false,
+    "reason": null,
+    "originalUrl": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/",
+    "aihotUrl": "https://aihot.news/items/wi18qxhkzpgz5aij90wapo081"
+  },
+  {
+    "id": "hdusbhfbma4x49uttiwair8yp",
+    "title": "a16z 周报：Agent 靠缓存撑起 token 经济",
+    "originalTitle": "Charts of the Week: Agents Pay In Cache",
+    "summary": "a16z 援引 OpenRouter《State of AI, 2026》数据指出，Agent 的周 token 消耗已达人类的约 10 倍，占全部 token 近 80%，但只占生成次数的 21%。",
+    "sourceName": "a16z：News（RSS）",
+    "publishedAt": "2026-12-11T15:08:04.000Z",
+    "discoveredAt": "2026-12-11T15:14:05.507Z",
+    "category": "opinion",
+    "score": 61,
+    "selected": false,
+    "reason": null,
+    "originalUrl": "https://www.a16z.news/p/charts-of-the-week-agents-take-cache",
+    "aihotUrl": "https://aihot.news/items/hdusbhfbma4x49uttiwair8yp"
   }
 ]
