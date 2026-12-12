@@ -3157,6 +3157,12 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/chaddacus/crosstalk-lab" />
   </url>
   <url>
+    <loc>https://awesomejev.cc/projects/chainlesschain/chainlesschain</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/chainlesschain/chainlesschain" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/chainlesschain/chainlesschain" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/chainlesschain/chainlesschain" />
+  </url>
+  <url>
     <loc>https://awesomejev.cc/projects/chaitanya-y/typesafe-jev-workflows</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/chaitanya-y/typesafe-jev-workflows" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/chaitanya-y/typesafe-jev-workflows" />
@@ -29347,6 +29353,12 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/chaddacus/crosstalk-lab" />
   </url>
   <url>
+    <loc>https://awesomejev.cc/zh/projects/chainlesschain/chainlesschain</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/chainlesschain/chainlesschain" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/chainlesschain/chainlesschain" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/chainlesschain/chainlesschain" />
+  </url>
+  <url>
     <loc>https://awesomejev.cc/zh/projects/chaitanya-y/typesafe-jev-workflows</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/chaitanya-y/typesafe-jev-workflows" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/chaitanya-y/typesafe-jev-workflows" />
@@ -55535,6 +55547,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/chaddacus/crosstalk-lab" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/chaddacus/crosstalk-lab" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/chaddacus/crosstalk-lab" />
+  </url>
+  <url>
+    <loc>https://awesomejev.cc/ja/projects/chainlesschain/chainlesschain</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/chainlesschain/chainlesschain" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/chainlesschain/chainlesschain" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/chainlesschain/chainlesschain" />
   </url>
   <url>
     <loc>https://awesomejev.cc/ja/projects/chaitanya-y/typesafe-jev-workflows</loc>

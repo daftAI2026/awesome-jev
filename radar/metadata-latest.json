@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "baselineSha": "3ec292bbcb97ffc1cd6b527936f7d1d7ca7647af",
-  "at": "2026-12-11T16:20:03.675Z",
+  "baselineSha": "64700aae5f7820c15c5736c07d59084b1d288de1",
+  "at": "2026-12-12T10:05:59.353Z",
   "totalProjects": 3615,
   "metadata": {
-    "ok": 3457,
-    "failed": 158,
+    "ok": 3458,
+    "failed": 157,
     "batches": 74,
     "cost": 74,
     "other": 3515,
-    "remaining": 158,
+    "remaining": 157,
     "attempted": 3615,
-    "fresh": 3457,
-    "unavailable": 158,
+    "fresh": 3458,
+    "unavailable": 157,
     "deferredRemaining": 0,
     "top100": {
       "ok": 99,
@@ -22,13 +22,7 @@
         "alex314618-create/jevrev"
       ]
     },
-    "resolved": [
-      {
-        "from": "versehem/jev-poc-lead-gen",
-        "to": "poeticmayhem/jev-poc-lead-gen",
-        "databaseId": 1375493971
-      }
-    ]
+    "resolved": []
   },
   "receipts": [
     {
@@ -404,11 +398,6 @@
     {
       "id": "gh-7-pymodel-jev-skill",
       "repo": "pymodel/jev-skill",
-      "reason": "github-unavailable-repository"
-    },
-    {
-      "id": "gh-14-chainlesschain-chainlesschain",
-      "repo": "chainlesschain/chainlesschain",
       "reason": "github-unavailable-repository"
     },
     {
@@ -823,10 +812,10 @@
     }
   ],
   "lifecycle": {
-    "migrated": 1,
-    "review": 1,
+    "migrated": 0,
+    "review": 0,
     "unavailable": 0,
-    "restored": 0,
+    "restored": 1,
     "checked": 50
   }
 }
