@@ -8083,5 +8083,20 @@
     "reason": null,
     "originalUrl": "https://www.a16z.news/p/charts-of-the-week-agents-take-cache",
     "aihotUrl": "https://aihot.news/items/hdusbhfbma4x49uttiwair8yp"
+  },
+  {
+    "id": "qg75p357eu71hmnh9nk11xdyi",
+    "title": "Agent Arena：AI 智能体的杰文斯悖论",
+    "originalTitle": "In 1865, William Stanley Jevons observed that more efficient steam engines led to more coal being burned, not less. In 2026, are we seein...",
+    "summary": "Arena 分析 Agent Arena 上 530 万个真实用户任务发现，7 月至 11 月单任务平均成本下降 18%，同期每个任务消耗的 token 增至 1.4 倍，有效每 token 价格下降约 40%。Arena 认为这重现了杰文斯悖论：资源变便宜后使用量反而增加，而 Agent Arena Index 衡量的模型能力同期稳步上升。",
+    "sourceName": "X：Arena (@arena)",
+    "publishedAt": "2026-12-11T22:21:59.000Z",
+    "discoveredAt": "2026-12-11T22:50:03.286Z",
+    "category": "opinion",
+    "score": 59,
+    "selected": false,
+    "reason": null,
+    "originalUrl": "https://x.com/arena/status/2131514862371258510",
+    "aihotUrl": "https://aihot.news/items/qg75p357eu71hmnh9nk11xdyi"
   }
 ]
