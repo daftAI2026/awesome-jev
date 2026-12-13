@@ -8143,5 +8143,20 @@
     "reason": null,
     "originalUrl": "https://x.com/typesafeai/status/2131799370328572087",
     "aihotUrl": "https://aihot.news/items/mg2rkakc7cbodyo4p1b31ryhq"
+  },
+  {
+    "id": "jlr85fx6nnvx9x3lfop7zttwc",
+    "title": "Cloudflare 发布 Clef 2 开放权重决策模型，上线 Workers AI",
+    "originalTitle": "Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI",
+    "summary": "Cloudflare 发布第二代开放权重决策模型 Clef 2，以 Apache 2.0 协议在 Hugging Face 开放权重，并上线 Workers AI。",
+    "sourceName": "MarkTechPost（RSS）",
+    "publishedAt": "2026-12-13T02:41:28.000Z",
+    "discoveredAt": "2026-12-13T03:28:12.433Z",
+    "category": "ai-models",
+    "score": 56,
+    "selected": false,
+    "reason": null,
+    "originalUrl": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/",
+    "aihotUrl": "https://aihot.news/items/jlr85fx6nnvx9x3lfop7zttwc"
   }
 ]
