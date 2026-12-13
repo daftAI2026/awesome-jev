@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "baselineSha": "5d32334a88daf05700d629ca4d1b1adbbf39f17e",
-  "at": "2026-12-13T05:10:59.554Z",
+  "baselineSha": "b0b6db66b27405b7423218240874be8f01eedc26",
+  "at": "2026-12-13T22:46:58.771Z",
   "totalProjects": 3615,
   "metadata": {
-    "ok": 3458,
-    "failed": 157,
+    "ok": 3456,
+    "failed": 159,
     "batches": 74,
     "cost": 74,
     "other": 3515,
-    "remaining": 157,
+    "remaining": 159,
     "attempted": 3615,
-    "fresh": 3458,
-    "unavailable": 157,
+    "fresh": 3456,
+    "unavailable": 159,
     "deferredRemaining": 0,
     "top100": {
       "ok": 99,
@@ -22,7 +22,13 @@
         "alex314618-create/jevrev"
       ]
     },
-    "resolved": []
+    "resolved": [
+      {
+        "from": "mrcloudchase/jevbench",
+        "to": "chasedovey/jevbench",
+        "databaseId": 1422930539
+      }
+    ]
   },
   "receipts": [
     {
@@ -148,6 +154,11 @@
     {
       "id": "gh-8-realdubb-jev-playground",
       "repo": "realdubb/jev-playground",
+      "reason": "github-unavailable-repository"
+    },
+    {
+      "id": "gh-8-asv-labs-ask-jev-series",
+      "repo": "asv-labs/ask-jev-series",
       "reason": "github-unavailable-repository"
     },
     {
@@ -318,6 +329,11 @@
     {
       "id": "gh-15-charlie-wang-03-jev-testbench",
       "repo": "charlie-wang-03/jev-testbench",
+      "reason": "github-unavailable-repository"
+    },
+    {
+      "id": "gh-9-l-library-hypr-jev",
+      "repo": "l-library/hypr-jev",
       "reason": "github-unavailable-repository"
     },
     {
@@ -812,9 +828,9 @@
     }
   ],
   "lifecycle": {
-    "migrated": 0,
-    "review": 0,
-    "unavailable": 1,
+    "migrated": 1,
+    "review": 1,
+    "unavailable": 0,
     "restored": 0,
     "checked": 50
   }
