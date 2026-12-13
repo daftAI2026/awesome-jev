@@ -1,48 +1,48 @@
 {
-  "at": "2026-12-13T04:31:01.721Z",
+  "at": "2026-12-13T21:43:14.199Z",
   "model": "jev-latest",
   "status": "partial",
   "sources": [
     {
       "query": "topic:jev fork:false",
       "fetched": 200,
-      "total": 3101,
+      "total": 3100,
       "status": "search-cap"
     },
     {
       "query": "\"typesafe.ai\" in:readme fork:false",
       "fetched": 200,
-      "total": 12025,
+      "total": 12035,
       "status": "search-cap"
     },
     {
       "query": "\"Jev\" \"System One\" in:readme fork:false",
       "fetched": 200,
-      "total": 10453,
+      "total": 10468,
       "status": "search-cap"
     },
     {
       "query": "topic:typesafe-ai fork:false",
       "fetched": 200,
-      "total": 626,
+      "total": 627,
       "status": "bounded"
     },
     {
       "query": "\"@typesafe-ai/sdk\" in:readme fork:false",
       "fetched": 200,
-      "total": 795,
+      "total": 794,
       "status": "bounded"
     },
     {
       "query": "\"TypeSafe\" \"Jev\" fork:false",
       "fetched": 200,
-      "total": 4356,
+      "total": 4358,
       "status": "search-cap"
     },
     {
       "query": "code:\"api.typesafe.ai\" in:file",
-      "fetched": 0,
-      "total": 0,
+      "fetched": 100,
+      "total": 68992,
       "status": "github-rate-limited"
     }
   ],
@@ -52,7 +52,7 @@
   },
   "reviewed": 0,
   "added": 0,
-  "pending": 8803,
+  "pending": 8855,
   "overflow": 0,
   "evicted": 0,
   "receipts": [],
@@ -67,10 +67,10 @@
     "phase": "discovery",
     "reason": "github-rate-limited"
   },
-  "discoveryPending": 1491,
+  "discoveryPending": 1543,
   "buffered": 0,
   "queue": {
-    "pending": 1491,
+    "pending": 1543,
     "review": 6471,
     "error": 841,
     "drop": 0,
