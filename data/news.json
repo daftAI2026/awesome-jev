@@ -8098,5 +8098,50 @@
     "reason": null,
     "originalUrl": "https://x.com/arena/status/2131514862371258510",
     "aihotUrl": "https://aihot.news/items/qg75p357eu71hmnh9nk11xdyi"
+  },
+  {
+    "id": "duyjo7qhu5gosi2n9cnv5mr1u",
+    "title": "LangChain 如何用 LangSmith 把 Robin 智能体单线程成本降 42%",
+    "originalTitle": "What It Actually Takes to Build on the Second Frontier of Intelligence",
+    "summary": "LangChain 复盘了用 LangSmith 为内部通用智能体 Robin 做模型路由的实践：按每条线程首条消息判断任务是否开放，开放任务交给 Claude Opus 5.5，明确任务交给 GPT-6.1 Sol。",
+    "sourceName": "LangChain：Blog（RSS）",
+    "publishedAt": "2026-12-12T18:30:00.000Z",
+    "discoveredAt": "2026-12-12T18:42:04.057Z",
+    "category": "tip",
+    "score": 63,
+    "selected": false,
+    "reason": null,
+    "originalUrl": "https://www.langchain.com/blog/second-frontier-of-intelligence",
+    "aihotUrl": "https://aihot.news/items/duyjo7qhu5gosi2n9cnv5mr1u"
+  },
+  {
+    "id": "tcpcrovwkkdc4l2vt2k3y5tvm",
+    "title": "Pydantic AI 的 Jev 自动填字段",
+    "originalTitle": "the scariest thing an agent can say is \"done! i went ahead and...\"",
+    "summary": "agent 最吓人的一句话是“搞定了！我直接去做了……”\n\n但在 @pydantic AI 里用上 Jev，你的 agent 只会在该动手的地方动手，比如余额和到期日\n\n那些大红按钮还是留给你来按",
+    "sourceName": "X：TypeSafe AI (@typesafeai)",
+    "publishedAt": "2026-12-12T17:12:31.000Z",
+    "discoveredAt": "2026-12-12T17:28:03.319Z",
+    "category": "ai-products",
+    "score": 41,
+    "selected": false,
+    "reason": null,
+    "originalUrl": "https://x.com/typesafeai/status/2131799369162600471",
+    "aihotUrl": "https://aihot.news/items/tcpcrovwkkdc4l2vt2k3y5tvm"
+  },
+  {
+    "id": "mg2rkakc7cbodyo4p1b31ryhq",
+    "title": "TypeSafe AI 发布 Jev 的 Pydantic AI cookbook",
+    "originalTitle": "@pydantic the whole assistant is plain python functions and one flag",
+    "summary": "整个助手就是纯 Python 函数加一个 flag。\n这是 Jev 在 @pydantic AI 里的两个新 cookbook 之一，两个都能在 colab 里运行。\nhttps://docs.typesafe.ai/integrations#pydantic-ai",
+    "sourceName": "X：TypeSafe AI (@typesafeai)",
+    "publishedAt": "2026-12-12T17:12:31.000Z",
+    "discoveredAt": "2026-12-12T17:28:03.301Z",
+    "category": "ai-products",
+    "score": 41,
+    "selected": false,
+    "reason": null,
+    "originalUrl": "https://x.com/typesafeai/status/2131799370328572087",
+    "aihotUrl": "https://aihot.news/items/mg2rkakc7cbodyo4p1b31ryhq"
   }
 ]
