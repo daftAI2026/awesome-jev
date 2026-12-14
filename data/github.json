@@ -198220,5 +198220,262 @@
         "checkedAt": "2026-12-07T08:20:04.759Z"
       }
     }
+  },
+  {
+    "id": "gh-13-darwintechlab-openjev",
+    "type": "github",
+    "title": "openjev",
+    "summary": "OpenJev: An Opencode plugin that replaces text-generation decisions with Jev (TypeSafe System One).",
+    "tags": [
+      "jev",
+      "javascript"
+    ],
+    "category": "agents",
+    "url": "https://github.com/darwintechlab/openjev",
+    "sourceMeta": {
+      "repo": "darwintechlab/openjev",
+      "author": "darwintechlab",
+      "stars": 12,
+      "forks": 0,
+      "language": "JavaScript",
+      "githubIdentity": {
+        "databaseId": 1384620874,
+        "nodeId": "R_kgDOUoejSg"
+      },
+      "date": "2026-09-24",
+      "jevAbout": 0.96,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.97,
+      "jevEvidence": {
+        "repo": "darwintechlab/openjev",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.96,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.97,
+          "category": "agents"
+        },
+        "sha": "2b601c39d58b2fdb9e3dcf7c9d42d81e808e5c52",
+        "evidenceUrl": "https://github.com/darwintechlab/openjev/blob/2b601c39d58b2fdb9e3dcf7c9d42d81e808e5c52/README.md",
+        "evidenceSha256": "441d40ba45ce883bbbb1a4250f6af551b1a458bc7de4b5d3caa681de91716380",
+        "evidenceLinks": [
+          {
+            "url": "https://github.com/darwintechlab/openjev/blob/2b601c39d58b2fdb9e3dcf7c9d42d81e808e5c52/SETUP.md",
+            "path": "SETUP.md",
+            "sha256": "50ae4bd67e64254eb789cf5f96cbd5f5aca16b015e40632393674c3c5e5c6c8b"
+          }
+        ],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-14T14:13:21.866Z"
+      }
+    }
+  },
+  {
+    "id": "gh-8-onlydole-goodhunch",
+    "type": "github",
+    "title": "goodhunch",
+    "summary": "Deterministic proof first, a calibrated good hunch second. Open source maintainer tools built on TypeSafe AI's Jev.",
+    "tags": [
+      "jev",
+      "bun",
+      "documentation",
+      "github-actions",
+      "open-source",
+      "security",
+      "supply-chain",
+      "typescript"
+    ],
+    "category": "developer",
+    "url": "https://github.com/onlydole/goodhunch",
+    "sourceMeta": {
+      "repo": "onlydole/goodhunch",
+      "author": "onlydole",
+      "stars": 1,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubIdentity": {
+        "databaseId": 1481104224,
+        "nodeId": "R_kgDOWEfbYA"
+      },
+      "date": "2026-12-02",
+      "jevAbout": 0.93,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.94,
+      "jevEvidence": {
+        "repo": "onlydole/goodhunch",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.93,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.94,
+          "category": "developer"
+        },
+        "sha": "dc2d7956e317c5d2ce18643c331a84f9ed67631f",
+        "evidenceUrl": "https://github.com/onlydole/goodhunch/blob/dc2d7956e317c5d2ce18643c331a84f9ed67631f/README.md",
+        "evidenceSha256": "f073802e3dd443061e82cbb25619349b6bcfcefee7f736ec3a9e022afb0d93c0",
+        "evidenceLinks": [
+          {
+            "url": "https://github.com/onlydole/goodhunch/blob/dc2d7956e317c5d2ce18643c331a84f9ed67631f/packages/supply-chain/package.json",
+            "path": "packages/supply-chain/package.json",
+            "sha256": "0a02b1d3848bd955b1fc61bc55f2de55e36add4866353099fa47ed13974b4344"
+          }
+        ],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-14T14:13:21.866Z"
+      }
+    }
+  },
+  {
+    "id": "gh-9-afcodehub-jev-autopilot-3d",
+    "type": "github",
+    "title": "Jev-AutoPilot-3D",
+    "summary": "Jev-AutoPilot-3D: TypeSafe Jev ecosystem repository.",
+    "tags": [
+      "jev",
+      "javascript"
+    ],
+    "category": "applications",
+    "url": "https://github.com/afcodehub/Jev-AutoPilot-3D",
+    "sourceMeta": {
+      "repo": "afcodehub/Jev-AutoPilot-3D",
+      "author": "afcodehub",
+      "stars": 3,
+      "forks": 0,
+      "language": "JavaScript",
+      "githubIdentity": {
+        "databaseId": 1377907537,
+        "nodeId": "R_kgDOUiEzUQ"
+      },
+      "date": "2026-09-20",
+      "jevAbout": 0.95,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.92,
+      "jevEvidence": {
+        "repo": "afcodehub/jev-autopilot-3d",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.95,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.92,
+          "category": "applications"
+        },
+        "sha": "3d7e484af02b515fc526368c1caec2b1c47eea83",
+        "evidenceUrl": "https://github.com/afcodehub/jev-autopilot-3d/blob/3d7e484af02b515fc526368c1caec2b1c47eea83/README.md",
+        "evidenceSha256": "48d72b8ff51451614e9038978ccb7586f0f6878d92f971480b2a91f3822bbdff",
+        "evidenceLinks": [
+          {
+            "url": "https://github.com/afcodehub/jev-autopilot-3d/blob/3d7e484af02b515fc526368c1caec2b1c47eea83/server.js",
+            "path": "server.js",
+            "sha256": "ed95e3879ecfea61d770d0e1972710b6aeff2322afee3e2b50880d8b9af0acda"
+          }
+        ],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-14T14:13:21.866Z"
+      }
+    }
+  },
+  {
+    "id": "gh-10-agentailor-judge-replay",
+    "type": "github",
+    "title": "judge-replay",
+    "summary": "judge-replay: TypeSafe Jev ecosystem repository.",
+    "tags": [
+      "jev",
+      "typescript"
+    ],
+    "category": "research",
+    "url": "https://github.com/agentailor/judge-replay",
+    "sourceMeta": {
+      "repo": "agentailor/judge-replay",
+      "author": "agentailor",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubIdentity": {
+        "databaseId": 1392395120,
+        "nodeId": "R_kgDOUv5DcA"
+      },
+      "date": "2026-09-28",
+      "jevAbout": 0.96,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.96,
+      "jevEvidence": {
+        "repo": "agentailor/judge-replay",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.96,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.96,
+          "category": "research"
+        },
+        "sha": "0d9813b1e1e5612297eee7e9c55a438b5839170e",
+        "evidenceUrl": "https://github.com/agentailor/judge-replay/blob/0d9813b1e1e5612297eee7e9c55a438b5839170e/README.md",
+        "evidenceSha256": "87b144da8d492f1ade73313f215c1aef9d6579b468ba7b0c823eb58c815a9dec",
+        "evidenceLinks": [
+          {
+            "url": "https://github.com/agentailor/judge-replay/blob/0d9813b1e1e5612297eee7e9c55a438b5839170e/package.json",
+            "path": "package.json",
+            "sha256": "297a518cf794aa0ac577a316ceed152c2acdee97633249ba1d83cccbf402d763"
+          }
+        ],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-14T14:13:21.866Z"
+      }
+    }
+  },
+  {
+    "id": "gh-12-exoticknight-dsh-system1",
+    "type": "github",
+    "title": "dsh-system1",
+    "summary": "Unifies Jev/TypeSafe, Clef/Cloudflare, Drex/Nace, Decider/meraGPT, self-hosted Laya, and custom decision providers. Agents and plugins get structured results for classification, filtering, scoring, and image localization. | 统一接口接入 Jev/TypeSafe、Clef/Cloudflare、Drex/Nace、Decider/meraGPT、本地 Laya 与自定义 provider，供 Agent 和插件分类、筛选、评分与图片定位，并返回结构化结果。",
+    "tags": [
+      "jev",
+      "classification",
+      "cordis",
+      "deepseek-harness",
+      "dsh",
+      "dsh-plugin",
+      "llm",
+      "probability"
+    ],
+    "category": "sdk",
+    "url": "https://github.com/exoticknight/dsh-system1",
+    "sourceMeta": {
+      "repo": "exoticknight/dsh-system1",
+      "author": "exoticknight",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubIdentity": {
+        "databaseId": 1382709707,
+        "nodeId": "R_kgDOUmp5yw"
+      },
+      "date": "2026-09-23",
+      "jevAbout": 0.97,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.91,
+      "jevEvidence": {
+        "repo": "exoticknight/dsh-system1",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.97,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.91,
+          "category": "sdk"
+        },
+        "sha": "5957628bda812454c6db6ac3afaaf00c4a6640d1",
+        "evidenceUrl": "https://github.com/exoticknight/dsh-system1/blob/5957628bda812454c6db6ac3afaaf00c4a6640d1/README.md",
+        "evidenceSha256": "1e139d308ea6a5757284969bffded61ef44e827b1c56c6046dbd1eafd2d186ad",
+        "evidenceLinks": [
+          {
+            "url": "https://github.com/exoticknight/dsh-system1/blob/5957628bda812454c6db6ac3afaaf00c4a6640d1/docs/testing.md",
+            "path": "docs/testing.md",
+            "sha256": "a76ded63e6d9b554d7804057144784424ebcd7d21bfa2b6d72a0cba4bc3840ab"
+          }
+        ],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-14T14:13:21.866Z"
+      }
+    }
   }
 ]
