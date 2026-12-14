@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "baselineSha": "b0b6db66b27405b7423218240874be8f01eedc26",
-  "at": "2026-12-13T22:46:58.771Z",
-  "totalProjects": 3615,
+  "baselineSha": "1fce423ed7493fd57956fa284cff82bd36a2d708",
+  "at": "2026-12-14T15:34:08.723Z",
+  "totalProjects": 3620,
   "metadata": {
-    "ok": 3456,
-    "failed": 159,
+    "ok": 3460,
+    "failed": 160,
     "batches": 74,
     "cost": 74,
-    "other": 3515,
-    "remaining": 159,
-    "attempted": 3615,
-    "fresh": 3456,
-    "unavailable": 159,
+    "other": 3520,
+    "remaining": 160,
+    "attempted": 3620,
+    "fresh": 3460,
+    "unavailable": 160,
     "deferredRemaining": 0,
     "top100": {
       "ok": 99,
@@ -22,13 +22,7 @@
         "alex314618-create/jevrev"
       ]
     },
-    "resolved": [
-      {
-        "from": "mrcloudchase/jevbench",
-        "to": "chasedovey/jevbench",
-        "databaseId": 1422930539
-      }
-    ]
+    "resolved": []
   },
   "receipts": [
     {
@@ -289,6 +283,11 @@
     {
       "id": "gh-10-keysersoft-jev-mcp-server",
       "repo": "keysersoft/jev-mcp-server",
+      "reason": "github-unavailable-repository"
+    },
+    {
+      "id": "gh-8-luanvsky-jev-and-ai-sdk",
+      "repo": "luanvsky/jev-and-ai-sdk",
       "reason": "github-unavailable-repository"
     },
     {
@@ -828,7 +827,7 @@
     }
   ],
   "lifecycle": {
-    "migrated": 1,
+    "migrated": 0,
     "review": 1,
     "unavailable": 0,
     "restored": 0,
