@@ -8158,5 +8158,35 @@
     "reason": null,
     "originalUrl": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/",
     "aihotUrl": "https://aihot.news/items/jlr85fx6nnvx9x3lfop7zttwc"
+  },
+  {
+    "id": "vwmhdoxwejmqzdxg5uoj1o3ip",
+    "title": "Jev 按自定义规则回复客户消息",
+    "originalTitle": "ask two people on your team if canceling a purchase counts as a refund request",
+    "summary": "把规则写进问题里，Jev 就会按你的政策回复每一条客户消息。引用帖介绍：在 Jev 上运行 @DSPyOSS，一次请求即可为 signature 中每个输出字段返回概率；几行代码即可试用，再用 DSPy 优化器针对标注消息调优问题本身，Colab 中无需 API key 即可运行。",
+    "sourceName": "X：TypeSafe AI (@typesafeai)",
+    "publishedAt": "2026-12-14T04:44:30.000Z",
+    "discoveredAt": "2026-12-14T05:07:04.616Z",
+    "category": "ai-products",
+    "score": 43,
+    "selected": false,
+    "reason": null,
+    "originalUrl": "https://x.com/typesafeai/status/2132335900537323892",
+    "aihotUrl": "https://aihot.news/items/vwmhdoxwejmqzdxg5uoj1o3ip"
+  },
+  {
+    "id": "ukgqeq3x66cswc5jtedv8vsq2",
+    "title": "DSPy 的 Jev 教程与 cookbook 推荐",
+    "originalTitle": null,
+    "summary": "如果你用 @DSPyOSS 构建，有两个标签页值得打开：\n\n我们的 Jev cookbook（可直接在 Colab 运行，无需 API key）\nhttps://docs.typesafe.ai/integrations\n\ndspy 自己的 Jev 教程\nhttps://dspy.ai/current/tutorials/jev_decisions/",
+    "sourceName": "X：TypeSafe AI (@typesafeai)",
+    "publishedAt": "2026-12-14T04:44:30.000Z",
+    "discoveredAt": "2026-12-14T05:07:04.595Z",
+    "category": "tip",
+    "score": 37,
+    "selected": false,
+    "reason": null,
+    "originalUrl": "https://x.com/typesafeai/status/2132335901569126770",
+    "aihotUrl": "https://aihot.news/items/ukgqeq3x66cswc5jtedv8vsq2"
   }
 ]
