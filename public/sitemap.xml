@@ -4753,12 +4753,6 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/deepanwadhwa/opendecision" />
   </url>
   <url>
-    <loc>https://awesomejev.cc/projects/deepbluedynamics/typesafe-arena</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/deepbluedynamics/typesafe-arena" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/deepbluedynamics/typesafe-arena" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/deepbluedynamics/typesafe-arena" />
-  </url>
-  <url>
     <loc>https://awesomejev.cc/projects/deepdave98/jev-playground</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/deepdave98/jev-playground" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/deepdave98/jev-playground" />
@@ -5521,10 +5515,10 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/eliot5566/jev-arena" />
   </url>
   <url>
-    <loc>https://awesomejev.cc/projects/eliot5566/jev-paper-radar</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/eliot5566/jev-paper-radar" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/eliot5566/jev-paper-radar" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/eliot5566/jev-paper-radar" />
+    <loc>https://awesomejev.cc/projects/eliot5566/paper-radar</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/eliot5566/paper-radar" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/eliot5566/paper-radar" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/eliot5566/paper-radar" />
   </url>
   <url>
     <loc>https://awesomejev.cc/projects/eliot5566/s1kit</loc>
@@ -15523,12 +15517,6 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/ravenvalentin/typesafe.jev" />
   </url>
   <url>
-    <loc>https://awesomejev.cc/projects/ravinder82/jev-flash-router</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/ravinder82/jev-flash-router" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/ravinder82/jev-flash-router" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/ravinder82/jev-flash-router" />
-  </url>
-  <url>
     <loc>https://awesomejev.cc/projects/raviolicodes/jev-support-agents</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/raviolicodes/jev-support-agents" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/raviolicodes/jev-support-agents" />
@@ -16139,6 +16127,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/rotkonetworks/jevx" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/rotkonetworks/jevx" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/rotkonetworks/jevx" />
+  </url>
+  <url>
+    <loc>https://awesomejev.cc/projects/routeflags/kaseifu</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/routeflags/kaseifu" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/routeflags/kaseifu" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/routeflags/kaseifu" />
   </url>
   <url>
     <loc>https://awesomejev.cc/projects/royalpinto007/jev-msw</loc>
@@ -17303,12 +17297,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/smanx/llm2jev" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/smanx/llm2jev" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/smanx/llm2jev" />
-  </url>
-  <url>
-    <loc>https://awesomejev.cc/projects/smapira/kaseifu</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/smapira/kaseifu" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/smapira/kaseifu" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/smapira/kaseifu" />
   </url>
   <url>
     <loc>https://awesomejev.cc/projects/smarty-kiki/chrome_jev_agent</loc>
@@ -25033,12 +25021,6 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/real-time" />
   </url>
   <url>
-    <loc>https://awesomejev.cc/tags/router</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/router" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/router" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/router" />
-  </url>
-  <url>
     <loc>https://awesomejev.cc/tags/semantic-search</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/semantic-search" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/semantic-search" />
@@ -25187,6 +25169,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/reranking" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/reranking" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/reranking" />
+  </url>
+  <url>
+    <loc>https://awesomejev.cc/tags/router</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/router" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/router" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/router" />
   </url>
   <url>
     <loc>https://awesomejev.cc/tags/security</loc>
@@ -31237,12 +31225,6 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/deepanwadhwa/opendecision" />
   </url>
   <url>
-    <loc>https://awesomejev.cc/zh/projects/deepbluedynamics/typesafe-arena</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/deepbluedynamics/typesafe-arena" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/deepbluedynamics/typesafe-arena" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/deepbluedynamics/typesafe-arena" />
-  </url>
-  <url>
     <loc>https://awesomejev.cc/zh/projects/deepdave98/jev-playground</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/deepdave98/jev-playground" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/deepdave98/jev-playground" />
@@ -32005,10 +31987,10 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/eliot5566/jev-arena" />
   </url>
   <url>
-    <loc>https://awesomejev.cc/zh/projects/eliot5566/jev-paper-radar</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/eliot5566/jev-paper-radar" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/eliot5566/jev-paper-radar" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/eliot5566/jev-paper-radar" />
+    <loc>https://awesomejev.cc/zh/projects/eliot5566/paper-radar</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/eliot5566/paper-radar" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/eliot5566/paper-radar" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/eliot5566/paper-radar" />
   </url>
   <url>
     <loc>https://awesomejev.cc/zh/projects/eliot5566/s1kit</loc>
@@ -42007,12 +41989,6 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/ravenvalentin/typesafe.jev" />
   </url>
   <url>
-    <loc>https://awesomejev.cc/zh/projects/ravinder82/jev-flash-router</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/ravinder82/jev-flash-router" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/ravinder82/jev-flash-router" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/ravinder82/jev-flash-router" />
-  </url>
-  <url>
     <loc>https://awesomejev.cc/zh/projects/raviolicodes/jev-support-agents</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/raviolicodes/jev-support-agents" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/raviolicodes/jev-support-agents" />
@@ -42623,6 +42599,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/rotkonetworks/jevx" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/rotkonetworks/jevx" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/rotkonetworks/jevx" />
+  </url>
+  <url>
+    <loc>https://awesomejev.cc/zh/projects/routeflags/kaseifu</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/routeflags/kaseifu" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/routeflags/kaseifu" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/routeflags/kaseifu" />
   </url>
   <url>
     <loc>https://awesomejev.cc/zh/projects/royalpinto007/jev-msw</loc>
@@ -43787,12 +43769,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/smanx/llm2jev" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/smanx/llm2jev" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/smanx/llm2jev" />
-  </url>
-  <url>
-    <loc>https://awesomejev.cc/zh/projects/smapira/kaseifu</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/smapira/kaseifu" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/smapira/kaseifu" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/smapira/kaseifu" />
   </url>
   <url>
     <loc>https://awesomejev.cc/zh/projects/smarty-kiki/chrome_jev_agent</loc>
@@ -51517,12 +51493,6 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/real-time" />
   </url>
   <url>
-    <loc>https://awesomejev.cc/zh/tags/router</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/router" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/router" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/router" />
-  </url>
-  <url>
     <loc>https://awesomejev.cc/zh/tags/semantic-search</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/semantic-search" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/semantic-search" />
@@ -51671,6 +51641,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/reranking" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/reranking" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/reranking" />
+  </url>
+  <url>
+    <loc>https://awesomejev.cc/zh/tags/router</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/router" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/router" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/router" />
   </url>
   <url>
     <loc>https://awesomejev.cc/zh/tags/security</loc>
@@ -57721,12 +57697,6 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/deepanwadhwa/opendecision" />
   </url>
   <url>
-    <loc>https://awesomejev.cc/ja/projects/deepbluedynamics/typesafe-arena</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/deepbluedynamics/typesafe-arena" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/deepbluedynamics/typesafe-arena" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/deepbluedynamics/typesafe-arena" />
-  </url>
-  <url>
     <loc>https://awesomejev.cc/ja/projects/deepdave98/jev-playground</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/deepdave98/jev-playground" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/deepdave98/jev-playground" />
@@ -58489,10 +58459,10 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/eliot5566/jev-arena" />
   </url>
   <url>
-    <loc>https://awesomejev.cc/ja/projects/eliot5566/jev-paper-radar</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/eliot5566/jev-paper-radar" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/eliot5566/jev-paper-radar" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/eliot5566/jev-paper-radar" />
+    <loc>https://awesomejev.cc/ja/projects/eliot5566/paper-radar</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/eliot5566/paper-radar" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/eliot5566/paper-radar" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/eliot5566/paper-radar" />
   </url>
   <url>
     <loc>https://awesomejev.cc/ja/projects/eliot5566/s1kit</loc>
@@ -68491,12 +68461,6 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/ravenvalentin/typesafe.jev" />
   </url>
   <url>
-    <loc>https://awesomejev.cc/ja/projects/ravinder82/jev-flash-router</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/ravinder82/jev-flash-router" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/ravinder82/jev-flash-router" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/ravinder82/jev-flash-router" />
-  </url>
-  <url>
     <loc>https://awesomejev.cc/ja/projects/raviolicodes/jev-support-agents</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/raviolicodes/jev-support-agents" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/raviolicodes/jev-support-agents" />
@@ -69107,6 +69071,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/rotkonetworks/jevx" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/rotkonetworks/jevx" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/rotkonetworks/jevx" />
+  </url>
+  <url>
+    <loc>https://awesomejev.cc/ja/projects/routeflags/kaseifu</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/routeflags/kaseifu" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/routeflags/kaseifu" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/routeflags/kaseifu" />
   </url>
   <url>
     <loc>https://awesomejev.cc/ja/projects/royalpinto007/jev-msw</loc>
@@ -70271,12 +70241,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/smanx/llm2jev" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/smanx/llm2jev" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/smanx/llm2jev" />
-  </url>
-  <url>
-    <loc>https://awesomejev.cc/ja/projects/smapira/kaseifu</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/smapira/kaseifu" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/smapira/kaseifu" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/smapira/kaseifu" />
   </url>
   <url>
     <loc>https://awesomejev.cc/ja/projects/smarty-kiki/chrome_jev_agent</loc>
@@ -78001,12 +77965,6 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/real-time" />
   </url>
   <url>
-    <loc>https://awesomejev.cc/ja/tags/router</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/router" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/router" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/router" />
-  </url>
-  <url>
     <loc>https://awesomejev.cc/ja/tags/semantic-search</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/semantic-search" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/semantic-search" />
@@ -78155,6 +78113,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/reranking" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/reranking" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/reranking" />
+  </url>
+  <url>
+    <loc>https://awesomejev.cc/ja/tags/router</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/router" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/router" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/router" />
   </url>
   <url>
     <loc>https://awesomejev.cc/ja/tags/security</loc>

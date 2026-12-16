@@ -1,7 +1,7 @@
 {
   "status": "partial",
-  "baselineSha": "a7fc8da2a9143562d29ffa8757d37dc80b53c7ce",
-  "at": "2026-12-15T14:39:04.620Z",
+  "baselineSha": "44056748c4a6b4ca7aea528a81cc2a7e3a9338bd",
+  "at": "2026-12-16T08:55:34.369Z",
   "totalProjects": 3653,
   "metadata": {
     "ok": 3493,
@@ -22,7 +22,18 @@
         "alex314618-create/jevrev"
       ]
     },
-    "resolved": []
+    "resolved": [
+      {
+        "from": "eliot5566/jev-paper-radar",
+        "to": "eliot5566/paper-radar",
+        "databaseId": 1382646102
+      },
+      {
+        "from": "smapira/kaseifu",
+        "to": "routeflags/kaseifu",
+        "databaseId": 1381231689
+      }
+    ]
   },
   "receipts": [
     {
@@ -827,9 +838,9 @@
     }
   ],
   "lifecycle": {
-    "migrated": 0,
+    "migrated": 2,
     "review": 0,
-    "unavailable": 0,
+    "unavailable": 2,
     "restored": 0,
     "checked": 50
   }
