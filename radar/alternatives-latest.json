@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-16T07:28:31.713Z",
+  "at": "2026-12-16T19:38:36.720Z",
   "model": "jev-latest",
   "status": "partial",
   "sources": [
     {
       "query": "topic:system-one topic:decision-model fork:false",
-      "fetched": 138,
-      "total": 138,
+      "fetched": 139,
+      "total": 139,
       "status": "bounded"
     },
     {
       "query": "topic:typed-decisions fork:false",
-      "fetched": 155,
-      "total": 155,
+      "fetched": 156,
+      "total": 156,
       "status": "bounded"
     }
   ],
@@ -20,259 +20,36 @@
     "ok": 0,
     "failed": 0
   },
-  "reviewed": 29,
+  "reviewed": 2,
   "added": 0,
-  "pending": 246,
+  "pending": 248,
   "overflow": 0,
   "evicted": 0,
   "receipts": [
     {
-      "repo": "dreamblooms/dohnuts.cpp",
+      "repo": "xenstar/second-judge",
+      "status": "review",
+      "reason": "missing-open-source-license",
+      "sha": "08f9840a65ad774ab6b63f006c71588304be094d",
+      "evidenceUrl": "https://github.com/xenstar/second-judge/blob/08f9840a65ad774ab6b63f006c71588304be094d/README.md",
+      "evidenceSha256": "b4a5759706c5343685d2fa806ee93c857d6b97d51bffc7838427e272e94a34b5",
+      "model": "jev-latest",
+      "checkedAt": "2026-12-16T19:38:36.720Z"
+    },
+    {
+      "repo": "nace-ai/nace-mcp-npm",
       "status": "review",
       "score": {
-        "jevAbout": 0.86,
-        "jevKeep": "keep",
-        "jevKeepConfidence": 0.56,
-        "category": "alternatives",
-        "needsReview": true,
-        "conflictingEvidence": false
-      },
-      "sha": "ef07cb3903fc094a3a625bfcbe220340cd29649b",
-      "evidenceUrl": "https://github.com/dreamblooms/dohnuts.cpp/blob/ef07cb3903fc094a3a625bfcbe220340cd29649b/README.md",
-      "evidenceSha256": "b304009215200d418078ea26d680a8eeacb2985ad329ef3c2443682ee06a424c",
-      "model": "jev-latest",
-      "checkedAt": "2026-12-16T07:28:31.713Z"
-    },
-    {
-      "repo": "jev-engineering/layev",
-      "status": "review",
-      "score": {
-        "jevAbout": 0.71,
-        "jevKeep": "keep",
-        "jevKeepConfidence": 0.43,
-        "category": "alternatives"
-      },
-      "sha": "819d2284fae5b123053d662e9caf0e4a1b883fea",
-      "evidenceUrl": "https://github.com/jev-engineering/layev/blob/819d2284fae5b123053d662e9caf0e4a1b883fea/README.md",
-      "evidenceSha256": "1073f69defbbe7130c454bd38d52e3a4eaed637e46d39670a49bd4b803905fbf",
-      "model": "jev-latest",
-      "checkedAt": "2026-12-16T07:28:31.713Z"
-    },
-    {
-      "repo": "samadpls/onepass",
-      "status": "error",
-      "reason": "github-network-or-timeout"
-    },
-    {
-      "repo": "dreamblooms/jev-autolaya",
-      "status": "review",
-      "score": {
-        "jevAbout": 0.51,
-        "jevKeep": "keep",
-        "jevKeepConfidence": 0.4,
-        "category": "alternatives"
-      },
-      "sha": "f6f26c629bd186e19acea62209793aee80013212",
-      "evidenceUrl": "https://github.com/dreamblooms/jev-autolaya/blob/f6f26c629bd186e19acea62209793aee80013212/README.md",
-      "evidenceSha256": "8bd407fb18fe2c20af86b4641e124aafc38cff37189985c1bc6d172522c90d3d",
-      "model": "jev-latest",
-      "checkedAt": "2026-12-16T07:28:31.713Z"
-    },
-    {
-      "repo": "bojansandhaus/jev-home-assistant-sentinel",
-      "status": "error",
-      "reason": "github-http-404"
-    },
-    {
-      "repo": "dreamblooms/ifreflex.cpp",
-      "status": "review",
-      "score": {
-        "jevAbout": 0.95,
-        "jevKeep": "keep",
-        "jevKeepConfidence": 0.74,
-        "category": "alternatives",
-        "needsReview": true,
-        "conflictingEvidence": false
-      },
-      "sha": "672d1ae3b6ca7f20ce2ba9d39599d61f266054fd",
-      "evidenceUrl": "https://github.com/dreamblooms/ifreflex.cpp/blob/672d1ae3b6ca7f20ce2ba9d39599d61f266054fd/README.md",
-      "evidenceSha256": "d6f58dffecff258b7b7a9b1878813322a9e07d0f2669bf67944ce7dcbc0267ff",
-      "model": "jev-latest",
-      "checkedAt": "2026-12-16T07:28:31.713Z"
-    },
-    {
-      "repo": "ahly15-max/phocinae-largha-150m-v1",
-      "status": "review",
-      "score": {
-        "jevAbout": 0.66,
-        "jevKeep": "review",
-        "jevKeepConfidence": 0.42,
-        "category": "other"
-      },
-      "sha": "0cbea983e4c175d567ffb854cd79535217b6e0a4",
-      "evidenceUrl": "https://github.com/ahly15-max/phocinae-largha-150m-v1/blob/0cbea983e4c175d567ffb854cd79535217b6e0a4/README.md",
-      "evidenceSha256": "b8d5738f270f9567e0777e04ea314783b730f5aa7931ef1877fefd8ee6be9018",
-      "model": "jev-latest",
-      "checkedAt": "2026-12-16T07:28:31.713Z"
-    },
-    {
-      "repo": "analee08998/jev-social",
-      "status": "error",
-      "reason": "github-http-404"
-    },
-    {
-      "repo": "catherinestavrou94306/jevcore",
-      "status": "error",
-      "reason": "github-http-404"
-    },
-    {
-      "repo": "demet52518/coreai-kit",
-      "status": "error",
-      "reason": "github-http-404"
-    },
-    {
-      "repo": "destroyerdarkness/turbojev",
-      "status": "review",
-      "score": {
-        "jevAbout": 0.79,
-        "jevKeep": "keep",
-        "jevKeepConfidence": 0.77,
-        "category": "alternatives",
-        "needsReview": true,
-        "conflictingEvidence": false
-      },
-      "sha": "5b0a5b6b838be20e7fced367e808dc5060b0a0dc",
-      "evidenceUrl": "https://github.com/destroyerdarkness/turbojev/blob/5b0a5b6b838be20e7fced367e808dc5060b0a0dc/README.md",
-      "evidenceSha256": "b06a7a996a1b1784af7885e065b1ef2bdc3173039c9a6aa681b4f9076e754dd7",
-      "model": "jev-latest",
-      "checkedAt": "2026-12-16T07:28:31.713Z"
-    },
-    {
-      "repo": "dinosaur-mc/dsh-decision-tools",
-      "status": "review",
-      "score": {
-        "jevAbout": 0.55,
-        "jevKeep": "keep",
-        "jevKeepConfidence": 0.11,
-        "category": "alternatives",
-        "needsReview": true,
-        "conflictingEvidence": false
-      },
-      "sha": "302b876c8b9110e4d4a6a6e7f8fad95e34addd33",
-      "evidenceUrl": "https://github.com/dinosaur-mc/dsh-decision-tools/blob/302b876c8b9110e4d4a6a6e7f8fad95e34addd33/README.md",
-      "evidenceSha256": "dadad5de936c95340848b62920d6b0217a4f1e7cd1f941eea8fe36d4dc0cf445",
-      "model": "jev-latest",
-      "checkedAt": "2026-12-16T07:28:31.713Z"
-    },
-    {
-      "repo": "evans13683/jev-social",
-      "status": "error",
-      "reason": "github-http-404"
-    },
-    {
-      "repo": "gpastore7188/jev-social",
-      "status": "error",
-      "reason": "github-http-404"
-    },
-    {
-      "repo": "gunduz58439/coreai-kit",
-      "status": "error",
-      "reason": "github-http-404"
-    },
-    {
-      "repo": "heleneioannidis5960/jevcore",
-      "status": "error",
-      "reason": "github-http-404"
-    },
-    {
-      "repo": "huzjie/drexforge",
-      "status": "review",
-      "reason": "insufficient-alternative-context",
-      "sha": "2a028b591320eb6ceca66f237722b05acf0ce248",
-      "evidenceUrl": "https://github.com/huzjie/drexforge/blob/2a028b591320eb6ceca66f237722b05acf0ce248/README.md",
-      "evidenceSha256": "63d5f87de53efab7593d8d6134a8f3b7a63dad38e6615b27f502994118b1a9af",
-      "model": "jev-latest",
-      "checkedAt": "2026-12-16T07:28:31.713Z"
-    },
-    {
-      "repo": "kacper630/coreai-kit",
-      "status": "error",
-      "reason": "github-http-404"
-    },
-    {
-      "repo": "kang83957/jev-social",
-      "status": "error",
-      "reason": "github-http-404"
-    },
-    {
-      "repo": "kdunn86923/jevcore",
-      "status": "error",
-      "reason": "github-http-404"
-    },
-    {
-      "repo": "lorenzofujita94/jev-social",
-      "status": "error",
-      "reason": "github-http-404"
-    },
-    {
-      "repo": "lukascho22400/jevcore",
-      "status": "error",
-      "reason": "github-http-404"
-    },
-    {
-      "repo": "luuk736/jev-social",
-      "status": "error",
-      "reason": "github-http-404"
-    },
-    {
-      "repo": "meganhalas40/jevcore",
-      "status": "error",
-      "reason": "github-http-404"
-    },
-    {
-      "repo": "mustafadupuis/coreai-kit",
-      "status": "error",
-      "reason": "github-http-404"
-    },
-    {
-      "repo": "pepperveneer21/train-jev",
-      "status": "review",
-      "score": {
-        "jevAbout": 0.91,
-        "jevKeep": "keep",
-        "jevKeepConfidence": 0.43,
-        "category": "alternatives"
-      },
-      "sha": "7f9bc18144edf203d6615ea350becf68866c18e5",
-      "evidenceUrl": "https://github.com/pepperveneer21/train-jev/blob/7f9bc18144edf203d6615ea350becf68866c18e5/README.md",
-      "evidenceSha256": "cb47dfc70d548030d1a8872bb06ad45cfe6469a54a34aa34b9e5adfca4f4b097",
-      "model": "jev-latest",
-      "checkedAt": "2026-12-16T07:28:31.713Z"
-    },
-    {
-      "repo": "samstealth/system-one-model-tweaks",
-      "status": "review",
-      "score": {
-        "jevAbout": 0.35,
+        "jevAbout": 0.12,
         "jevKeep": "drop",
-        "jevKeepConfidence": 0.14,
+        "jevKeepConfidence": 0.58,
         "category": "other"
       },
-      "sha": "2e90c9761b6e187521bd7160a137362c755d7888",
-      "evidenceUrl": "https://github.com/samstealth/system-one-model-tweaks/blob/2e90c9761b6e187521bd7160a137362c755d7888/README.md",
-      "evidenceSha256": "c407c4ac9ebf1c4e3b691697c032a6c492ff66f180ee70013b30270ee9ced750",
+      "sha": "cba73d1edfee8d72cc7eba001b9bf9a888f5bf98",
+      "evidenceUrl": "https://github.com/nace-ai/nace-mcp-npm/blob/cba73d1edfee8d72cc7eba001b9bf9a888f5bf98/README.md",
+      "evidenceSha256": "3a0f4f9cb278daac3cec8f992d143e1607b7fe25094c2af0eb3120d2332c7ea8",
       "model": "jev-latest",
-      "checkedAt": "2026-12-16T07:28:31.713Z"
-    },
-    {
-      "repo": "sofiajohansson4765/coreai-kit",
-      "status": "error",
-      "reason": "github-http-404"
-    },
-    {
-      "repo": "susanne853/coreai-kit",
-      "status": "error",
-      "reason": "github-http-404"
+      "checkedAt": "2026-12-16T19:38:36.720Z"
     }
   ],
   "identity": {
@@ -282,12 +59,11 @@
     "cost": 0,
     "resolved": []
   },
-  "discoveryPending": 1,
-  "reusedReviews": 6,
+  "discoveryPending": 2,
   "buffered": 0,
   "queue": {
     "pending": 0,
-    "review": 166,
+    "review": 168,
     "error": 80,
     "drop": 0,
     "buffered": 0

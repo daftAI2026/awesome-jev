@@ -413,7 +413,7 @@
         "checkedAt": "2026-11-05T01:48:37.461Z"
       },
       "retryAt": "2026-12-18T11:09:26.388Z",
-      "stars": 36382
+      "stars": 36395
     },
     "pai-cuhk/sleepjev": {
       "status": "review",
@@ -1121,7 +1121,7 @@
         "checkedAt": "2026-12-11T11:09:26.388Z"
       },
       "retryAt": "2026-12-18T11:09:26.388Z",
-      "stars": 8392
+      "stars": 8393
     },
     "rotsl/layaagent": {
       "status": "error",
@@ -4209,7 +4209,7 @@
       "status": "review",
       "discoveredAt": "2026-10-23T14:27:13.049Z",
       "attempts": 8,
-      "stars": 1527,
+      "stars": 1528,
       "checkedAt": "2026-12-12T07:50:38.305Z",
       "lastReview": {
         "repo": "ollaya-dev/ollaya",
@@ -4412,7 +4412,7 @@
       "status": "review",
       "discoveredAt": "2026-10-29T10:25:20.732Z",
       "attempts": 7,
-      "stars": 980,
+      "stars": 981,
       "checkedAt": "2026-12-11T11:09:26.388Z",
       "lastReview": {
         "repo": "valen-team/valen",
@@ -4590,7 +4590,7 @@
       "status": "review",
       "discoveredAt": "2026-11-07T10:41:04.169Z",
       "attempts": 6,
-      "stars": 20,
+      "stars": 21,
       "checkedAt": "2026-12-13T01:34:42.653Z",
       "lastReview": {
         "repo": "sgstq0811/verdictad-jev-ad",
@@ -5053,7 +5053,7 @@
       "status": "review",
       "discoveredAt": "2026-11-27T23:44:39.009Z",
       "attempts": 3,
-      "stars": 618,
+      "stars": 620,
       "checkedAt": "2026-12-12T07:50:38.305Z",
       "lastReview": {
         "repo": "omnijev/flide",
@@ -5370,7 +5370,50 @@
       "retryAt": "2026-12-23T07:28:31.713Z",
       "reviewFingerprint": "198da0f29b81a0ba5f7cc2f58e301566baf68a316d59cd1445ab45fc04aa1745",
       "modelReviewedAt": "2026-12-16T07:28:31.713Z"
+    },
+    "nace-ai/nace-mcp-npm": {
+      "status": "review",
+      "discoveredAt": "2026-12-16T19:38:36.720Z",
+      "attempts": 1,
+      "stars": 0,
+      "checkedAt": "2026-12-16T19:38:36.720Z",
+      "lastReview": {
+        "repo": "nace-ai/nace-mcp-npm",
+        "status": "review",
+        "score": {
+          "jevAbout": 0.12,
+          "jevKeep": "drop",
+          "jevKeepConfidence": 0.58,
+          "category": "other"
+        },
+        "sha": "cba73d1edfee8d72cc7eba001b9bf9a888f5bf98",
+        "evidenceUrl": "https://github.com/nace-ai/nace-mcp-npm/blob/cba73d1edfee8d72cc7eba001b9bf9a888f5bf98/README.md",
+        "evidenceSha256": "3a0f4f9cb278daac3cec8f992d143e1607b7fe25094c2af0eb3120d2332c7ea8",
+        "model": "jev-latest",
+        "checkedAt": "2026-12-16T19:38:36.720Z"
+      },
+      "retryAt": "2026-12-23T19:38:36.720Z",
+      "reviewFingerprint": "3da8f4c2239df2ea844169d096e1269c2e6d45081de352746d5ca109fee9b7ae",
+      "modelReviewedAt": "2026-12-16T19:38:36.720Z"
+    },
+    "xenstar/second-judge": {
+      "status": "review",
+      "discoveredAt": "2026-12-16T19:38:36.720Z",
+      "attempts": 1,
+      "stars": 1,
+      "checkedAt": "2026-12-16T19:38:36.720Z",
+      "lastReview": {
+        "repo": "xenstar/second-judge",
+        "status": "review",
+        "reason": "missing-open-source-license",
+        "sha": "08f9840a65ad774ab6b63f006c71588304be094d",
+        "evidenceUrl": "https://github.com/xenstar/second-judge/blob/08f9840a65ad774ab6b63f006c71588304be094d/README.md",
+        "evidenceSha256": "b4a5759706c5343685d2fa806ee93c857d6b97d51bffc7838427e272e94a34b5",
+        "model": "jev-latest",
+        "checkedAt": "2026-12-16T19:38:36.720Z"
+      },
+      "retryAt": "2026-12-23T19:38:36.720Z"
     }
   },
-  "nextReviewLane": "pending"
+  "nextReviewLane": "retry"
 }
