@@ -1,14 +1,14 @@
 {
   "status": "partial",
-  "baselineSha": "9a9ba362b35b079d04bfb7d017a61cd64b2bf4b1",
-  "at": "2026-12-17T07:11:51.081Z",
+  "baselineSha": "be9ed5a41db81952cc01ecea9c6dafbcf4e8740b",
+  "at": "2026-12-17T18:22:43.910Z",
   "totalProjects": 3698,
   "metadata": {
     "ok": 3538,
     "failed": 160,
-    "batches": 76,
-    "cost": 76,
-    "other": 3597,
+    "batches": 75,
+    "cost": 75,
+    "other": 3598,
     "remaining": 160,
     "attempted": 3698,
     "fresh": 3538,
@@ -24,9 +24,9 @@
     },
     "resolved": [
       {
-        "from": "yldm-tech/loom",
-        "to": "yldm-ai/loom",
-        "databaseId": 1377771399
+        "from": "qualixar/jev-decision-layer",
+        "to": "qualixar/decision-layer",
+        "databaseId": 1387956497
       }
     ]
   },
@@ -834,7 +834,7 @@
   ],
   "lifecycle": {
     "migrated": 1,
-    "review": 0,
+    "review": 1,
     "unavailable": 0,
     "restored": 0,
     "checked": 50
