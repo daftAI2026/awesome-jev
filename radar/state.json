@@ -1,12 +1,12 @@
 {
   "version": 2,
   "pages": {
-    "topic:jev fork:false": 7,
-    "\"typesafe.ai\" in:readme fork:false": 7,
-    "\"Jev\" \"System One\" in:readme fork:false": 3,
-    "topic:typesafe-ai fork:false": 3,
-    "\"@typesafe-ai/sdk\" in:readme fork:false": 3,
-    "\"TypeSafe\" \"Jev\" fork:false": 9,
+    "topic:jev fork:false": 9,
+    "\"typesafe.ai\" in:readme fork:false": 9,
+    "\"Jev\" \"System One\" in:readme fork:false": 5,
+    "topic:typesafe-ai fork:false": 5,
+    "\"@typesafe-ai/sdk\" in:readme fork:false": 5,
+    "\"TypeSafe\" \"Jev\" fork:false": 1,
     "code:\"api.typesafe.ai\" in:file": 10,
     "code:\"@typesafe-ai/sdk\" in:file": 9,
     "code:\"TYPESAFE_API_KEY\" in:file": 1,
@@ -18107,7 +18107,7 @@
       ],
       "checkedAt": "2026-12-15T13:59:00.564Z",
       "retryAt": "2026-12-22T13:59:00.564Z",
-      "stars": 47655,
+      "stars": 47678,
       "lastReview": {
         "repo": "wei-shaw/sub2api",
         "status": "review",
@@ -30168,7 +30168,8 @@
       },
       "retryAt": "2026-12-11T07:58:09.431Z",
       "reviewFingerprint": "3c0214327ba48871b760f151886b25e6ed51be70a47158e3be172b789cf3aca9",
-      "modelReviewedAt": "2026-12-04T07:58:09.431Z"
+      "modelReviewedAt": "2026-12-04T07:58:09.431Z",
+      "stars": 0
     },
     "ozerohax/omp-bash-security": {
       "status": "review",
@@ -41101,7 +41102,7 @@
       "status": "review",
       "discoveredAt": "2026-09-27T12:02:23.218Z",
       "attempts": 7,
-      "stars": 3379,
+      "stars": 3382,
       "checkedAt": "2026-12-06T07:38:58.019Z",
       "lastReview": {
         "repo": "dzhng/jevgrep",
@@ -48085,7 +48086,7 @@
       "status": "review",
       "discoveredAt": "2026-10-15T15:36:19.602Z",
       "attempts": 5,
-      "stars": 347,
+      "stars": 349,
       "checkedAt": "2026-11-20T20:24:55.280Z",
       "lastReview": {
         "repo": "zilliztech/vector-graph-rag",
@@ -48645,7 +48646,7 @@
       "status": "review",
       "discoveredAt": "2026-10-15T15:36:19.602Z",
       "attempts": 5,
-      "stars": 5,
+      "stars": 6,
       "checkedAt": "2026-11-20T20:24:55.280Z",
       "lastReview": {
         "repo": "ishanjainn/superopen",
@@ -51643,7 +51644,7 @@
       "status": "review",
       "discoveredAt": "2026-10-15T15:36:19.602Z",
       "attempts": 5,
-      "stars": 15246,
+      "stars": 15273,
       "checkedAt": "2026-11-20T20:24:55.280Z",
       "lastReview": {
         "repo": "genspark-ai/genoffice",
@@ -61141,7 +61142,7 @@
         "checkedAt": "2026-12-17T05:56:31.511Z"
       },
       "retryAt": "2026-12-24T05:56:31.511Z",
-      "stars": 232,
+      "stars": 237,
       "reviewFingerprint": "21f98d9362c4ef004de992a7f181c7c8a2622eb58932035226a0aa85daff1e1a",
       "modelReviewedAt": "2026-12-17T05:56:31.511Z"
     },
@@ -62821,7 +62822,7 @@
       "retryAt": "2026-11-27T20:24:55.280Z",
       "reviewFingerprint": "04738916cc43dd60539926a30cb4aadcd807ac8933dedda9a8a57c3111fc5585",
       "modelReviewedAt": "2026-11-20T20:24:55.280Z",
-      "stars": 86
+      "stars": 87
     },
     "jzhg6/jev-embodied-media-agent": {
       "status": "review",
@@ -75264,7 +75265,7 @@
       "status": "review",
       "discoveredAt": "2026-10-16T04:35:40.639Z",
       "attempts": 5,
-      "stars": 9,
+      "stars": 10,
       "checkedAt": "2026-12-02T02:40:47.277Z",
       "lastReview": {
         "repo": "anil-matcha/awesome-jev-by-typesafe",
@@ -93155,7 +93156,7 @@
       "status": "review",
       "discoveredAt": "2026-10-19T22:23:08.720Z",
       "attempts": 5,
-      "stars": 6,
+      "stars": 7,
       "checkedAt": "2026-12-06T07:38:58.019Z",
       "lastReview": {
         "repo": "fdelbrayelle/ai-watchtower",
@@ -105352,7 +105353,7 @@
       "status": "review",
       "discoveredAt": "2026-11-13T19:46:04.048Z",
       "attempts": 2,
-      "stars": 11343,
+      "stars": 11350,
       "checkedAt": "2026-12-17T05:56:31.511Z",
       "lastReview": {
         "repo": "awesome-opencode/awesome-opencode",
@@ -105782,7 +105783,7 @@
       "status": "review",
       "discoveredAt": "2026-11-13T19:46:04.048Z",
       "attempts": 2,
-      "stars": 224,
+      "stars": 229,
       "checkedAt": "2026-12-17T05:56:31.511Z",
       "lastReview": {
         "repo": "quesmaorg/awesome-ai-tokenomics",
@@ -115695,7 +115696,7 @@
       "status": "error",
       "discoveredAt": "2026-11-14T06:28:29.913Z",
       "attempts": 2,
-      "stars": 0,
+      "stars": 1,
       "checkedAt": "2026-12-17T05:56:31.511Z",
       "retryAt": "2026-12-19T05:56:31.511Z"
     },
@@ -120193,7 +120194,7 @@
       "status": "review",
       "discoveredAt": "2026-11-14T18:07:52.067Z",
       "attempts": 1,
-      "stars": 20,
+      "stars": 21,
       "checkedAt": "2026-11-20T20:24:55.280Z",
       "lastReview": {
         "repo": "sgstq0811/verdictad-jev-ad",
@@ -126692,7 +126693,7 @@
       "status": "review",
       "discoveredAt": "2026-11-14T22:28:00.367Z",
       "attempts": 1,
-      "stars": 879,
+      "stars": 884,
       "checkedAt": "2026-11-21T07:13:41.471Z",
       "lastReview": {
         "repo": "helpcode-ai/anythingmcp",
@@ -168579,7 +168580,7 @@
       "status": "review",
       "discoveredAt": "2026-11-25T08:40:04.432Z",
       "attempts": 1,
-      "stars": 0,
+      "stars": 1,
       "checkedAt": "2026-12-07T08:20:04.759Z",
       "lastReview": {
         "repo": "tosumi/ai-mate",
@@ -191039,7 +191040,7 @@
       "status": "error",
       "discoveredAt": "2026-12-05T20:33:08.479Z",
       "attempts": 1,
-      "stars": 5120,
+      "stars": 5123,
       "checkedAt": "2026-12-17T05:56:31.511Z",
       "retryAt": "2026-12-18T05:56:31.511Z"
     },
@@ -203013,7 +203014,7 @@
       "status": "pending",
       "discoveredAt": "2026-12-10T22:51:00.906Z",
       "attempts": 0,
-      "stars": 3
+      "stars": 8
     },
     "youxuanxue/sub2api": {
       "status": "pending",
@@ -204853,7 +204854,7 @@
       "status": "pending",
       "discoveredAt": "2026-12-13T21:43:14.199Z",
       "attempts": 0,
-      "stars": 22
+      "stars": 24
     },
     "applied-ai-research-lab/jev-system-one-model-in-business-intent-classification": {
       "status": "pending",
@@ -207747,7 +207748,7 @@
       "status": "pending",
       "discoveredAt": "2026-12-16T21:07:18.886Z",
       "attempts": 0,
-      "stars": 83
+      "stars": 98
     },
     "megadenryu/globalai": {
       "status": "pending",
@@ -208161,7 +208162,7 @@
       "status": "pending",
       "discoveredAt": "2026-12-17T05:56:31.511Z",
       "attempts": 0,
-      "stars": 0
+      "stars": 2
     },
     "mrz1836/mrz1836": {
       "status": "pending",
@@ -208611,7 +208612,7 @@
       "status": "pending",
       "discoveredAt": "2026-12-17T13:11:18.734Z",
       "attempts": 0,
-      "stars": 33
+      "stars": 34
     },
     "ekil1100/pi-ultracode": {
       "status": "pending",
@@ -208737,7 +208738,7 @@
       "status": "pending",
       "discoveredAt": "2026-12-17T13:11:18.734Z",
       "attempts": 0,
-      "stars": 1
+      "stars": 9
     },
     "yiminghub2024/jev-duo-agent": {
       "status": "pending",
@@ -208804,6 +208805,180 @@
       "discoveredAt": "2026-12-17T13:11:18.734Z",
       "attempts": 0,
       "stars": 1
+    },
+    "jlooper/hackathon-judging-with-jev": {
+      "status": "pending",
+      "discoveredAt": "2026-12-17T22:08:35.395Z",
+      "attempts": 0,
+      "stars": 1
+    },
+    "avnish-deobhakta/jev-clinical-calibration": {
+      "status": "pending",
+      "discoveredAt": "2026-12-17T22:08:35.395Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "pewriebontal/typesafe-sdk-kotlin": {
+      "status": "pending",
+      "discoveredAt": "2026-12-17T22:08:35.395Z",
+      "attempts": 0,
+      "stars": 1
+    },
+    "boriselg/claude-thread": {
+      "status": "pending",
+      "discoveredAt": "2026-12-17T22:08:35.395Z",
+      "attempts": 0,
+      "stars": 4
+    },
+    "znq19/kiraai_jev_game_plugin": {
+      "status": "pending",
+      "discoveredAt": "2026-12-17T22:08:35.395Z",
+      "attempts": 0,
+      "stars": 1
+    },
+    "diogoalves10/model-proxy": {
+      "status": "pending",
+      "discoveredAt": "2026-12-17T22:08:35.395Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "clearcotelabs/clearcote-jet": {
+      "status": "pending",
+      "discoveredAt": "2026-12-17T22:08:35.395Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "agent-memory-atlas-archive/shuuno-o--dsh-neo4j-memory": {
+      "status": "pending",
+      "discoveredAt": "2026-12-17T22:08:35.395Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "ww1489/wakanda-pig": {
+      "status": "pending",
+      "discoveredAt": "2026-12-17T22:08:35.395Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "nullset-mit/inspect_proba": {
+      "status": "pending",
+      "discoveredAt": "2026-12-17T22:08:35.395Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "az9713/decisions_api_vs_jev": {
+      "status": "pending",
+      "discoveredAt": "2026-12-17T22:08:35.395Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "momulaharinathreddy74/figma_project": {
+      "status": "pending",
+      "discoveredAt": "2026-12-17T22:08:35.395Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "atbender/jevolution": {
+      "status": "pending",
+      "discoveredAt": "2026-12-17T22:08:35.395Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "dhanabhon/tome-cms": {
+      "status": "pending",
+      "discoveredAt": "2026-12-17T22:08:35.395Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "ilyasarrafii/orchestra-board": {
+      "status": "pending",
+      "discoveredAt": "2026-12-17T22:08:35.395Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "actions-marketplace-validations/kenchan_glance-labeler": {
+      "status": "pending",
+      "discoveredAt": "2026-12-17T22:08:35.395Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "iaie-physicalai/expression_skill": {
+      "status": "pending",
+      "discoveredAt": "2026-12-17T22:08:35.395Z",
+      "attempts": 0,
+      "stars": 4
+    },
+    "marontis/agentic-engineering": {
+      "status": "pending",
+      "discoveredAt": "2026-12-17T22:08:35.395Z",
+      "attempts": 0,
+      "stars": 3
+    },
+    "zephyrdeng/cua-decision": {
+      "status": "pending",
+      "discoveredAt": "2026-12-17T22:08:35.395Z",
+      "attempts": 0,
+      "stars": 1
+    },
+    "digiogithub/pando-desktop-assistant": {
+      "status": "pending",
+      "discoveredAt": "2026-12-17T22:08:35.395Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "jjkllll/easyoffice": {
+      "status": "pending",
+      "discoveredAt": "2026-12-17T22:08:35.395Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "number-5-alive/johnny5": {
+      "status": "pending",
+      "discoveredAt": "2026-12-17T22:08:35.395Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "iceseaonly/windbell": {
+      "status": "pending",
+      "discoveredAt": "2026-12-17T22:08:35.395Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "jevgineer/jevhooks": {
+      "status": "pending",
+      "discoveredAt": "2026-12-17T22:08:35.395Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "jevgineer/jevstrudel": {
+      "status": "pending",
+      "discoveredAt": "2026-12-17T22:08:35.395Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "jevgineer/jevgent": {
+      "status": "pending",
+      "discoveredAt": "2026-12-17T22:08:35.395Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "jevgineer/jevsnes": {
+      "status": "pending",
+      "discoveredAt": "2026-12-17T22:08:35.395Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "jevgineer/postjevsql": {
+      "status": "pending",
+      "discoveredAt": "2026-12-17T22:08:35.395Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "oldmoldycake/jev_vampire_survivors": {
+      "status": "pending",
+      "discoveredAt": "2026-12-17T22:08:35.395Z",
+      "attempts": 0,
+      "stars": 6
     }
   },
   "nextReviewLane": "retry"
