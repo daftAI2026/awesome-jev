@@ -1,17 +1,17 @@
 {
   "status": "partial",
-  "baselineSha": "4b21bd268f65fd42ac8be1f29bf72bb83297529a",
-  "at": "2026-12-16T21:41:03.554Z",
-  "totalProjects": 3653,
+  "baselineSha": "9a9ba362b35b079d04bfb7d017a61cd64b2bf4b1",
+  "at": "2026-12-17T07:11:51.081Z",
+  "totalProjects": 3698,
   "metadata": {
-    "ok": 3493,
+    "ok": 3538,
     "failed": 160,
-    "batches": 75,
-    "cost": 75,
-    "other": 3553,
+    "batches": 76,
+    "cost": 76,
+    "other": 3597,
     "remaining": 160,
-    "attempted": 3653,
-    "fresh": 3493,
+    "attempted": 3698,
+    "fresh": 3538,
     "unavailable": 160,
     "deferredRemaining": 0,
     "top100": {
@@ -22,7 +22,13 @@
         "alex314618-create/jevrev"
       ]
     },
-    "resolved": []
+    "resolved": [
+      {
+        "from": "yldm-tech/loom",
+        "to": "yldm-ai/loom",
+        "databaseId": 1377771399
+      }
+    ]
   },
   "receipts": [
     {
@@ -827,7 +833,7 @@
     }
   ],
   "lifecycle": {
-    "migrated": 0,
+    "migrated": 1,
     "review": 0,
     "unavailable": 0,
     "restored": 0,
