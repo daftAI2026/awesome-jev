@@ -126,7 +126,7 @@
         "checkedAt": "2026-12-11T11:09:26.388Z"
       },
       "retryAt": "2026-12-18T11:09:26.388Z",
-      "stars": 3,
+      "stars": 4,
       "reviewFingerprint": "3177c46051109a9aa5b5f3806ee4b8e495ba27612ac3e1cf77809988987a7478",
       "modelReviewedAt": "2026-11-19T22:46:15.671Z"
     },
@@ -413,7 +413,7 @@
         "checkedAt": "2026-11-05T01:48:37.461Z"
       },
       "retryAt": "2026-12-18T11:09:26.388Z",
-      "stars": 36398
+      "stars": 36401
     },
     "pai-cuhk/sleepjev": {
       "status": "review",
@@ -1121,7 +1121,7 @@
         "checkedAt": "2026-12-11T11:09:26.388Z"
       },
       "retryAt": "2026-12-18T11:09:26.388Z",
-      "stars": 8393
+      "stars": 8394
     },
     "rotsl/layaagent": {
       "status": "error",
@@ -2456,7 +2456,7 @@
         "checkedAt": "2026-12-11T11:09:26.388Z"
       },
       "retryAt": "2026-12-18T11:09:26.388Z",
-      "stars": 841,
+      "stars": 840,
       "reviewFingerprint": "c5a6b871f742d057e8082fb4ff47cc8fd83a116f77d2d09324686b7a5ad935b3",
       "modelReviewedAt": "2026-11-19T12:08:50.626Z"
     },
@@ -4412,7 +4412,7 @@
       "status": "review",
       "discoveredAt": "2026-10-29T10:25:20.732Z",
       "attempts": 7,
-      "stars": 981,
+      "stars": 980,
       "checkedAt": "2026-12-11T11:09:26.388Z",
       "lastReview": {
         "repo": "valen-team/valen",
@@ -5400,7 +5400,7 @@
       "status": "review",
       "discoveredAt": "2026-12-16T19:38:36.720Z",
       "attempts": 1,
-      "stars": 1,
+      "stars": 2,
       "checkedAt": "2026-12-16T19:38:36.720Z",
       "lastReview": {
         "repo": "xenstar/second-judge",
