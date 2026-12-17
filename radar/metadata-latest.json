@@ -1,7 +1,7 @@
 {
   "status": "partial",
-  "baselineSha": "be9ed5a41db81952cc01ecea9c6dafbcf4e8740b",
-  "at": "2026-12-17T18:22:43.910Z",
+  "baselineSha": "0cc8dfb60d6da242dd08ae5616cbf38d5ef7bd93",
+  "at": "2026-12-17T22:46:04.957Z",
   "totalProjects": 3698,
   "metadata": {
     "ok": 3538,
@@ -22,13 +22,7 @@
         "alex314618-create/jevrev"
       ]
     },
-    "resolved": [
-      {
-        "from": "qualixar/jev-decision-layer",
-        "to": "qualixar/decision-layer",
-        "databaseId": 1387956497
-      }
-    ]
+    "resolved": []
   },
   "receipts": [
     {
@@ -833,7 +827,7 @@
     }
   ],
   "lifecycle": {
-    "migrated": 1,
+    "migrated": 0,
     "review": 1,
     "unavailable": 0,
     "restored": 0,
