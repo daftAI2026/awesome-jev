@@ -413,7 +413,7 @@
         "checkedAt": "2026-11-05T01:48:37.461Z"
       },
       "retryAt": "2026-12-18T11:09:26.388Z",
-      "stars": 36412
+      "stars": 36416
     },
     "pai-cuhk/sleepjev": {
       "status": "review",
@@ -1121,7 +1121,7 @@
         "checkedAt": "2026-12-11T11:09:26.388Z"
       },
       "retryAt": "2026-12-18T11:09:26.388Z",
-      "stars": 8394
+      "stars": 8396
     },
     "rotsl/layaagent": {
       "status": "error",
@@ -1548,7 +1548,7 @@
         "checkedAt": "2026-12-17T01:55:31.563Z"
       },
       "retryAt": "2026-12-24T01:55:31.563Z",
-      "stars": 15
+      "stars": 14
     },
     "rosariodibartolo/jev-agent-skill": {
       "status": "review",
@@ -4412,7 +4412,7 @@
       "status": "review",
       "discoveredAt": "2026-10-29T10:25:20.732Z",
       "attempts": 7,
-      "stars": 954,
+      "stars": 955,
       "checkedAt": "2026-12-11T11:09:26.388Z",
       "lastReview": {
         "repo": "valen-team/valen",
@@ -5053,7 +5053,7 @@
       "status": "review",
       "discoveredAt": "2026-11-27T23:44:39.009Z",
       "attempts": 3,
-      "stars": 620,
+      "stars": 621,
       "checkedAt": "2026-12-12T07:50:38.305Z",
       "lastReview": {
         "repo": "omnijev/flide",
@@ -5413,7 +5413,34 @@
         "checkedAt": "2026-12-16T19:38:36.720Z"
       },
       "retryAt": "2026-12-23T19:38:36.720Z"
+    },
+    "angel291592/dsh-myintent": {
+      "status": "review",
+      "discoveredAt": "2026-12-18T10:03:00.817Z",
+      "attempts": 1,
+      "stars": 120,
+      "checkedAt": "2026-12-18T10:03:00.817Z",
+      "lastReview": {
+        "repo": "angel291592/dsh-myintent",
+        "status": "review",
+        "score": {
+          "jevAbout": 0.04,
+          "jevKeep": "review",
+          "jevKeepConfidence": 0.19,
+          "category": "other",
+          "needsReview": true,
+          "conflictingEvidence": false
+        },
+        "sha": "20b7aec03f94523e57f4ac265cadee2222b0a315",
+        "evidenceUrl": "https://github.com/angel291592/dsh-myintent/blob/20b7aec03f94523e57f4ac265cadee2222b0a315/README.md",
+        "evidenceSha256": "9da1dc4e0db072ba4acc16af268f7ec8742987ee4e05147ab9fad0a5c4ce39ce",
+        "model": "jev-latest",
+        "checkedAt": "2026-12-18T10:03:00.817Z"
+      },
+      "retryAt": "2026-12-25T10:03:00.817Z",
+      "reviewFingerprint": "796aee04881cddef6e5dce9aad8f5d2dd367f0b92f711baf2fc6218ae330536f",
+      "modelReviewedAt": "2026-12-18T10:03:00.817Z"
     }
   },
-  "nextReviewLane": "pending"
+  "nextReviewLane": "retry"
 }

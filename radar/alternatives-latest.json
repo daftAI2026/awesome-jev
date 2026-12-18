@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-18T00:59:33.484Z",
+  "at": "2026-12-18T10:03:00.817Z",
   "model": "jev-latest",
   "status": "partial",
   "sources": [
@@ -20,12 +20,30 @@
     "ok": 0,
     "failed": 0
   },
-  "reviewed": 0,
+  "reviewed": 1,
   "added": 0,
-  "pending": 248,
+  "pending": 249,
   "overflow": 0,
   "evicted": 0,
-  "receipts": [],
+  "receipts": [
+    {
+      "repo": "angel291592/dsh-myintent",
+      "status": "review",
+      "score": {
+        "jevAbout": 0.04,
+        "jevKeep": "review",
+        "jevKeepConfidence": 0.19,
+        "category": "other",
+        "needsReview": true,
+        "conflictingEvidence": false
+      },
+      "sha": "20b7aec03f94523e57f4ac265cadee2222b0a315",
+      "evidenceUrl": "https://github.com/angel291592/dsh-myintent/blob/20b7aec03f94523e57f4ac265cadee2222b0a315/README.md",
+      "evidenceSha256": "9da1dc4e0db072ba4acc16af268f7ec8742987ee4e05147ab9fad0a5c4ce39ce",
+      "model": "jev-latest",
+      "checkedAt": "2026-12-18T10:03:00.817Z"
+    }
+  ],
   "identity": {
     "ok": 0,
     "failed": 0,
@@ -33,11 +51,11 @@
     "cost": 0,
     "resolved": []
   },
-  "discoveryPending": 0,
+  "discoveryPending": 1,
   "buffered": 0,
   "queue": {
     "pending": 0,
-    "review": 167,
+    "review": 168,
     "error": 81,
     "drop": 0,
     "buffered": 0
