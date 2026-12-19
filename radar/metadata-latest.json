@@ -1,7 +1,7 @@
 {
   "status": "partial",
-  "baselineSha": "3304a6d2b4c1e5723d3eea3d9e77808bc6d6aa9e",
-  "at": "2026-12-18T22:43:29.275Z",
+  "baselineSha": "c80781d62e7fc96f253f31cfe57827127b573884",
+  "at": "2026-12-19T06:07:47.314Z",
   "totalProjects": 3698,
   "metadata": {
     "ok": 3536,
@@ -838,9 +838,10 @@
   ],
   "lifecycle": {
     "migrated": 0,
-    "review": 1,
+    "review": 0,
     "unavailable": 0,
     "restored": 0,
-    "checked": 50
+    "checked": 44,
+    "deferred": "github-http-504"
   }
 }
