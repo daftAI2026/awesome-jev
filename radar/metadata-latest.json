@@ -1,7 +1,7 @@
 {
   "status": "partial",
-  "baselineSha": "c4e77057e3b30f2fbf03f053d724b85e28f1bffc",
-  "at": "2026-12-19T13:10:41.075Z",
+  "baselineSha": "3adce86801e5301da9a87fb17cf3dc82b7ec3653",
+  "at": "2026-12-19T17:37:58.170Z",
   "totalProjects": 3698,
   "metadata": {
     "ok": 3535,
@@ -22,7 +22,13 @@
         "alex314618-create/jevrev"
       ]
     },
-    "resolved": []
+    "resolved": [
+      {
+        "from": "tacticocc/jevbridge",
+        "to": "tacticodotai/jevbridge",
+        "databaseId": 1375279784
+      }
+    ]
   },
   "receipts": [
     {
@@ -842,9 +848,9 @@
     }
   ],
   "lifecycle": {
-    "migrated": 0,
+    "migrated": 1,
     "review": 0,
-    "unavailable": 1,
+    "unavailable": 0,
     "restored": 0,
     "checked": 50
   }
