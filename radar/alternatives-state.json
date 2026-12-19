@@ -413,7 +413,7 @@
         "checkedAt": "2026-11-05T01:48:37.461Z"
       },
       "retryAt": "2026-12-25T20:03:08.489Z",
-      "stars": 36420
+      "stars": 36421
     },
     "pai-cuhk/sleepjev": {
       "status": "review",
@@ -4209,7 +4209,7 @@
       "status": "review",
       "discoveredAt": "2026-10-23T14:27:13.049Z",
       "attempts": 8,
-      "stars": 1529,
+      "stars": 1530,
       "checkedAt": "2026-12-12T07:50:38.305Z",
       "lastReview": {
         "repo": "ollaya-dev/ollaya",
@@ -5053,7 +5053,7 @@
       "status": "review",
       "discoveredAt": "2026-11-27T23:44:39.009Z",
       "attempts": 3,
-      "stars": 621,
+      "stars": 622,
       "checkedAt": "2026-12-12T07:50:38.305Z",
       "lastReview": {
         "repo": "omnijev/flide",
