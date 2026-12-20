@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "baselineSha": "f811b54e02dd0f58920c264f3815d555e76776a3",
-  "at": "2026-12-19T22:03:31.699Z",
+  "baselineSha": "e940a6a48d9b314d411bebda24281865de24c3bd",
+  "at": "2026-12-20T06:12:52.412Z",
   "totalProjects": 3698,
   "metadata": {
-    "ok": 3535,
-    "failed": 163,
+    "ok": 3534,
+    "failed": 164,
     "batches": 75,
     "cost": 75,
     "other": 3598,
-    "remaining": 163,
+    "remaining": 164,
     "attempted": 3698,
-    "fresh": 3535,
-    "unavailable": 163,
+    "fresh": 3534,
+    "unavailable": 164,
     "deferredRemaining": 0,
     "top100": {
       "ok": 99,
@@ -788,6 +788,11 @@
     {
       "id": "gh-12-rickcrawford-jev-relevancy",
       "repo": "rickcrawford/jev-relevancy",
+      "reason": "github-unavailable-repository"
+    },
+    {
+      "id": "gh-11-acmelabs-15-jev-gate",
+      "repo": "acmelabs-15/jev-gate",
       "reason": "github-unavailable-repository"
     },
     {
