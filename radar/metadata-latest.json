@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "baselineSha": "0cc1adc1cd6bbadadff0446c8aeb0cd5b1de1136",
-  "at": "2026-12-20T13:13:54.315Z",
+  "baselineSha": "1125426d8dfe820f1786c49cfaede28d968e55c0",
+  "at": "2026-12-20T22:18:45.075Z",
   "totalProjects": 3698,
   "metadata": {
-    "ok": 3534,
-    "failed": 164,
+    "ok": 3533,
+    "failed": 165,
     "batches": 75,
     "cost": 75,
     "other": 3598,
-    "remaining": 164,
+    "remaining": 165,
     "attempted": 3698,
-    "fresh": 3534,
-    "unavailable": 164,
+    "fresh": 3533,
+    "unavailable": 165,
     "deferredRemaining": 0,
     "top100": {
       "ok": 99,
@@ -22,7 +22,13 @@
         "alex314618-create/jevrev"
       ]
     },
-    "resolved": []
+    "resolved": [
+      {
+        "from": "thesnarkitecht/intelliprompter",
+        "to": "thesnarkitechtsattic/intelliprompter",
+        "databaseId": 1460156099
+      }
+    ]
   },
   "receipts": [
     {
@@ -801,6 +807,11 @@
       "reason": "github-unavailable-repository"
     },
     {
+      "id": "gh-7-majesus-jevlab",
+      "repo": "majesus/jevlab",
+      "reason": "github-unavailable-repository"
+    },
+    {
       "id": "gh-haseeb-heaven-jev-system-one",
       "repo": "haseeb-heaven/jev-system-one",
       "reason": "github-unavailable-repository"
@@ -847,8 +858,8 @@
     }
   ],
   "lifecycle": {
-    "migrated": 0,
-    "review": 1,
+    "migrated": 1,
+    "review": 0,
     "unavailable": 0,
     "restored": 0,
     "checked": 50
