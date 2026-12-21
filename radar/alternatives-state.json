@@ -413,7 +413,7 @@
         "checkedAt": "2026-11-05T01:48:37.461Z"
       },
       "retryAt": "2026-12-25T20:03:08.489Z",
-      "stars": 36454
+      "stars": 36462
     },
     "pai-cuhk/sleepjev": {
       "status": "review",
@@ -488,7 +488,7 @@
         "checkedAt": "2026-12-18T20:03:08.489Z"
       },
       "retryAt": "2026-12-25T20:03:08.489Z",
-      "stars": 128,
+      "stars": 127,
       "reviewFingerprint": "5abe50a4d8e48fb33de6ade71369490ba3b65d0b6d28fb96230a51fe47145a36",
       "modelReviewedAt": "2026-11-19T22:46:15.671Z"
     },
@@ -1121,7 +1121,7 @@
         "checkedAt": "2026-12-18T20:03:08.489Z"
       },
       "retryAt": "2026-12-25T20:03:08.489Z",
-      "stars": 8402
+      "stars": 8403
     },
     "rotsl/layaagent": {
       "status": "error",
@@ -4412,7 +4412,7 @@
       "status": "review",
       "discoveredAt": "2026-10-29T10:25:20.732Z",
       "attempts": 8,
-      "stars": 957,
+      "stars": 959,
       "checkedAt": "2026-12-18T20:03:08.489Z",
       "lastReview": {
         "repo": "valen-team/valen",
@@ -5053,7 +5053,7 @@
       "status": "review",
       "discoveredAt": "2026-11-27T23:44:39.009Z",
       "attempts": 4,
-      "stars": 623,
+      "stars": 624,
       "checkedAt": "2026-12-19T09:38:39.384Z",
       "lastReview": {
         "repo": "omnijev/flide",
@@ -5418,7 +5418,7 @@
       "status": "review",
       "discoveredAt": "2026-12-18T10:03:00.817Z",
       "attempts": 1,
-      "stars": 121,
+      "stars": 122,
       "checkedAt": "2026-12-18T10:03:00.817Z",
       "lastReview": {
         "repo": "angel291592/dsh-myintent",
@@ -5476,7 +5476,32 @@
         "checkedAt": "2026-12-20T09:44:51.157Z"
       },
       "retryAt": "2026-12-27T09:44:51.157Z"
+    },
+    "nicolaeser/n8n-nodes-decision-models": {
+      "status": "review",
+      "discoveredAt": "2026-12-21T22:44:40.017Z",
+      "attempts": 1,
+      "stars": 0,
+      "checkedAt": "2026-12-21T22:44:40.017Z",
+      "lastReview": {
+        "repo": "nicolaeser/n8n-nodes-decision-models",
+        "status": "review",
+        "score": {
+          "jevAbout": 0.07,
+          "jevKeep": "review",
+          "jevKeepConfidence": 0.22,
+          "category": "other"
+        },
+        "sha": "4d0362f31adb773f27040e61ec907004967debd9",
+        "evidenceUrl": "https://github.com/nicolaeser/n8n-nodes-decision-models/blob/4d0362f31adb773f27040e61ec907004967debd9/README.md",
+        "evidenceSha256": "3d37b127d532e704bc4ecbe53a19aade9b06566b7c7f9d794fd775046006f62f",
+        "model": "jev-latest",
+        "checkedAt": "2026-12-21T22:44:40.017Z"
+      },
+      "retryAt": "2026-12-28T22:44:40.017Z",
+      "reviewFingerprint": "9ca759f13da0db830bcbe0c69dc90f384939786e476d47327c13ea112a534b95",
+      "modelReviewedAt": "2026-12-21T22:44:40.017Z"
     }
   },
-  "nextReviewLane": "pending"
+  "nextReviewLane": "retry"
 }
