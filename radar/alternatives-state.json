@@ -413,7 +413,7 @@
         "checkedAt": "2026-11-05T01:48:37.461Z"
       },
       "retryAt": "2026-12-25T20:03:08.489Z",
-      "stars": 36445
+      "stars": 36446
     },
     "pai-cuhk/sleepjev": {
       "status": "review",
@@ -1121,7 +1121,7 @@
         "checkedAt": "2026-12-18T20:03:08.489Z"
       },
       "retryAt": "2026-12-25T20:03:08.489Z",
-      "stars": 8400
+      "stars": 8402
     },
     "rotsl/layaagent": {
       "status": "error",
@@ -4209,7 +4209,7 @@
       "status": "review",
       "discoveredAt": "2026-10-23T14:27:13.049Z",
       "attempts": 9,
-      "stars": 1531,
+      "stars": 1532,
       "checkedAt": "2026-12-19T09:38:39.384Z",
       "lastReview": {
         "repo": "ollaya-dev/ollaya",
@@ -4412,7 +4412,7 @@
       "status": "review",
       "discoveredAt": "2026-10-29T10:25:20.732Z",
       "attempts": 8,
-      "stars": 953,
+      "stars": 954,
       "checkedAt": "2026-12-18T20:03:08.489Z",
       "lastReview": {
         "repo": "valen-team/valen",
