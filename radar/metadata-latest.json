@@ -1,7 +1,7 @@
 {
   "status": "partial",
-  "baselineSha": "1125426d8dfe820f1786c49cfaede28d968e55c0",
-  "at": "2026-12-20T22:18:45.075Z",
+  "baselineSha": "957ee439c79e6c8b170af754ccb92d8b3b0e9fc7",
+  "at": "2026-12-21T07:12:05.650Z",
   "totalProjects": 3698,
   "metadata": {
     "ok": 3533,
@@ -22,13 +22,7 @@
         "alex314618-create/jevrev"
       ]
     },
-    "resolved": [
-      {
-        "from": "thesnarkitecht/intelliprompter",
-        "to": "thesnarkitechtsattic/intelliprompter",
-        "databaseId": 1460156099
-      }
-    ]
+    "resolved": []
   },
   "receipts": [
     {
@@ -858,9 +852,9 @@
     }
   ],
   "lifecycle": {
-    "migrated": 1,
+    "migrated": 0,
     "review": 0,
-    "unavailable": 0,
+    "unavailable": 2,
     "restored": 0,
     "checked": 50
   }
