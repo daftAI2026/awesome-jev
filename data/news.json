@@ -8476,14 +8476,14 @@
   },
   {
     "id": "dg8ljeyy6wg04ke518ctew5hq",
-    "title": "TypeSafe AI 的 Jev 1.16 上线 Vercel AI Gateway",
+    "title": "TypeSafe AI 的 Jev 1.16 上线 AI Gateway",
     "originalTitle": "TypeSafe AI's Jev 1.16 50% off on AI Gateway",
-    "summary": "TypeSafe AI 的 Jev 1.16 已在 Vercel AI Gateway 上线，改进了图像与长上下文处理，上下文上限提升至 262K tokens。",
+    "summary": "TypeSafe AI 的决策模型 Jev 1.16 现已上线 AI Gateway，输入 token 在 2026 年 12 月 31 日（UTC）前享 50% 折扣，价格为每百万输入 token $0.021，输出 token 免费。",
     "sourceName": "Vercel AI 动态",
     "publishedAt": "2026-12-16T00:00:00.000Z",
     "discoveredAt": "2026-12-16T22:25:06.626Z",
     "category": "ai-models",
-    "score": 40,
+    "score": 30,
     "selected": false,
     "reason": null,
     "originalUrl": "https://vercel.com/changelog/typesafe-ais-jev-1-16-now-available-on-ai-gateway",
@@ -8563,5 +8563,35 @@
     "reason": null,
     "originalUrl": "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/",
     "aihotUrl": "https://aihot.news/items/bn8305o39dljlutto03v1k4vt"
+  },
+  {
+    "id": "fgwlv04a4cy452h71cvtv7f90",
+    "title": "如何用决策模型配合 A2UI 生成界面",
+    "originalTitle": "Using decision models with A2UI",
+    "summary": "Google 介绍如何用决策模型配合 A2UI 生成界面：a2ui-agent-experimental 让决策模型显式选择模板、组件与数据绑定，LLM 只负责内容。在 16 个结构化界面的测试中，DecisionFormat 通过率与 A2UI Express 同为 93.8%，输入 token 减少 12 倍；置信度不足时回退到 A2UI Express 或纯文本。",
+    "sourceName": "Google Developers Blog（RSS）",
+    "publishedAt": "2026-12-20T16:00:00.000Z",
+    "discoveredAt": "2026-12-21T18:22:20.256Z",
+    "category": "tip",
+    "score": 57,
+    "selected": false,
+    "reason": null,
+    "originalUrl": "https://developers.googleblog.com/using-decision-models-with-a2ui/",
+    "aihotUrl": "https://aihot.news/items/fgwlv04a4cy452h71cvtv7f90"
+  },
+  {
+    "id": "wr5gziumqvi19lfzu5h5099fp",
+    "title": "LiveKit 通过 LiveKit Inference 向所有人开放 Decision models",
+    "originalTitle": "Add fast, low-cost checks to your voice agent with Decision models",
+    "summary": "LiveKit 宣布通过 LiveKit Inference 向所有人开放 Decision models，可调用 Microsoft、OpenAI 和 Google 的决策模型，Jev 即将上线。",
+    "sourceName": "LiveKit 产品与工程博客",
+    "publishedAt": "2026-12-21T16:00:00.000Z",
+    "discoveredAt": "2026-12-21T16:58:14.501Z",
+    "category": "ai-products",
+    "score": 63,
+    "selected": false,
+    "reason": null,
+    "originalUrl": "https://livekit.com/blog/decision-models-livekit-inference",
+    "aihotUrl": "https://aihot.news/items/wr5gziumqvi19lfzu5h5099fp"
   }
 ]
