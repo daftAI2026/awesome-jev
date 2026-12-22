@@ -413,7 +413,7 @@
         "checkedAt": "2026-11-05T01:48:37.461Z"
       },
       "retryAt": "2026-12-25T20:03:08.489Z",
-      "stars": 36462
+      "stars": 36468
     },
     "pai-cuhk/sleepjev": {
       "status": "review",
@@ -1121,7 +1121,7 @@
         "checkedAt": "2026-12-18T20:03:08.489Z"
       },
       "retryAt": "2026-12-25T20:03:08.489Z",
-      "stars": 8403
+      "stars": 8404
     },
     "rotsl/layaagent": {
       "status": "error",
@@ -4209,7 +4209,7 @@
       "status": "review",
       "discoveredAt": "2026-10-23T14:27:13.049Z",
       "attempts": 9,
-      "stars": 1532,
+      "stars": 1534,
       "checkedAt": "2026-12-19T09:38:39.384Z",
       "lastReview": {
         "repo": "ollaya-dev/ollaya",
@@ -4412,7 +4412,7 @@
       "status": "review",
       "discoveredAt": "2026-10-29T10:25:20.732Z",
       "attempts": 8,
-      "stars": 959,
+      "stars": 960,
       "checkedAt": "2026-12-18T20:03:08.489Z",
       "lastReview": {
         "repo": "valen-team/valen",
@@ -4590,7 +4590,7 @@
       "status": "review",
       "discoveredAt": "2026-11-07T10:41:04.169Z",
       "attempts": 7,
-      "stars": 22,
+      "stars": 23,
       "checkedAt": "2026-12-20T09:44:51.157Z",
       "lastReview": {
         "repo": "sgstq0811/verdictad-jev-ad",
@@ -4929,7 +4929,7 @@
       "status": "review",
       "discoveredAt": "2026-11-25T23:48:01.365Z",
       "attempts": 4,
-      "stars": 0,
+      "stars": 1,
       "checkedAt": "2026-12-17T19:58:04.493Z",
       "lastReview": {
         "repo": "ziptie-soft/local-decider",
@@ -5053,7 +5053,7 @@
       "status": "review",
       "discoveredAt": "2026-11-27T23:44:39.009Z",
       "attempts": 4,
-      "stars": 624,
+      "stars": 626,
       "checkedAt": "2026-12-19T09:38:39.384Z",
       "lastReview": {
         "repo": "omnijev/flide",
