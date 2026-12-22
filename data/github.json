@@ -12,7 +12,7 @@
     ],
     "url": "https://github.com/browser-use/jev-ultrafast",
     "sourceMeta": {
-      "stars": 25119,
+      "stars": 25116,
       "forks": 1923,
       "language": "Python",
       "author": "browser-use",
@@ -107,7 +107,7 @@
     ],
     "url": "https://github.com/vinnylarouge/jevlike",
     "sourceMeta": {
-      "stars": 1376,
+      "stars": 1377,
       "forks": 120,
       "language": "Python",
       "author": "vinnylarouge",
@@ -154,8 +154,8 @@
     ],
     "url": "https://github.com/jarrodwatts/jev-trader",
     "sourceMeta": {
-      "stars": 3180,
-      "forks": 601,
+      "stars": 3182,
+      "forks": 602,
       "language": "TypeScript",
       "author": "jarrodwatts",
       "repo": "jarrodwatts/jev-trader",
@@ -426,7 +426,7 @@
     ],
     "url": "https://github.com/typesafe-ai/skills",
     "sourceMeta": {
-      "stars": 2956,
+      "stars": 2955,
       "forks": 194,
       "language": null,
       "author": "typesafe-ai",
@@ -469,7 +469,7 @@
     ],
     "url": "https://github.com/kitze/skillbox",
     "sourceMeta": {
-      "stars": 289,
+      "stars": 290,
       "forks": 27,
       "language": "TypeScript",
       "author": "kitze",
@@ -728,7 +728,7 @@
     ],
     "url": "https://github.com/yibie/awesome-jev",
     "sourceMeta": {
-      "stars": 2700,
+      "stars": 2701,
       "forks": 400,
       "language": "Python",
       "author": "yibie",
@@ -1031,7 +1031,7 @@
     ],
     "url": "https://github.com/DevMortimer/pi-warden",
     "sourceMeta": {
-      "stars": 207,
+      "stars": 208,
       "forks": 34,
       "language": "TypeScript",
       "author": "DevMortimer",
@@ -1169,8 +1169,8 @@
     ],
     "url": "https://github.com/AnotiaWang/awesome-decision-models",
     "sourceMeta": {
-      "stars": 795,
-      "forks": 158,
+      "stars": 796,
+      "forks": 159,
       "language": "Python",
       "author": "AnotiaWang",
       "repo": "AnotiaWang/awesome-decision-models",
@@ -1435,7 +1435,7 @@
     ],
     "url": "https://github.com/hellogumbo/awesome-jev",
     "sourceMeta": {
-      "stars": 232,
+      "stars": 233,
       "forks": 83,
       "language": "JavaScript",
       "author": "hellogumbo",
@@ -4183,7 +4183,7 @@
     ],
     "url": "https://github.com/raihankhan-rk/diffjury",
     "sourceMeta": {
-      "stars": 9,
+      "stars": 10,
       "forks": 2,
       "language": "TypeScript",
       "author": "raihankhan-rk",
@@ -6355,7 +6355,7 @@
     ],
     "url": "https://github.com/prismhq/jev-router",
     "sourceMeta": {
-      "stars": 16,
+      "stars": 17,
       "forks": 1,
       "language": "Python",
       "author": "prismhq",
@@ -8272,7 +8272,7 @@
     ],
     "url": "https://github.com/cobanov/awesome-jev",
     "sourceMeta": {
-      "stars": 605,
+      "stars": 604,
       "forks": 143,
       "language": null,
       "author": "cobanov",
@@ -8855,7 +8855,7 @@
     ],
     "url": "https://github.com/agent-labs-dev/fastbrowse",
     "sourceMeta": {
-      "stars": 239,
+      "stars": 240,
       "forks": 34,
       "language": "Rust",
       "author": "agent-labs-dev",
@@ -9132,7 +9132,7 @@
     ],
     "url": "https://github.com/DoGMaTiiC/hermes-jev",
     "sourceMeta": {
-      "stars": 5,
+      "stars": 6,
       "forks": 8,
       "language": "Python",
       "author": "DoGMaTiiC",
@@ -15137,7 +15137,7 @@
     ],
     "url": "https://github.com/gtaras7/typesafe-jev",
     "sourceMeta": {
-      "stars": 10,
+      "stars": 11,
       "forks": 1,
       "language": "TypeScript",
       "author": "gtaras7",
@@ -16295,7 +16295,7 @@
     ],
     "url": "https://github.com/heyjunpenn/awesome-jev",
     "sourceMeta": {
-      "stars": 1119,
+      "stars": 1121,
       "forks": 86,
       "language": "Astro",
       "author": "heyjunpenn",
@@ -19804,7 +19804,7 @@
     "sourceMeta": {
       "repo": "BillionsBobby/JevRouter",
       "author": "BillionsBobby",
-      "stars": 476,
+      "stars": 477,
       "forks": 33,
       "language": "TypeScript",
       "date": "2026-09-18",
@@ -23151,7 +23151,7 @@
     "sourceMeta": {
       "repo": "doronp/jevc",
       "author": "doronp",
-      "stars": 8,
+      "stars": 9,
       "forks": 0,
       "language": "TypeScript",
       "date": "2026-09-18",
@@ -28767,8 +28767,8 @@
     "sourceMeta": {
       "repo": "jaredpalmer/kev",
       "author": "jaredpalmer",
-      "stars": 10939,
-      "forks": 772,
+      "stars": 10946,
+      "forks": 773,
       "language": "Python",
       "date": "2026-09-17",
       "jevAbout": 0.91,
@@ -31070,7 +31070,7 @@
       "repo": "Li-Evan/awesome-jev",
       "author": "Li-Evan",
       "stars": 31,
-      "forks": 15,
+      "forks": 16,
       "language": "HTML",
       "date": "2026-09-21",
       "jevAbout": 0.97,
@@ -34725,7 +34725,7 @@
     "sourceMeta": {
       "repo": "PanAchy/jevvy",
       "author": "PanAchy",
-      "stars": 35,
+      "stars": 36,
       "forks": 3,
       "language": "TypeScript",
       "date": "2026-09-18",
@@ -38155,7 +38155,7 @@
     "sourceMeta": {
       "repo": "shitianfang/jev-use",
       "author": "shitianfang",
-      "stars": 90,
+      "stars": 91,
       "forks": 14,
       "language": "JavaScript",
       "date": "2026-09-19",
@@ -40836,8 +40836,8 @@
     "sourceMeta": {
       "repo": "walidboulanouar/awesome-jev-use-cases",
       "author": "walidboulanouar",
-      "stars": 531,
-      "forks": 82,
+      "stars": 533,
+      "forks": 83,
       "language": null,
       "date": "2026-09-19",
       "jevAbout": 0.97,
@@ -41919,7 +41919,7 @@
     "sourceMeta": {
       "repo": "yijunyu/jev-rs",
       "author": "yijunyu",
-      "stars": 27,
+      "stars": 28,
       "forks": 5,
       "language": "Rust",
       "date": "2026-09-21",
@@ -42453,7 +42453,7 @@
     "sourceMeta": {
       "repo": "0x7067/claude-jev",
       "author": "0x7067",
-      "stars": 28,
+      "stars": 29,
       "forks": 6,
       "language": "TypeScript",
       "date": "2026-09-18",
@@ -48535,7 +48535,7 @@
     "sourceMeta": {
       "repo": "HusDev/pisocheck",
       "author": "HusDev",
-      "stars": 2,
+      "stars": 3,
       "forks": 0,
       "language": "TypeScript",
       "date": "2026-09-19",
@@ -52119,7 +52119,7 @@
       "repo": "OmniJev/awesome-jev-gallery",
       "author": "OmniJev",
       "stars": 453,
-      "forks": 47,
+      "forks": 48,
       "language": "Python",
       "date": "2026-09-17",
       "jevAbout": 0.97,
@@ -53582,7 +53582,7 @@
     "sourceMeta": {
       "repo": "razorback16/openjev",
       "author": "razorback16",
-      "stars": 819,
+      "stars": 820,
       "forks": 75,
       "language": "Python",
       "date": "2026-09-18",
@@ -56358,7 +56358,7 @@
     "sourceMeta": {
       "repo": "Wang-auspicious/codex-jev-compaction",
       "author": "Wang-auspicious",
-      "stars": 3,
+      "stars": 4,
       "forks": 0,
       "language": "JavaScript",
       "date": "2026-09-18",
@@ -58790,7 +58790,7 @@
       "repo": "andyrewlee/awesome-system-one",
       "author": "andyrewlee",
       "stars": 95,
-      "forks": 22,
+      "forks": 23,
       "language": null,
       "date": "2026-09-19",
       "jevAbout": 0.98,
@@ -59192,7 +59192,7 @@
     "sourceMeta": {
       "repo": "autonomous-ai/openharness",
       "author": "autonomous-ai",
-      "stars": 1606,
+      "stars": 1607,
       "forks": 167,
       "language": "TypeScript",
       "date": "2026-08-04",
@@ -62235,7 +62235,7 @@
     "sourceMeta": {
       "repo": "Contrastive-LM/CLM",
       "author": "Contrastive-LM",
-      "stars": 3288,
+      "stars": 3289,
       "forks": 281,
       "language": "Python",
       "date": "2026-09-23",
@@ -62287,7 +62287,7 @@
       "repo": "kydlikebtc/awesome-jev",
       "author": "kydlikebtc",
       "stars": 127,
-      "forks": 37,
+      "forks": 38,
       "language": "Python",
       "date": "2026-09-22",
       "jevAbout": 0.97,
@@ -63356,7 +63356,7 @@
       "repo": "langchain-ai/langchainjs",
       "author": "langchain-ai",
       "stars": 18404,
-      "forks": 3548,
+      "forks": 3552,
       "language": "TypeScript",
       "date": "2023-02-06",
       "jevAbout": 0.97,
@@ -64077,7 +64077,7 @@
     "sourceMeta": {
       "repo": "openclaw/docs",
       "author": "openclaw",
-      "stars": 81,
+      "stars": 82,
       "forks": 63,
       "language": "JavaScript",
       "date": "2026-04-05",
@@ -65016,7 +65016,7 @@
     "sourceMeta": {
       "repo": "tamaratran/fast-jev-compaction",
       "author": "tamaratran",
-      "stars": 8079,
+      "stars": 8080,
       "forks": 605,
       "language": "TypeScript",
       "date": "2026-09-17",
@@ -74268,7 +74268,7 @@
     "sourceMeta": {
       "repo": "AgriciDaniel/jev-seo",
       "author": "AgriciDaniel",
-      "stars": 1133,
+      "stars": 1134,
       "forks": 158,
       "language": "Python",
       "date": "2026-09-22",
@@ -75079,16 +75079,16 @@
   {
     "id": "gh-13-brainstormity-jev-moderation-bot",
     "type": "github",
-    "title": "Jev-Moderation-Bot",
+    "title": "S1-Discord-Moderator",
     "summary": "Jev-Moderation-Bot: TypeSafe Jev ecosystem repository.",
     "tags": [
       "jev",
       "python"
     ],
     "category": "applications",
-    "url": "https://github.com/brainstormity/Jev-Moderation-Bot",
+    "url": "https://github.com/brainstormity/S1-Discord-Moderator",
     "sourceMeta": {
-      "repo": "brainstormity/Jev-Moderation-Bot",
+      "repo": "brainstormity/S1-Discord-Moderator",
       "author": "brainstormity",
       "stars": 52,
       "forks": 8,
@@ -75098,7 +75098,7 @@
       "jevKeep": "keep",
       "jevKeepConfidence": 0.96,
       "jevEvidence": {
-        "repo": "brainstormity/jev-moderation-bot",
+        "repo": "brainstormity/s1-discord-moderator",
         "status": "keep",
         "score": {
           "jevAbout": 0.9,
@@ -75107,7 +75107,7 @@
           "category": "applications"
         },
         "sha": "325ea7f4ae889b666ca6133ddac0efcf2f1e7afc",
-        "evidenceUrl": "https://github.com/brainstormity/jev-moderation-bot/blob/325ea7f4ae889b666ca6133ddac0efcf2f1e7afc/README.md",
+        "evidenceUrl": "https://github.com/brainstormity/S1-Discord-Moderator/blob/325ea7f4ae889b666ca6133ddac0efcf2f1e7afc/README.md",
         "evidenceSha256": "28637728ead1447d470f60f82df7e16028a91728af14b18cb55b2b583627b157",
         "evidenceLinks": [],
         "model": "jev-latest",
@@ -75121,7 +75121,7 @@
         },
         "evidence": [
           {
-            "url": "https://github.com/brainstormity/jev-moderation-bot/blob/325ea7f4ae889b666ca6133ddac0efcf2f1e7afc/README.md",
+            "url": "https://github.com/brainstormity/S1-Discord-Moderator/blob/325ea7f4ae889b666ca6133ddac0efcf2f1e7afc/README.md",
             "quote": "It sends the message sample and prior infraction history to TypeSafe AI to compute scores"
           }
         ],
@@ -75131,7 +75131,10 @@
       "githubIdentity": {
         "databaseId": 1374023705,
         "nodeId": "R_kgDOUeXwGQ"
-      }
+      },
+      "previousUrls": [
+        "https://github.com/brainstormity/Jev-Moderation-Bot"
+      ]
     }
   },
   {
@@ -77350,7 +77353,7 @@
     "sourceMeta": {
       "repo": "jamesward/zio-evals",
       "author": "jamesward",
-      "stars": 3,
+      "stars": 4,
       "forks": 0,
       "language": "Scala",
       "date": "2026-08-25",
@@ -84508,8 +84511,8 @@
     "sourceMeta": {
       "repo": "jev-chat/jev-chat-windows",
       "author": "jev-chat",
-      "stars": 923,
-      "forks": 208,
+      "stars": 925,
+      "forks": 209,
       "language": "Python",
       "date": "2026-09-21",
       "jevAbout": 0.91,
@@ -87787,7 +87790,7 @@
     "sourceMeta": {
       "repo": "daseinlabs/open-jev",
       "author": "daseinlabs",
-      "stars": 138,
+      "stars": 137,
       "forks": 27,
       "language": "Python",
       "date": "2026-09-17",
@@ -88447,7 +88450,7 @@
     "sourceMeta": {
       "repo": "Nanako0129/stingray",
       "author": "Nanako0129",
-      "stars": 12,
+      "stars": 13,
       "forks": 1,
       "language": "Shell",
       "date": "2026-09-20",
@@ -95455,8 +95458,8 @@
     "sourceMeta": {
       "repo": "ComposioHQ/composio",
       "author": "ComposioHQ",
-      "stars": 31710,
-      "forks": 5056,
+      "stars": 31719,
+      "forks": 5057,
       "language": "TypeScript",
       "date": "2024-02-23",
       "jevAbout": 0.95,
@@ -96870,8 +96873,8 @@
     "sourceMeta": {
       "repo": "pydantic/pydantic-ai",
       "author": "pydantic",
-      "stars": 21864,
-      "forks": 3556,
+      "stars": 21872,
+      "forks": 3565,
       "language": "Python",
       "date": "2024-06-21",
       "jevAbout": 0.96,
@@ -98787,7 +98790,7 @@
     "sourceMeta": {
       "repo": "mohit67890/imajev",
       "author": "mohit67890",
-      "stars": 446,
+      "stars": 447,
       "forks": 50,
       "language": "Python",
       "date": "2026-09-23",
@@ -117887,7 +117890,7 @@
     "sourceMeta": {
       "repo": "keeltrace/hermes-nerve",
       "author": "keeltrace",
-      "stars": 64,
+      "stars": 65,
       "forks": 19,
       "language": "Python",
       "date": "2026-09-18",
@@ -120122,7 +120125,7 @@
     "sourceMeta": {
       "repo": "jev-chat/jev-chat-jarvis",
       "author": "jev-chat",
-      "stars": 8722,
+      "stars": 8726,
       "forks": 1369,
       "language": "Kotlin",
       "date": "2026-09-21",
@@ -123695,7 +123698,7 @@
     "sourceMeta": {
       "repo": "shimo4228/jev-skill-router",
       "author": "shimo4228",
-      "stars": 23,
+      "stars": 24,
       "forks": 4,
       "language": "Python",
       "date": "2026-09-21",
@@ -130053,8 +130056,8 @@
     "sourceMeta": {
       "repo": "Effect-TS/effect",
       "author": "Effect-TS",
-      "stars": 18018,
-      "forks": 1017,
+      "stars": 18019,
+      "forks": 1016,
       "language": "TypeScript",
       "date": "2019-11-13",
       "jevAbout": 0.96,
@@ -130817,8 +130820,8 @@
     "sourceMeta": {
       "repo": "ImChong/Robotics_Notebooks",
       "author": "ImChong",
-      "stars": 1097,
-      "forks": 95,
+      "stars": 1102,
+      "forks": 96,
       "language": "JavaScript",
       "githubIdentity": {
         "databaseId": 1142100486,
@@ -130882,8 +130885,8 @@
     "sourceMeta": {
       "repo": "trycua/cua",
       "author": "trycua",
-      "stars": 36747,
-      "forks": 2793,
+      "stars": 36804,
+      "forks": 2794,
       "language": "Rust",
       "githubIdentity": {
         "databaseId": 925270205,
@@ -132956,7 +132959,7 @@
     "sourceMeta": {
       "repo": "BoundaryML/baml",
       "author": "BoundaryML",
-      "stars": 9712,
+      "stars": 9714,
       "forks": 536,
       "language": "Rust",
       "githubIdentity": {
@@ -134233,8 +134236,8 @@
     "sourceMeta": {
       "repo": "mertkayacs/jevalt",
       "author": "mertkayacs",
-      "stars": 40,
-      "forks": 11,
+      "stars": 41,
+      "forks": 10,
       "language": "Python",
       "githubIdentity": {
         "databaseId": 1399243662,
@@ -138441,7 +138444,7 @@
     "sourceMeta": {
       "repo": "oso95/x-scanner",
       "author": "oso95",
-      "stars": 25,
+      "stars": 26,
       "forks": 5,
       "language": "TypeScript",
       "githubIdentity": {
@@ -140866,7 +140869,7 @@
       "repo": "OmniJev/OneJev",
       "author": "OmniJev",
       "stars": 335,
-      "forks": 31,
+      "forks": 32,
       "language": "Python",
       "githubIdentity": {
         "databaseId": 1390958360,
@@ -141147,8 +141150,8 @@
     "sourceMeta": {
       "repo": "Jev-Engineering/cookbook",
       "author": "Jev-Engineering",
-      "stars": 48,
-      "forks": 7,
+      "stars": 49,
+      "forks": 9,
       "language": "Jupyter Notebook",
       "githubIdentity": {
         "databaseId": 1407870562,
@@ -149057,7 +149060,7 @@
     "sourceMeta": {
       "repo": "Algorythm-Canada/OpenJevSwift",
       "author": "Algorythm-Canada",
-      "stars": 10,
+      "stars": 11,
       "forks": 2,
       "language": "Swift",
       "githubIdentity": {
@@ -156845,7 +156848,7 @@
     "sourceMeta": {
       "repo": "Shearerbeard/jev-driver",
       "author": "Shearerbeard",
-      "stars": 3,
+      "stars": 4,
       "forks": 1,
       "language": "Rust",
       "githubIdentity": {
@@ -165725,7 +165728,7 @@
     "sourceMeta": {
       "repo": "mertkayacs/jevoss",
       "author": "mertkayacs",
-      "stars": 6,
+      "stars": 7,
       "forks": 7,
       "language": "Python",
       "githubIdentity": {
@@ -168203,8 +168206,8 @@
     "sourceMeta": {
       "repo": "Geneonosis/neutron-email-triage",
       "author": "Geneonosis",
-      "stars": 3,
-      "forks": 1,
+      "stars": 5,
+      "forks": 2,
       "language": "TypeScript",
       "githubIdentity": {
         "databaseId": 1423045944,
@@ -169823,7 +169826,7 @@
     "sourceMeta": {
       "repo": "benomahony/zanity",
       "author": "benomahony",
-      "stars": 14,
+      "stars": 15,
       "forks": 2,
       "language": "Zig",
       "githubIdentity": {
@@ -170305,7 +170308,7 @@
     "sourceMeta": {
       "repo": "vuongvm812/laya-router",
       "author": "vuongvm812",
-      "stars": 1,
+      "stars": 2,
       "forks": 0,
       "language": "JavaScript",
       "githubIdentity": {
@@ -176337,8 +176340,8 @@
     "sourceMeta": {
       "repo": "PrefectHQ/fastmcp",
       "author": "PrefectHQ",
-      "stars": 29081,
-      "forks": 2784,
+      "stars": 29085,
+      "forks": 2791,
       "language": "Python",
       "githubIdentity": {
         "databaseId": 896296825,
@@ -189715,7 +189718,7 @@
     "sourceMeta": {
       "repo": "qbeka/jev-job-search",
       "author": "qbeka",
-      "stars": 423,
+      "stars": 424,
       "forks": 79,
       "language": "TypeScript",
       "githubIdentity": {
@@ -190427,7 +190430,7 @@
     "sourceMeta": {
       "repo": "win4r/jev-skill-suggester",
       "author": "win4r",
-      "stars": 34,
+      "stars": 35,
       "forks": 3,
       "language": "Python",
       "githubIdentity": {
@@ -194656,7 +194659,7 @@
       "repo": "Appmixer-ai/appmixer-connectors",
       "author": "Appmixer-ai",
       "stars": 7,
-      "forks": 48,
+      "forks": 47,
       "language": "JavaScript",
       "githubIdentity": {
         "databaseId": 731149475,
@@ -198680,7 +198683,7 @@
       "repo": "cocktailpeanut/jevthoven",
       "author": "cocktailpeanut",
       "stars": 17,
-      "forks": 4,
+      "forks": 5,
       "language": "TypeScript",
       "githubIdentity": {
         "databaseId": 1375096165,

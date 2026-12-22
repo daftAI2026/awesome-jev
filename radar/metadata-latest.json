@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "baselineSha": "20948ce0b7cee43fd69f2417735ffc9cd7e44fe0",
-  "at": "2026-12-22T07:29:50.516Z",
+  "baselineSha": "b90befff22dab595f9410dbae92b8c7e6be207ed",
+  "at": "2026-12-22T19:53:59.187Z",
   "totalProjects": 3698,
   "metadata": {
-    "ok": 3533,
-    "failed": 165,
+    "ok": 3532,
+    "failed": 166,
     "batches": 75,
     "cost": 75,
     "other": 3598,
-    "remaining": 165,
+    "remaining": 166,
     "attempted": 3698,
-    "fresh": 3533,
-    "unavailable": 165,
+    "fresh": 3532,
+    "unavailable": 166,
     "deferredRemaining": 0,
     "top100": {
       "ok": 99,
@@ -22,7 +22,13 @@
         "alex314618-create/jevrev"
       ]
     },
-    "resolved": []
+    "resolved": [
+      {
+        "from": "brainstormity/jev-moderation-bot",
+        "to": "brainstormity/s1-discord-moderator",
+        "databaseId": 1374023705
+      }
+    ]
   },
   "receipts": [
     {
@@ -423,6 +429,11 @@
     {
       "id": "gh-5-yinjs-claude-jev",
       "repo": "yinjs/claude-jev",
+      "reason": "github-unavailable-repository"
+    },
+    {
+      "id": "gh-8-offneves-jev-pr-reviewer",
+      "repo": "offneves/jev-pr-reviewer",
       "reason": "github-unavailable-repository"
     },
     {
@@ -852,7 +863,7 @@
     }
   ],
   "lifecycle": {
-    "migrated": 0,
+    "migrated": 1,
     "review": 0,
     "unavailable": 0,
     "restored": 0,
