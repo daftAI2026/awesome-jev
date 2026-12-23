@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "baselineSha": "b90befff22dab595f9410dbae92b8c7e6be207ed",
-  "at": "2026-12-22T19:53:59.187Z",
+  "baselineSha": "d0c68fa87763b0a27e336a23432304b9d624ed19",
+  "at": "2026-12-23T07:10:38.922Z",
   "totalProjects": 3698,
   "metadata": {
-    "ok": 3532,
-    "failed": 166,
+    "ok": 3531,
+    "failed": 167,
     "batches": 75,
     "cost": 75,
     "other": 3598,
-    "remaining": 166,
+    "remaining": 167,
     "attempted": 3698,
-    "fresh": 3532,
-    "unavailable": 166,
+    "fresh": 3531,
+    "unavailable": 167,
     "deferredRemaining": 0,
     "top100": {
       "ok": 99,
@@ -22,13 +22,7 @@
         "alex314618-create/jevrev"
       ]
     },
-    "resolved": [
-      {
-        "from": "brainstormity/jev-moderation-bot",
-        "to": "brainstormity/s1-discord-moderator",
-        "databaseId": 1374023705
-      }
-    ]
+    "resolved": []
   },
   "receipts": [
     {
@@ -482,6 +476,11 @@
       "reason": "github-unavailable-repository"
     },
     {
+      "id": "gh-12-rasatpetabit-pi-ras-compact",
+      "repo": "rasatpetabit/pi-ras-compact",
+      "reason": "github-unavailable-repository"
+    },
+    {
       "id": "gh-18-svetlanagrant19505-building-with-typesafe-jev",
       "repo": "svetlanagrant19505/building-with-typesafe-jev",
       "reason": "github-unavailable-repository"
@@ -863,7 +862,7 @@
     }
   ],
   "lifecycle": {
-    "migrated": 1,
+    "migrated": 0,
     "review": 0,
     "unavailable": 0,
     "restored": 0,
