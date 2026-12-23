@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "baselineSha": "d0c68fa87763b0a27e336a23432304b9d624ed19",
-  "at": "2026-12-23T07:10:38.922Z",
+  "baselineSha": "ba1b06eb4ef46df900ca1d709e2aa7d82e11215d",
+  "at": "2026-12-23T14:53:24.502Z",
   "totalProjects": 3698,
   "metadata": {
-    "ok": 3531,
-    "failed": 167,
+    "ok": 3530,
+    "failed": 168,
     "batches": 75,
     "cost": 75,
     "other": 3598,
-    "remaining": 167,
+    "remaining": 168,
     "attempted": 3698,
-    "fresh": 3531,
-    "unavailable": 167,
+    "fresh": 3530,
+    "unavailable": 168,
     "deferredRemaining": 0,
     "top100": {
       "ok": 99,
@@ -491,6 +491,11 @@
       "reason": "github-unavailable-repository"
     },
     {
+      "id": "gh-11-thiago-lage-jev-claud",
+      "repo": "thiago-lage/jev-claud",
+      "reason": "github-unavailable-repository"
+    },
+    {
       "id": "gh-6-1arley-jev-advisor-gateway",
       "repo": "1arley/jev-advisor-gateway",
       "reason": "github-unavailable-repository"
@@ -863,8 +868,8 @@
   ],
   "lifecycle": {
     "migrated": 0,
-    "review": 0,
-    "unavailable": 0,
+    "review": 1,
+    "unavailable": 4,
     "restored": 0,
     "checked": 50
   }
