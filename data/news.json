@@ -8593,5 +8593,20 @@
     "reason": null,
     "originalUrl": "https://livekit.com/blog/decision-models-livekit-inference",
     "aihotUrl": "https://aihot.news/items/wr5gziumqvi19lfzu5h5099fp"
+  },
+  {
+    "id": "bp6hda30c76nh9e3u5xq1byq7",
+    "title": "千万亿之后是什么？OpenRouter 的 Peter Walker 谈 token 用量与成本趋势",
+    "originalTitle": "What Comes After Quadrillion?",
+    "summary": "OpenRouter 的 Peter Walker 在 Office Hours 分享：token 用量增长 25 倍而支出仅增 9 倍，缓存命中率提升是价格下降主因之一。1 月至 11 月混合单价从 $0.88 降至 $0.17，开放权重模型已占 78% token 用量。他预计 2027 年用量再增 25 至 50 倍，成本下降将更多来自决策架构与专用模型。",
+    "sourceName": "Tomasz Tunguz 博客（VC 分析）",
+    "publishedAt": "2026-12-22T00:00:00.000Z",
+    "discoveredAt": "2026-12-22T17:51:01.583Z",
+    "category": "opinion",
+    "score": 65,
+    "selected": false,
+    "reason": null,
+    "originalUrl": "https://tomtunguz.com/state-of-ai-2026-office-hours-recap/",
+    "aihotUrl": "https://aihot.news/items/bp6hda30c76nh9e3u5xq1byq7"
   }
 ]
