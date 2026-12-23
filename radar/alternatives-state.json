@@ -413,7 +413,7 @@
         "checkedAt": "2026-11-05T01:48:37.461Z"
       },
       "retryAt": "2026-12-25T20:03:08.489Z",
-      "stars": 36477
+      "stars": 36478
     },
     "pai-cuhk/sleepjev": {
       "status": "review",
@@ -5053,7 +5053,7 @@
       "status": "review",
       "discoveredAt": "2026-11-27T23:44:39.009Z",
       "attempts": 4,
-      "stars": 627,
+      "stars": 628,
       "checkedAt": "2026-12-19T09:38:39.384Z",
       "lastReview": {
         "repo": "omnijev/flide",
@@ -5501,7 +5501,34 @@
       "retryAt": "2026-12-28T22:44:40.017Z",
       "reviewFingerprint": "9ca759f13da0db830bcbe0c69dc90f384939786e476d47327c13ea112a534b95",
       "modelReviewedAt": "2026-12-21T22:44:40.017Z"
+    },
+    "raullazaro/jev-agent": {
+      "status": "review",
+      "discoveredAt": "2026-12-23T01:45:16.076Z",
+      "attempts": 1,
+      "stars": 0,
+      "checkedAt": "2026-12-23T01:45:16.076Z",
+      "lastReview": {
+        "repo": "raullazaro/jev-agent",
+        "status": "review",
+        "score": {
+          "jevAbout": 0.04,
+          "jevKeep": "drop",
+          "jevKeepConfidence": 0.19,
+          "category": "other",
+          "needsReview": true,
+          "conflictingEvidence": true
+        },
+        "sha": "c26720255675bb25cffc8db19d7365a1c2df00d1",
+        "evidenceUrl": "https://github.com/raullazaro/jev-agent/blob/c26720255675bb25cffc8db19d7365a1c2df00d1/README.md",
+        "evidenceSha256": "0706f0fa504ee213bedb55f6771918666f04e7d351b29c85114267d6338f53c0",
+        "model": "jev-latest",
+        "checkedAt": "2026-12-23T01:45:16.076Z"
+      },
+      "retryAt": "2026-12-30T01:45:16.076Z",
+      "reviewFingerprint": "5def1e25670567429b985ad4705715c69c02c40e28709aff86c7cd603660ff10",
+      "modelReviewedAt": "2026-12-23T01:45:16.076Z"
     }
   },
-  "nextReviewLane": "pending"
+  "nextReviewLane": "retry"
 }

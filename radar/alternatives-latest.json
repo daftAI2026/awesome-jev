@@ -1,12 +1,12 @@
 {
-  "at": "2026-12-22T21:01:35.018Z",
+  "at": "2026-12-23T01:45:16.076Z",
   "model": "jev-latest",
   "status": "partial",
   "sources": [
     {
       "query": "topic:system-one topic:decision-model fork:false",
-      "fetched": 139,
-      "total": 139,
+      "fetched": 140,
+      "total": 140,
       "status": "bounded"
     },
     {
@@ -20,108 +20,28 @@
     "ok": 0,
     "failed": 0
   },
-  "reviewed": 7,
+  "reviewed": 1,
   "added": 0,
-  "pending": 252,
+  "pending": 253,
   "overflow": 0,
   "evicted": 0,
   "receipts": [
     {
-      "repo": "samadpls/onepass-decision-model",
+      "repo": "raullazaro/jev-agent",
       "status": "review",
       "score": {
-        "jevAbout": 0.94,
-        "jevKeep": "keep",
-        "jevKeepConfidence": 0.73,
-        "category": "alternatives"
-      },
-      "sha": "d2d403df93136823f01f918e60a3f432740a857b",
-      "evidenceUrl": "https://github.com/samadpls/onepass-decision-model/blob/d2d403df93136823f01f918e60a3f432740a857b/README.md",
-      "evidenceSha256": "354779659c2a501863ca05e2f3b8976b8105b4778ce3b00b6c2693dbfcd875b6",
-      "model": "jev-latest",
-      "checkedAt": "2026-12-22T21:01:35.018Z"
-    },
-    {
-      "repo": "zhyxnjd/decision-model-for-trans",
-      "status": "review",
-      "score": {
-        "jevAbout": 0.12,
-        "jevKeep": "keep",
-        "jevKeepConfidence": 0.31,
-        "category": "other"
-      },
-      "sha": "7f50aa0b5c1be708f3f47607e78cf8fcfa1fd4ff",
-      "evidenceUrl": "https://github.com/zhyxnjd/decision-model-for-trans/blob/7f50aa0b5c1be708f3f47607e78cf8fcfa1fd4ff/README.md",
-      "evidenceSha256": "505d20792a543c9cf875342ad627dbcb9812d80db1c86d82a79010bb6b9aad03",
-      "model": "jev-latest",
-      "checkedAt": "2026-12-22T21:01:35.018Z"
-    },
-    {
-      "repo": "jev-engineering/jev-contact-tournament",
-      "status": "review",
-      "score": {
-        "jevAbout": 0.07,
-        "jevKeep": "review",
-        "jevKeepConfidence": 0.18,
-        "category": "other"
-      },
-      "sha": "9e7fb193e403b02f329df9392c026fcf7de55508",
-      "evidenceUrl": "https://github.com/jev-engineering/jev-contact-tournament/blob/9e7fb193e403b02f329df9392c026fcf7de55508/README.md",
-      "evidenceSha256": "0b0b9dfa3ff6dc62286ef17bf6874085ad60a000326435436d31d47cda8baf90",
-      "model": "jev-latest",
-      "checkedAt": "2026-12-22T21:01:35.018Z"
-    },
-    {
-      "repo": "jev-engineering/jev-grid-choice",
-      "status": "review",
-      "reason": "insufficient-alternative-context",
-      "sha": "14fe3ace2c213f743fc8c8ce85ff0c9bad247148",
-      "evidenceUrl": "https://github.com/jev-engineering/jev-grid-choice/blob/14fe3ace2c213f743fc8c8ce85ff0c9bad247148/README.md",
-      "evidenceSha256": "022d5b2ef0c73c066786fbd48a8cfdd0ce235b604a8c6c0a70e976b53c0d7fe5",
-      "model": "jev-latest",
-      "checkedAt": "2026-12-22T21:01:35.018Z"
-    },
-    {
-      "repo": "musabgultekin/calmweb",
-      "status": "review",
-      "score": {
-        "jevAbout": 0.5,
-        "jevKeep": "keep",
+        "jevAbout": 0.04,
+        "jevKeep": "drop",
         "jevKeepConfidence": 0.19,
-        "category": "alternatives"
-      },
-      "sha": "00d9b1690bb6aed45240f3f7d33233400ae67dd2",
-      "evidenceUrl": "https://github.com/musabgultekin/calmweb/blob/00d9b1690bb6aed45240f3f7d33233400ae67dd2/README.md",
-      "evidenceSha256": "07c567e6381cbe50217535b3cb9b815722c71d0823bb552a4d23fd1aee9f2fc4",
-      "model": "jev-latest",
-      "checkedAt": "2026-12-22T21:01:35.018Z"
-    },
-    {
-      "repo": "phoenix1331/laravel-system-one-fc",
-      "status": "review",
-      "score": {
-        "jevAbout": 0.65,
-        "jevKeep": "keep",
-        "jevKeepConfidence": 0.16,
         "category": "other",
         "needsReview": true,
-        "conflictingEvidence": false
+        "conflictingEvidence": true
       },
-      "sha": "e46eaf1dccf0885dc69a672f86a0e6aef46ac8cd",
-      "evidenceUrl": "https://github.com/phoenix1331/laravel-system-one-fc/blob/e46eaf1dccf0885dc69a672f86a0e6aef46ac8cd/README.md",
-      "evidenceSha256": "68164eb40a188c407d80fbf96abb3b73cc94a18b4767dc0becf9afe3b9bc7ae1",
+      "sha": "c26720255675bb25cffc8db19d7365a1c2df00d1",
+      "evidenceUrl": "https://github.com/raullazaro/jev-agent/blob/c26720255675bb25cffc8db19d7365a1c2df00d1/README.md",
+      "evidenceSha256": "0706f0fa504ee213bedb55f6771918666f04e7d351b29c85114267d6338f53c0",
       "model": "jev-latest",
-      "checkedAt": "2026-12-22T21:01:35.018Z"
-    },
-    {
-      "repo": "tpt-solutions/tpt-intellect",
-      "status": "review",
-      "reason": "insufficient-alternative-context",
-      "sha": "1e9a664216b42d67bb8c3a18e7d6edfa22fabbdb",
-      "evidenceUrl": "https://github.com/tpt-solutions/tpt-intellect/blob/1e9a664216b42d67bb8c3a18e7d6edfa22fabbdb/README.md",
-      "evidenceSha256": "040c837fe9a5617e8b601fbe96f2170379b0cc123c15bbc7358b28331ba34a34",
-      "model": "jev-latest",
-      "checkedAt": "2026-12-22T21:01:35.018Z"
+      "checkedAt": "2026-12-23T01:45:16.076Z"
     }
   ],
   "identity": {
@@ -131,12 +51,11 @@
     "cost": 0,
     "resolved": []
   },
-  "discoveryPending": 0,
-  "reusedReviews": 4,
+  "discoveryPending": 1,
   "buffered": 0,
   "queue": {
     "pending": 0,
-    "review": 170,
+    "review": 171,
     "error": 82,
     "drop": 0,
     "buffered": 0
