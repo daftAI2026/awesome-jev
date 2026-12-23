@@ -1,17 +1,17 @@
 {
   "status": "partial",
-  "baselineSha": "ba1b06eb4ef46df900ca1d709e2aa7d82e11215d",
-  "at": "2026-12-23T14:53:24.502Z",
-  "totalProjects": 3698,
+  "baselineSha": "9be5657b6d4e2c7c4cb95c66fc6997e4c0ba5d7b",
+  "at": "2026-12-23T23:42:42.365Z",
+  "totalProjects": 3705,
   "metadata": {
-    "ok": 3530,
+    "ok": 3537,
     "failed": 168,
-    "batches": 75,
-    "cost": 75,
-    "other": 3598,
+    "batches": 76,
+    "cost": 76,
+    "other": 3605,
     "remaining": 168,
-    "attempted": 3698,
-    "fresh": 3530,
+    "attempted": 3705,
+    "fresh": 3537,
     "unavailable": 168,
     "deferredRemaining": 0,
     "top100": {
@@ -22,7 +22,13 @@
         "alex314618-create/jevrev"
       ]
     },
-    "resolved": []
+    "resolved": [
+      {
+        "from": "janmm97/quickverdict",
+        "to": "janmm97/jupiter",
+        "databaseId": 1463076305
+      }
+    ]
   },
   "receipts": [
     {
@@ -867,9 +873,9 @@
     }
   ],
   "lifecycle": {
-    "migrated": 0,
-    "review": 1,
-    "unavailable": 4,
+    "migrated": 1,
+    "review": 0,
+    "unavailable": 0,
     "restored": 0,
     "checked": 50
   }
