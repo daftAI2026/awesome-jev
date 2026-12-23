@@ -8668,5 +8668,50 @@
     "reason": null,
     "originalUrl": "https://huggingface.co/inclusionAI/UniMerge-Qwen3.5-4B-DomainMix-16in1",
     "aihotUrl": "https://aihot.news/items/r41235fhp2kfzlwr2xmou1d1g"
+  },
+  {
+    "id": "ojn755u0odtvc6i8il95s7qy2",
+    "title": "经典机器学习能从你的评测分数中发现什么",
+    "originalTitle": "What classic machine learning finds in your eval scores",
+    "summary": "LangChain 在 Chat LangChain 上用带评测分数的 trace 训练经典机器学习代理模型，无需 LLM 调用即可预测各评测器的通过或失败。模型显示答案长度约 400 到 700 字符时兼顾完整性与简洁性，带链接的答案满意度通过率从 87% 升至 99%，并暴露出简洁性评测器会给空答案判通过等问题。文末附代码，可在 LangSmith 项目上复现。",
+    "sourceName": "LangChain：Blog（RSS）",
+    "publishedAt": "2026-12-21T16:00:00.000Z",
+    "discoveredAt": "2026-12-23T14:06:03.592Z",
+    "category": "tip",
+    "score": 59,
+    "selected": false,
+    "reason": null,
+    "originalUrl": "https://www.langchain.com/blog/machine-learning-eval-scores",
+    "aihotUrl": "https://aihot.news/items/ojn755u0odtvc6i8il95s7qy2"
+  },
+  {
+    "id": "mjf5mc4l8eqm29gbov6h5guix",
+    "title": "商汤发布 SenseNova Decision 4B 开源全模态决策与定位模型",
+    "originalTitle": "商汤发布 SenseNova Decision 4B 轻量级开源全模态决策与定位模型，主打“快、准、便宜”",
+    "summary": "商汤科技发布轻量级开源全模态决策与定位模型 SenseNova Decision 4B，主打毫秒级响应、开放语义分类与目标检测，支持消费级显卡本地部署。该模型在 Decision Index 0.4.1 综合得分 77.41，视觉决策成绩在同量级模型中位居全球第一，并支持最长 256K 上下文。商汤同步开源 16-bit 与 8-bit 量化版本，8-bit 版本仅需 6.2GB 显存即可加载。",
+    "sourceName": "IT之家·人工智能",
+    "publishedAt": "2026-12-23T12:23:02.197Z",
+    "discoveredAt": "2026-12-23T12:50:04.524Z",
+    "category": "ai-models",
+    "score": 53,
+    "selected": false,
+    "reason": null,
+    "originalUrl": "https://www.ithome.com/1/046/560.htm",
+    "aihotUrl": "https://aihot.news/items/mjf5mc4l8eqm29gbov6h5guix"
+  },
+  {
+    "id": "hht637yzhvkm4q1jq6aoefips",
+    "title": "SenseNova Decision 4B 基准成绩公布",
+    "originalTitle": null,
+    "summary": "4B 模型能走多远？\nSenseNova Decision 4B 在 Decision Index 0.4.1 公开基准上的成绩：\n\n左 | 视觉与文本\n🔹 视觉（11 项基准）：79.02，对比 Perplexity Decider 27B 的 76.74\n🔹 文本（37 项基准）：75.80，对比 Perplexity Decider 27B 的 69.72\n🔹 两者平均：77.41\n\n右 | 文本分类细分\nSenseNova Decision 4B 在全部四个类别上均优于 TypeSafe Jev 1.14、Google Gemini Decision 1 和 OpenAI GPT-6 Luna，其中 Tools & Automation 得分 90.15。",
+    "sourceName": "X：商汤 SenseTime (@SenseTime_AI)",
+    "publishedAt": "2026-12-23T12:13:35.000Z",
+    "discoveredAt": "2026-12-23T12:18:02.939Z",
+    "category": "ai-models",
+    "score": 38,
+    "selected": false,
+    "reason": null,
+    "originalUrl": "https://x.com/SenseTime_AI/status/2135710408065339429",
+    "aihotUrl": "https://aihot.news/items/hht637yzhvkm4q1jq6aoefips"
   }
 ]
