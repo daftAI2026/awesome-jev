@@ -202156,5 +202156,345 @@
         "checkedAt": "2026-12-17T05:56:31.511Z"
       }
     }
+  },
+  {
+    "id": "gh-15-zachary-walters-jev-demo-land-or-water",
+    "type": "github",
+    "title": "jev-demo-land-or-water",
+    "summary": "jev-demo-land-or-water: TypeSafe Jev ecosystem repository.",
+    "tags": [
+      "jev",
+      "python"
+    ],
+    "category": "research",
+    "url": "https://github.com/zachary-walters/jev-demo-land-or-water",
+    "sourceMeta": {
+      "repo": "zachary-walters/jev-demo-land-or-water",
+      "author": "zachary-walters",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "githubIdentity": {
+        "databaseId": 1482941986,
+        "nodeId": "R_kgDOWGPmIg"
+      },
+      "date": "2026-12-04",
+      "jevAbout": 0.96,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.98,
+      "jevEvidence": {
+        "repo": "zachary-walters/jev-demo-land-or-water",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.96,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.98,
+          "category": "research"
+        },
+        "sha": "dff50b1bdeb77b83e051dbc79f92a9718d929bd2",
+        "evidenceUrl": "https://github.com/zachary-walters/jev-demo-land-or-water/blob/dff50b1bdeb77b83e051dbc79f92a9718d929bd2/README.md",
+        "evidenceSha256": "c9a4df662c04e3196a809adccdc7e5c966295de32b9e9e9c530e68b082ee9e1a",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-23T23:00:15.563Z"
+      }
+    }
+  },
+  {
+    "id": "gh-6-boldhu-sa-jev",
+    "type": "github",
+    "title": "SA-Jev",
+    "summary": "Jev for GraphRAG",
+    "tags": [
+      "jev",
+      "python"
+    ],
+    "category": "research",
+    "url": "https://github.com/BoldHu/SA-Jev",
+    "sourceMeta": {
+      "repo": "BoldHu/SA-Jev",
+      "author": "BoldHu",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "githubIdentity": {
+        "databaseId": 1449393310,
+        "nodeId": "R_kgDOVmP8ng"
+      },
+      "date": "2026-11-07",
+      "jevAbout": 0.95,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.94,
+      "jevEvidence": {
+        "repo": "boldhu/sa-jev",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.95,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.94,
+          "category": "research"
+        },
+        "sha": "fefb564d415737058393757aa7c6452d90d3e6fd",
+        "evidenceUrl": "https://github.com/boldhu/sa-jev/blob/fefb564d415737058393757aa7c6452d90d3e6fd/README.md",
+        "evidenceSha256": "f7c2b919bf76196ae5c5bd8d5d3d6b634e9af136481ac13262256a3577f2e913",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-23T23:00:15.563Z"
+      }
+    }
+  },
+  {
+    "id": "gh-8-eilinlux-system-one-talks-with-gemini-jev-lab",
+    "type": "github",
+    "title": "system-one-talks-with-gemini-jev-lab",
+    "summary": "system-one-talks-with-gemini-jev-lab: TypeSafe Jev ecosystem repository.",
+    "tags": [
+      "jev",
+      "typescript"
+    ],
+    "category": "resources",
+    "url": "https://github.com/EilinLux/system-one-talks-with-gemini-jev-lab",
+    "sourceMeta": {
+      "repo": "EilinLux/system-one-talks-with-gemini-jev-lab",
+      "author": "EilinLux",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubIdentity": {
+        "databaseId": 1484017898,
+        "nodeId": "R_kgDOWHRQ6g"
+      },
+      "date": "2026-12-04",
+      "jevAbout": 0.96,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.98,
+      "jevEvidence": {
+        "repo": "eilinlux/system-one-talks-with-gemini-jev-lab",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.96,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.98,
+          "category": "resources"
+        },
+        "sha": "c452caea9cf6b5e9ccfc21429825efd5f868ec9d",
+        "evidenceUrl": "https://github.com/eilinlux/system-one-talks-with-gemini-jev-lab/blob/c452caea9cf6b5e9ccfc21429825efd5f868ec9d/README.md",
+        "evidenceSha256": "6bda3421625b14d3377e54b77b4190a62c9720641f5750c565825aadae666954",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-23T23:00:15.563Z"
+      }
+    }
+  },
+  {
+    "id": "gh-12-vahidkaargar-jade-decision-governance",
+    "type": "github",
+    "title": "jade-decision-governance",
+    "summary": "Adaptive decision governance for AI agents using TypeSafe Jev: journaled decisions, calibrated abstention, human-held execution permits. Design stage.",
+    "tags": [
+      "jev",
+      "agent-safety",
+      "ai-agents",
+      "claude-code",
+      "decision-governance",
+      "typesafe",
+      "python"
+    ],
+    "category": "agents",
+    "url": "https://github.com/vahidkaargar/jade-decision-governance",
+    "sourceMeta": {
+      "repo": "vahidkaargar/jade-decision-governance",
+      "author": "vahidkaargar",
+      "stars": 3,
+      "forks": 0,
+      "language": "Python",
+      "githubIdentity": {
+        "databaseId": 1450751274,
+        "nodeId": "R_kgDOVni1Kg"
+      },
+      "date": "2026-11-08",
+      "jevAbout": 0.93,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.91,
+      "jevEvidence": {
+        "repo": "vahidkaargar/jade-decision-governance",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.93,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.91,
+          "category": "agents"
+        },
+        "sha": "3485b44691a32d03458f43b71052ba771db6a6fa",
+        "evidenceUrl": "https://github.com/vahidkaargar/jade-decision-governance/blob/3485b44691a32d03458f43b71052ba771db6a6fa/README.md",
+        "evidenceSha256": "8f4f03dc901eafc342221f306c16eb0349d8b0b7f5e8a2fdb140decfcf9e9f4a",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-23T23:00:15.563Z"
+      }
+    }
+  },
+  {
+    "id": "gh-5-cp-yu-gofate-",
+    "type": "github",
+    "title": "goFate-",
+    "summary": "快节奏人生模拟网页游戏：一局约 10 分钟过完一生。写下你想推的方向，Jev（TypeSafe 决策模型）给出成功把握，骰子定成败，LLM 只负责把这一生写出来。React + Vite + Node，事件天赋数据来自 remake（MIT）。",
+    "tags": [
+      "jev",
+      "typescript"
+    ],
+    "category": "applications",
+    "url": "https://github.com/cp-yu/goFate-",
+    "sourceMeta": {
+      "repo": "cp-yu/goFate-",
+      "author": "cp-yu",
+      "stars": 1,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubIdentity": {
+        "databaseId": 1486601925,
+        "nodeId": "R_kgDOWJu-xQ"
+      },
+      "date": "2026-12-07",
+      "jevAbout": 0.92,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.91,
+      "jevEvidence": {
+        "repo": "cp-yu/gofate-",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.92,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.91,
+          "category": "applications"
+        },
+        "sha": "f9a4127ae8d8a965d2164d9c5429598bc9399332",
+        "evidenceUrl": "https://github.com/cp-yu/gofate-/blob/f9a4127ae8d8a965d2164d9c5429598bc9399332/README.md",
+        "evidenceSha256": "7d3b884e7342ca944e6bb17eaa534fe6809af6e17d3d9fe4918bbc817bf5fc0b",
+        "evidenceLinks": [
+          {
+            "url": "https://github.com/cp-yu/gofate-/blob/f9a4127ae8d8a965d2164d9c5429598bc9399332/.xirang/changes/archive/2026-11-21-rebuild-gofate-demo/record-source.md",
+            "path": ".xirang/changes/archive/2026-11-21-rebuild-gofate-demo/record-source.md",
+            "sha256": "2f279d7844945a8a677be8d62554afef4b392f4a460377e9e73e482482438313"
+          },
+          {
+            "url": "https://github.com/cp-yu/gofate-/blob/f9a4127ae8d8a965d2164d9c5429598bc9399332/src/foundation/judge.ts",
+            "path": "src/foundation/judge.ts",
+            "sha256": "ce9a1cf89892ecb0e748fa707abce6e55da9c88e6842ab3f3c1e698200684447"
+          }
+        ],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-23T23:00:15.563Z"
+      }
+    }
+  },
+  {
+    "id": "gh-9-0xshikhar-jev-fuse",
+    "type": "github",
+    "title": "jev-fuse",
+    "summary": "A governed execution layer between typed-decision models (TypeSafe Jev) and agent/AI tooling like Claude Code, MCP, and AI SDKs, turning probabilistic decisions into deterministic, policy-controlled, and auditable actions.",
+    "tags": [
+      "jev",
+      "python"
+    ],
+    "category": "sdk",
+    "url": "https://github.com/0xshikhar/jev-fuse",
+    "sourceMeta": {
+      "repo": "0xshikhar/jev-fuse",
+      "author": "0xshikhar",
+      "stars": 2,
+      "forks": 0,
+      "language": "Python",
+      "githubIdentity": {
+        "databaseId": 1384076500,
+        "nodeId": "R_kgDOUn9U1A"
+      },
+      "date": "2026-09-23",
+      "jevAbout": 0.93,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.94,
+      "jevEvidence": {
+        "repo": "0xshikhar/jev-fuse",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.93,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.94,
+          "category": "sdk"
+        },
+        "sha": "ec9f266897385ec02b7bae8abd1708f532df383a",
+        "evidenceUrl": "https://github.com/0xshikhar/jev-fuse/blob/ec9f266897385ec02b7bae8abd1708f532df383a/README.md",
+        "evidenceSha256": "ec5f345c94cfd7cc711189a74ad9455f72440565465b83c3c9133052edbf4fbe",
+        "evidenceLinks": [
+          {
+            "url": "https://github.com/0xshikhar/jev-fuse/blob/ec9f266897385ec02b7bae8abd1708f532df383a/skills/jev-fuse/SKILL.md",
+            "path": "skills/jev-fuse/SKILL.md",
+            "sha256": "38f1b579b303010b11636cbdaa1afe8ca72e48a200d7a022d9c0eab1fc43e388"
+          }
+        ],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-23T23:00:15.563Z"
+      }
+    }
+  },
+  {
+    "id": "gh-13-agentscope-ai-agentscope-java",
+    "type": "github",
+    "title": "agentscope-java",
+    "summary": "Build distributed, production-grade, long-running agents.",
+    "tags": [
+      "jev",
+      "adk",
+      "agent",
+      "agent-framework",
+      "agentic",
+      "agentic-ai",
+      "agentscope",
+      "ai"
+    ],
+    "category": "agents",
+    "url": "https://github.com/agentscope-ai/agentscope-java",
+    "sourceMeta": {
+      "repo": "agentscope-ai/agentscope-java",
+      "author": "agentscope-ai",
+      "stars": 6720,
+      "forks": 1757,
+      "language": "Java",
+      "githubIdentity": {
+        "databaseId": 1062297179,
+        "nodeId": "R_kgDOP1FeWw"
+      },
+      "date": "2025-09-23",
+      "jevAbout": 0.96,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.94,
+      "jevEvidence": {
+        "repo": "agentscope-ai/agentscope-java",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.96,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.94,
+          "category": "agents"
+        },
+        "sha": "56bce3d19beba7314531ab511b24b8ea100f7a6c",
+        "evidenceUrl": "https://github.com/agentscope-ai/agentscope-java/blob/56bce3d19beba7314531ab511b24b8ea100f7a6c/README.md",
+        "evidenceSha256": "136797a05ae72d7bf5a9cc37ca8e13135d55a45fc55a45854be41d89e4cbe138",
+        "evidenceLinks": [
+          {
+            "url": "https://github.com/agentscope-ai/agentscope-java/blob/56bce3d19beba7314531ab511b24b8ea100f7a6c/docs/v2.0.4/zh/blogs/jev-system-one-integration.md",
+            "path": "docs/v2.0.4/zh/blogs/jev-system-one-integration.md",
+            "sha256": "6eed3f622fa810300ad9598a997b63715d0edf8d67823d7e2438a9140bcdd5a5"
+          },
+          {
+            "url": "https://github.com/agentscope-ai/agentscope-java/blob/56bce3d19beba7314531ab511b24b8ea100f7a6c/docs/v2.1.0-beta2/en/docs/harness/jev/guides/client.md",
+            "path": "docs/v2.1.0-beta2/en/docs/harness/jev/guides/client.md",
+            "sha256": "246301b30d417bc5facd0bcf9428697990fa2092b07527fe9acbc64376282305"
+          }
+        ],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-23T23:00:15.563Z"
+      }
+    }
   }
 ]

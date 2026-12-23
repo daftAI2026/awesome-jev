@@ -175,6 +175,12 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/0xnatoshi/jev-codex-router" />
   </url>
   <url>
+    <loc>https://awesomejev.cc/projects/0xshikhar/jev-fuse</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/0xshikhar/jev-fuse" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/0xshikhar/jev-fuse" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/0xshikhar/jev-fuse" />
+  </url>
+  <url>
     <loc>https://awesomejev.cc/projects/0xstoneystark/roomtone</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/0xstoneystark/roomtone" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/0xstoneystark/roomtone" />
@@ -737,6 +743,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/agentiloop/typesafekit" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/agentiloop/typesafekit" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/agentiloop/typesafekit" />
+  </url>
+  <url>
+    <loc>https://awesomejev.cc/projects/agentscope-ai/agentscope-java</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/agentscope-ai/agentscope-java" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/agentscope-ai/agentscope-java" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/agentscope-ai/agentscope-java" />
   </url>
   <url>
     <loc>https://awesomejev.cc/projects/agricidaniel/gatekeeper</loc>
@@ -2635,6 +2647,12 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/bokuweb/omg" />
   </url>
   <url>
+    <loc>https://awesomejev.cc/projects/boldhu/sa-jev</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/boldhu/sa-jev" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/boldhu/sa-jev" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/boldhu/sa-jev" />
+  </url>
+  <url>
     <loc>https://awesomejev.cc/projects/boltdoggy/typesafe-docs-zh</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/boltdoggy/typesafe-docs-zh" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/boltdoggy/typesafe-docs-zh" />
@@ -3983,6 +4001,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/coriew/jevtest" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/coriew/jevtest" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/coriew/jevtest" />
+  </url>
+  <url>
+    <loc>https://awesomejev.cc/projects/cp-yu/gofate-</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/cp-yu/gofate-" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/cp-yu/gofate-" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/cp-yu/gofate-" />
   </url>
   <url>
     <loc>https://awesomejev.cc/projects/cpaczek/s1s</loc>
@@ -5519,6 +5543,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/eidos-space/eidos-smart-actions-plugin" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/eidos-space/eidos-smart-actions-plugin" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/eidos-space/eidos-smart-actions-plugin" />
+  </url>
+  <url>
+    <loc>https://awesomejev.cc/projects/eilinlux/system-one-talks-with-gemini-jev-lab</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/eilinlux/system-one-talks-with-gemini-jev-lab" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/eilinlux/system-one-talks-with-gemini-jev-lab" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/eilinlux/system-one-talks-with-gemini-jev-lab" />
   </url>
   <url>
     <loc>https://awesomejev.cc/projects/ejokey/lightjev</loc>
@@ -19573,6 +19603,12 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/v-modal/awesome-jev-tools" />
   </url>
   <url>
+    <loc>https://awesomejev.cc/projects/vahidkaargar/jade-decision-governance</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/vahidkaargar/jade-decision-governance" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/vahidkaargar/jade-decision-governance" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/vahidkaargar/jade-decision-governance" />
+  </url>
+  <url>
     <loc>https://awesomejev.cc/projects/valentynkit/awesome-jev-typesafe</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/valentynkit/awesome-jev-typesafe" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/valentynkit/awesome-jev-typesafe" />
@@ -20927,6 +20963,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/z761293629/pi-jev-helm" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/z761293629/pi-jev-helm" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/z761293629/pi-jev-helm" />
+  </url>
+  <url>
+    <loc>https://awesomejev.cc/projects/zachary-walters/jev-demo-land-or-water</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/zachary-walters/jev-demo-land-or-water" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/zachary-walters/jev-demo-land-or-water" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/zachary-walters/jev-demo-land-or-water" />
   </url>
   <url>
     <loc>https://awesomejev.cc/projects/zacharytgray/jev-claude-plugin</loc>
@@ -24691,6 +24733,12 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/nodejs" />
   </url>
   <url>
+    <loc>https://awesomejev.cc/tags/agentic-ai</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/agentic-ai" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/agentic-ai" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/agentic-ai" />
+  </url>
+  <url>
     <loc>https://awesomejev.cc/tags/automation</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/automation" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/automation" />
@@ -24707,12 +24755,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/mcp-server" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/mcp-server" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/mcp-server" />
-  </url>
-  <url>
-    <loc>https://awesomejev.cc/tags/agentic-ai</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/agentic-ai" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/agentic-ai" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/agentic-ai" />
   </url>
   <url>
     <loc>https://awesomejev.cc/tags/api-client</loc>
@@ -25429,6 +25471,12 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/triage" />
   </url>
   <url>
+    <loc>https://awesomejev.cc/tags/agent-safety</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/agent-safety" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/agent-safety" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/agent-safety" />
+  </url>
+  <url>
     <loc>https://awesomejev.cc/tags/ai-detection</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/ai-detection" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/ai-detection" />
@@ -25615,16 +25663,16 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/agent-evaluation" />
   </url>
   <url>
+    <loc>https://awesomejev.cc/tags/agent-framework</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/agent-framework" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/agent-framework" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/agent-framework" />
+  </url>
+  <url>
     <loc>https://awesomejev.cc/tags/agent-orchestration</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/agent-orchestration" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/agent-orchestration" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/agent-orchestration" />
-  </url>
-  <url>
-    <loc>https://awesomejev.cc/tags/agent-safety</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/agent-safety" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/agent-safety" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/agent-safety" />
   </url>
   <url>
     <loc>https://awesomejev.cc/tags/ai-engineering</loc>
@@ -25859,12 +25907,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/windows" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/windows" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/windows" />
-  </url>
-  <url>
-    <loc>https://awesomejev.cc/tags/agent-framework</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/agent-framework" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/agent-framework" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/agent-framework" />
   </url>
   <url>
     <loc>https://awesomejev.cc/tags/agentic-workflow</loc>
@@ -26135,6 +26177,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/adaptive-ui" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/adaptive-ui" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/adaptive-ui" />
+  </url>
+  <url>
+    <loc>https://awesomejev.cc/tags/adk</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/adk" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/adk" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/adk" />
   </url>
   <url>
     <loc>https://awesomejev.cc/tags/agent-routing</loc>
@@ -27049,6 +27097,12 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/0xnatoshi/jev-codex-router" />
   </url>
   <url>
+    <loc>https://awesomejev.cc/zh/projects/0xshikhar/jev-fuse</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/0xshikhar/jev-fuse" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/0xshikhar/jev-fuse" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/0xshikhar/jev-fuse" />
+  </url>
+  <url>
     <loc>https://awesomejev.cc/zh/projects/0xstoneystark/roomtone</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/0xstoneystark/roomtone" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/0xstoneystark/roomtone" />
@@ -27611,6 +27665,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/agentiloop/typesafekit" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/agentiloop/typesafekit" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/agentiloop/typesafekit" />
+  </url>
+  <url>
+    <loc>https://awesomejev.cc/zh/projects/agentscope-ai/agentscope-java</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/agentscope-ai/agentscope-java" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/agentscope-ai/agentscope-java" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/agentscope-ai/agentscope-java" />
   </url>
   <url>
     <loc>https://awesomejev.cc/zh/projects/agricidaniel/gatekeeper</loc>
@@ -29509,6 +29569,12 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/bokuweb/omg" />
   </url>
   <url>
+    <loc>https://awesomejev.cc/zh/projects/boldhu/sa-jev</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/boldhu/sa-jev" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/boldhu/sa-jev" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/boldhu/sa-jev" />
+  </url>
+  <url>
     <loc>https://awesomejev.cc/zh/projects/boltdoggy/typesafe-docs-zh</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/boltdoggy/typesafe-docs-zh" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/boltdoggy/typesafe-docs-zh" />
@@ -30857,6 +30923,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/coriew/jevtest" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/coriew/jevtest" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/coriew/jevtest" />
+  </url>
+  <url>
+    <loc>https://awesomejev.cc/zh/projects/cp-yu/gofate-</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/cp-yu/gofate-" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/cp-yu/gofate-" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/cp-yu/gofate-" />
   </url>
   <url>
     <loc>https://awesomejev.cc/zh/projects/cpaczek/s1s</loc>
@@ -32393,6 +32465,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/eidos-space/eidos-smart-actions-plugin" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/eidos-space/eidos-smart-actions-plugin" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/eidos-space/eidos-smart-actions-plugin" />
+  </url>
+  <url>
+    <loc>https://awesomejev.cc/zh/projects/eilinlux/system-one-talks-with-gemini-jev-lab</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/eilinlux/system-one-talks-with-gemini-jev-lab" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/eilinlux/system-one-talks-with-gemini-jev-lab" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/eilinlux/system-one-talks-with-gemini-jev-lab" />
   </url>
   <url>
     <loc>https://awesomejev.cc/zh/projects/ejokey/lightjev</loc>
@@ -46447,6 +46525,12 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/v-modal/awesome-jev-tools" />
   </url>
   <url>
+    <loc>https://awesomejev.cc/zh/projects/vahidkaargar/jade-decision-governance</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/vahidkaargar/jade-decision-governance" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/vahidkaargar/jade-decision-governance" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/vahidkaargar/jade-decision-governance" />
+  </url>
+  <url>
     <loc>https://awesomejev.cc/zh/projects/valentynkit/awesome-jev-typesafe</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/valentynkit/awesome-jev-typesafe" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/valentynkit/awesome-jev-typesafe" />
@@ -47801,6 +47885,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/z761293629/pi-jev-helm" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/z761293629/pi-jev-helm" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/z761293629/pi-jev-helm" />
+  </url>
+  <url>
+    <loc>https://awesomejev.cc/zh/projects/zachary-walters/jev-demo-land-or-water</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/zachary-walters/jev-demo-land-or-water" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/zachary-walters/jev-demo-land-or-water" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/zachary-walters/jev-demo-land-or-water" />
   </url>
   <url>
     <loc>https://awesomejev.cc/zh/projects/zacharytgray/jev-claude-plugin</loc>
@@ -51565,6 +51655,12 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/nodejs" />
   </url>
   <url>
+    <loc>https://awesomejev.cc/zh/tags/agentic-ai</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/agentic-ai" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/agentic-ai" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/agentic-ai" />
+  </url>
+  <url>
     <loc>https://awesomejev.cc/zh/tags/automation</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/automation" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/automation" />
@@ -51581,12 +51677,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/mcp-server" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/mcp-server" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/mcp-server" />
-  </url>
-  <url>
-    <loc>https://awesomejev.cc/zh/tags/agentic-ai</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/agentic-ai" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/agentic-ai" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/agentic-ai" />
   </url>
   <url>
     <loc>https://awesomejev.cc/zh/tags/api-client</loc>
@@ -52303,6 +52393,12 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/triage" />
   </url>
   <url>
+    <loc>https://awesomejev.cc/zh/tags/agent-safety</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/agent-safety" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/agent-safety" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/agent-safety" />
+  </url>
+  <url>
     <loc>https://awesomejev.cc/zh/tags/ai-detection</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/ai-detection" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/ai-detection" />
@@ -52489,16 +52585,16 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/agent-evaluation" />
   </url>
   <url>
+    <loc>https://awesomejev.cc/zh/tags/agent-framework</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/agent-framework" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/agent-framework" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/agent-framework" />
+  </url>
+  <url>
     <loc>https://awesomejev.cc/zh/tags/agent-orchestration</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/agent-orchestration" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/agent-orchestration" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/agent-orchestration" />
-  </url>
-  <url>
-    <loc>https://awesomejev.cc/zh/tags/agent-safety</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/agent-safety" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/agent-safety" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/agent-safety" />
   </url>
   <url>
     <loc>https://awesomejev.cc/zh/tags/ai-engineering</loc>
@@ -52733,12 +52829,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/windows" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/windows" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/windows" />
-  </url>
-  <url>
-    <loc>https://awesomejev.cc/zh/tags/agent-framework</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/agent-framework" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/agent-framework" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/agent-framework" />
   </url>
   <url>
     <loc>https://awesomejev.cc/zh/tags/agentic-workflow</loc>
@@ -53009,6 +53099,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/adaptive-ui" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/adaptive-ui" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/adaptive-ui" />
+  </url>
+  <url>
+    <loc>https://awesomejev.cc/zh/tags/adk</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/adk" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/adk" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/adk" />
   </url>
   <url>
     <loc>https://awesomejev.cc/zh/tags/agent-routing</loc>
@@ -53923,6 +54019,12 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/0xnatoshi/jev-codex-router" />
   </url>
   <url>
+    <loc>https://awesomejev.cc/ja/projects/0xshikhar/jev-fuse</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/0xshikhar/jev-fuse" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/0xshikhar/jev-fuse" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/0xshikhar/jev-fuse" />
+  </url>
+  <url>
     <loc>https://awesomejev.cc/ja/projects/0xstoneystark/roomtone</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/0xstoneystark/roomtone" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/0xstoneystark/roomtone" />
@@ -54485,6 +54587,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/agentiloop/typesafekit" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/agentiloop/typesafekit" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/agentiloop/typesafekit" />
+  </url>
+  <url>
+    <loc>https://awesomejev.cc/ja/projects/agentscope-ai/agentscope-java</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/agentscope-ai/agentscope-java" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/agentscope-ai/agentscope-java" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/agentscope-ai/agentscope-java" />
   </url>
   <url>
     <loc>https://awesomejev.cc/ja/projects/agricidaniel/gatekeeper</loc>
@@ -56383,6 +56491,12 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/bokuweb/omg" />
   </url>
   <url>
+    <loc>https://awesomejev.cc/ja/projects/boldhu/sa-jev</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/boldhu/sa-jev" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/boldhu/sa-jev" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/boldhu/sa-jev" />
+  </url>
+  <url>
     <loc>https://awesomejev.cc/ja/projects/boltdoggy/typesafe-docs-zh</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/boltdoggy/typesafe-docs-zh" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/boltdoggy/typesafe-docs-zh" />
@@ -57731,6 +57845,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/coriew/jevtest" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/coriew/jevtest" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/coriew/jevtest" />
+  </url>
+  <url>
+    <loc>https://awesomejev.cc/ja/projects/cp-yu/gofate-</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/cp-yu/gofate-" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/cp-yu/gofate-" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/cp-yu/gofate-" />
   </url>
   <url>
     <loc>https://awesomejev.cc/ja/projects/cpaczek/s1s</loc>
@@ -59267,6 +59387,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/eidos-space/eidos-smart-actions-plugin" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/eidos-space/eidos-smart-actions-plugin" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/eidos-space/eidos-smart-actions-plugin" />
+  </url>
+  <url>
+    <loc>https://awesomejev.cc/ja/projects/eilinlux/system-one-talks-with-gemini-jev-lab</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/eilinlux/system-one-talks-with-gemini-jev-lab" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/eilinlux/system-one-talks-with-gemini-jev-lab" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/eilinlux/system-one-talks-with-gemini-jev-lab" />
   </url>
   <url>
     <loc>https://awesomejev.cc/ja/projects/ejokey/lightjev</loc>
@@ -73321,6 +73447,12 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/v-modal/awesome-jev-tools" />
   </url>
   <url>
+    <loc>https://awesomejev.cc/ja/projects/vahidkaargar/jade-decision-governance</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/vahidkaargar/jade-decision-governance" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/vahidkaargar/jade-decision-governance" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/vahidkaargar/jade-decision-governance" />
+  </url>
+  <url>
     <loc>https://awesomejev.cc/ja/projects/valentynkit/awesome-jev-typesafe</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/valentynkit/awesome-jev-typesafe" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/valentynkit/awesome-jev-typesafe" />
@@ -74675,6 +74807,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/z761293629/pi-jev-helm" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/z761293629/pi-jev-helm" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/z761293629/pi-jev-helm" />
+  </url>
+  <url>
+    <loc>https://awesomejev.cc/ja/projects/zachary-walters/jev-demo-land-or-water</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/zachary-walters/jev-demo-land-or-water" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/zachary-walters/jev-demo-land-or-water" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/zachary-walters/jev-demo-land-or-water" />
   </url>
   <url>
     <loc>https://awesomejev.cc/ja/projects/zacharytgray/jev-claude-plugin</loc>
@@ -78439,6 +78577,12 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/nodejs" />
   </url>
   <url>
+    <loc>https://awesomejev.cc/ja/tags/agentic-ai</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/agentic-ai" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/agentic-ai" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/agentic-ai" />
+  </url>
+  <url>
     <loc>https://awesomejev.cc/ja/tags/automation</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/automation" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/automation" />
@@ -78455,12 +78599,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/mcp-server" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/mcp-server" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/mcp-server" />
-  </url>
-  <url>
-    <loc>https://awesomejev.cc/ja/tags/agentic-ai</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/agentic-ai" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/agentic-ai" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/agentic-ai" />
   </url>
   <url>
     <loc>https://awesomejev.cc/ja/tags/api-client</loc>
@@ -79177,6 +79315,12 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/triage" />
   </url>
   <url>
+    <loc>https://awesomejev.cc/ja/tags/agent-safety</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/agent-safety" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/agent-safety" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/agent-safety" />
+  </url>
+  <url>
     <loc>https://awesomejev.cc/ja/tags/ai-detection</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/ai-detection" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/ai-detection" />
@@ -79363,16 +79507,16 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/agent-evaluation" />
   </url>
   <url>
+    <loc>https://awesomejev.cc/ja/tags/agent-framework</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/agent-framework" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/agent-framework" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/agent-framework" />
+  </url>
+  <url>
     <loc>https://awesomejev.cc/ja/tags/agent-orchestration</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/agent-orchestration" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/agent-orchestration" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/agent-orchestration" />
-  </url>
-  <url>
-    <loc>https://awesomejev.cc/ja/tags/agent-safety</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/agent-safety" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/agent-safety" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/agent-safety" />
   </url>
   <url>
     <loc>https://awesomejev.cc/ja/tags/ai-engineering</loc>
@@ -79607,12 +79751,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/windows" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/windows" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/windows" />
-  </url>
-  <url>
-    <loc>https://awesomejev.cc/ja/tags/agent-framework</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/agent-framework" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/agent-framework" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/agent-framework" />
   </url>
   <url>
     <loc>https://awesomejev.cc/ja/tags/agentic-workflow</loc>
@@ -79883,6 +80021,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/adaptive-ui" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/adaptive-ui" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/adaptive-ui" />
+  </url>
+  <url>
+    <loc>https://awesomejev.cc/ja/tags/adk</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/tags/adk" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/tags/adk" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/tags/adk" />
   </url>
   <url>
     <loc>https://awesomejev.cc/ja/tags/agent-routing</loc>
