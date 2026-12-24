@@ -1,17 +1,17 @@
 {
   "status": "partial",
-  "baselineSha": "594394a69676dabb77231ed196ff2a45aeba8026",
-  "at": "2026-12-24T07:21:38.199Z",
-  "totalProjects": 3705,
+  "baselineSha": "0f109e12396cf6c80a7de03425a0a3a974ded438",
+  "at": "2026-12-24T19:29:43.365Z",
+  "totalProjects": 3706,
   "metadata": {
-    "ok": 3537,
+    "ok": 3538,
     "failed": 168,
     "batches": 76,
     "cost": 76,
-    "other": 3605,
+    "other": 3606,
     "remaining": 168,
-    "attempted": 3705,
-    "fresh": 3537,
+    "attempted": 3706,
+    "fresh": 3538,
     "unavailable": 168,
     "deferredRemaining": 0,
     "top100": {
@@ -22,7 +22,18 @@
         "alex314618-create/jevrev"
       ]
     },
-    "resolved": []
+    "resolved": [
+      {
+        "from": "g0runmezadam/what-is-jev",
+        "to": "tunahanshn09/what-is-jev",
+        "databaseId": 1378007307
+      },
+      {
+        "from": "tacticodotai/jevbridge",
+        "to": "tacticodotsi/jevbridge",
+        "databaseId": 1375279784
+      }
+    ]
   },
   "receipts": [
     {
@@ -867,8 +878,8 @@
     }
   ],
   "lifecycle": {
-    "migrated": 0,
-    "review": 1,
+    "migrated": 2,
+    "review": 0,
     "unavailable": 0,
     "restored": 0,
     "checked": 50

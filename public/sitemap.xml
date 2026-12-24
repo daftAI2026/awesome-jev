@@ -6589,12 +6589,6 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/fz2000/android-jev" />
   </url>
   <url>
-    <loc>https://awesomejev.cc/projects/g0runmezadam/what-is-jev</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/g0runmezadam/what-is-jev" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/g0runmezadam/what-is-jev" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/g0runmezadam/what-is-jev" />
-  </url>
-  <url>
     <loc>https://awesomejev.cc/projects/gab-25/mtg_gauntlet</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/gab-25/mtg_gauntlet" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/gab-25/mtg_gauntlet" />
@@ -18283,10 +18277,10 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/tachizawa/house_racing" />
   </url>
   <url>
-    <loc>https://awesomejev.cc/projects/tacticodotai/jevbridge</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/tacticodotai/jevbridge" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/tacticodotai/jevbridge" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/tacticodotai/jevbridge" />
+    <loc>https://awesomejev.cc/projects/tacticodotsi/jevbridge</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/tacticodotsi/jevbridge" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/tacticodotsi/jevbridge" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/tacticodotsi/jevbridge" />
   </url>
   <url>
     <loc>https://awesomejev.cc/projects/taifoon-io/jev</loc>
@@ -19271,6 +19265,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/tunacetinkaya/jev-ai" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/tunacetinkaya/jev-ai" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/tunacetinkaya/jev-ai" />
+  </url>
+  <url>
+    <loc>https://awesomejev.cc/projects/tunahanshn09/what-is-jev</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/tunahanshn09/what-is-jev" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/tunahanshn09/what-is-jev" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/tunahanshn09/what-is-jev" />
   </url>
   <url>
     <loc>https://awesomejev.cc/projects/turenlabs/jast</loc>
@@ -33535,12 +33535,6 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/fz2000/android-jev" />
   </url>
   <url>
-    <loc>https://awesomejev.cc/zh/projects/g0runmezadam/what-is-jev</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/g0runmezadam/what-is-jev" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/g0runmezadam/what-is-jev" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/g0runmezadam/what-is-jev" />
-  </url>
-  <url>
     <loc>https://awesomejev.cc/zh/projects/gab-25/mtg_gauntlet</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/gab-25/mtg_gauntlet" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/gab-25/mtg_gauntlet" />
@@ -45229,10 +45223,10 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/tachizawa/house_racing" />
   </url>
   <url>
-    <loc>https://awesomejev.cc/zh/projects/tacticodotai/jevbridge</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/tacticodotai/jevbridge" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/tacticodotai/jevbridge" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/tacticodotai/jevbridge" />
+    <loc>https://awesomejev.cc/zh/projects/tacticodotsi/jevbridge</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/tacticodotsi/jevbridge" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/tacticodotsi/jevbridge" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/tacticodotsi/jevbridge" />
   </url>
   <url>
     <loc>https://awesomejev.cc/zh/projects/taifoon-io/jev</loc>
@@ -46217,6 +46211,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/tunacetinkaya/jev-ai" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/tunacetinkaya/jev-ai" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/tunacetinkaya/jev-ai" />
+  </url>
+  <url>
+    <loc>https://awesomejev.cc/zh/projects/tunahanshn09/what-is-jev</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/tunahanshn09/what-is-jev" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/tunahanshn09/what-is-jev" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/tunahanshn09/what-is-jev" />
   </url>
   <url>
     <loc>https://awesomejev.cc/zh/projects/turenlabs/jast</loc>
@@ -60481,12 +60481,6 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/fz2000/android-jev" />
   </url>
   <url>
-    <loc>https://awesomejev.cc/ja/projects/g0runmezadam/what-is-jev</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/g0runmezadam/what-is-jev" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/g0runmezadam/what-is-jev" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/g0runmezadam/what-is-jev" />
-  </url>
-  <url>
     <loc>https://awesomejev.cc/ja/projects/gab-25/mtg_gauntlet</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/gab-25/mtg_gauntlet" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/gab-25/mtg_gauntlet" />
@@ -72175,10 +72169,10 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/tachizawa/house_racing" />
   </url>
   <url>
-    <loc>https://awesomejev.cc/ja/projects/tacticodotai/jevbridge</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/tacticodotai/jevbridge" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/tacticodotai/jevbridge" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/tacticodotai/jevbridge" />
+    <loc>https://awesomejev.cc/ja/projects/tacticodotsi/jevbridge</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/tacticodotsi/jevbridge" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/tacticodotsi/jevbridge" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/tacticodotsi/jevbridge" />
   </url>
   <url>
     <loc>https://awesomejev.cc/ja/projects/taifoon-io/jev</loc>
@@ -73163,6 +73157,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/tunacetinkaya/jev-ai" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/tunacetinkaya/jev-ai" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/tunacetinkaya/jev-ai" />
+  </url>
+  <url>
+    <loc>https://awesomejev.cc/ja/projects/tunahanshn09/what-is-jev</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/tunahanshn09/what-is-jev" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/tunahanshn09/what-is-jev" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/tunahanshn09/what-is-jev" />
   </url>
   <url>
     <loc>https://awesomejev.cc/ja/projects/turenlabs/jast</loc>
