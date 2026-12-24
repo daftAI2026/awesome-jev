@@ -8713,5 +8713,20 @@
     "reason": null,
     "originalUrl": "https://x.com/SenseTime_AI/status/2135710408065339429",
     "aihotUrl": "https://aihot.news/items/hht637yzhvkm4q1jq6aoefips"
+  },
+  {
+    "id": "xin83o19roiyft3pzpq2rwix9",
+    "title": "蚂蚁 inclusionAI 发布 Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1 合并模型",
+    "originalTitle": "inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1",
+    "summary": "蚂蚁 inclusionAI 发布 Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1，通过 ModuleFit 将 16 个基于 Qwen3.5-0.8B 的 Apache-2.0 开源专家模型合并为单个 1.75 GB bfloat16 checkpoint，无需重训练、无推理开销。",
+    "sourceName": "蚂蚁 inclusionAI：HuggingFace 新模型",
+    "publishedAt": "2026-12-24T22:54:27.000Z",
+    "discoveredAt": "2026-12-24T23:05:16.668Z",
+    "category": "ai-models",
+    "score": 45,
+    "selected": false,
+    "reason": null,
+    "originalUrl": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1",
+    "aihotUrl": "https://aihot.news/items/xin83o19roiyft3pzpq2rwix9"
   }
 ]
