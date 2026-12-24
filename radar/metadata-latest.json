@@ -1,7 +1,7 @@
 {
   "status": "partial",
-  "baselineSha": "9be5657b6d4e2c7c4cb95c66fc6997e4c0ba5d7b",
-  "at": "2026-12-23T23:42:42.365Z",
+  "baselineSha": "594394a69676dabb77231ed196ff2a45aeba8026",
+  "at": "2026-12-24T07:21:38.199Z",
   "totalProjects": 3705,
   "metadata": {
     "ok": 3537,
@@ -22,13 +22,7 @@
         "alex314618-create/jevrev"
       ]
     },
-    "resolved": [
-      {
-        "from": "janmm97/quickverdict",
-        "to": "janmm97/jupiter",
-        "databaseId": 1463076305
-      }
-    ]
+    "resolved": []
   },
   "receipts": [
     {
@@ -873,8 +867,8 @@
     }
   ],
   "lifecycle": {
-    "migrated": 1,
-    "review": 0,
+    "migrated": 0,
+    "review": 1,
     "unavailable": 0,
     "restored": 0,
     "checked": 50
