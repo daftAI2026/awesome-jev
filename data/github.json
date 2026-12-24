@@ -202499,5 +202499,53 @@
         "checkedAt": "2026-12-23T23:00:15.563Z"
       }
     }
+  },
+  {
+    "id": "gh-10-senna-lang-bonsai-4b-system-one",
+    "type": "github",
+    "title": "bonsai-4b-system-one",
+    "summary": "Lightweight System One model for edge devices: tree-masked multi-question inference on frozen Ternary-Bonsai-4B (MLX/PyTorch)",
+    "tags": [
+      "apple-silicon",
+      "bonsai",
+      "classification",
+      "decision-model",
+      "huggingface",
+      "jev",
+      "mlx",
+      "python"
+    ],
+    "category": "alternatives",
+    "url": "https://github.com/senna-lang/bonsai-4b-system-one",
+    "sourceMeta": {
+      "repo": "senna-lang/bonsai-4b-system-one",
+      "author": "senna-lang",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "githubIdentity": {
+        "databaseId": 1406474096,
+        "nodeId": "R_kgDOU9UXcA"
+      },
+      "date": "2026-10-05",
+      "jevAbout": 0.91,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.91,
+      "jevEvidence": {
+        "repo": "senna-lang/bonsai-4b-system-one",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.91,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.91,
+          "category": "alternatives"
+        },
+        "sha": "d69272a7147824ee9efdfbd2076e0fb52a75e9db",
+        "evidenceUrl": "https://github.com/senna-lang/bonsai-4b-system-one/blob/d69272a7147824ee9efdfbd2076e0fb52a75e9db/README.md",
+        "evidenceSha256": "af0f5c1d40a777c0cfa8604daeac302090247f28e733a3267ce1d25ea1677cc6",
+        "model": "jev-latest",
+        "checkedAt": "2026-12-24T10:55:30.630Z"
+      }
+    }
   }
 ]
