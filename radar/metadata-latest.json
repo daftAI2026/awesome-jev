@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "baselineSha": "0f109e12396cf6c80a7de03425a0a3a974ded438",
-  "at": "2026-12-24T19:29:43.365Z",
-  "totalProjects": 3706,
+  "baselineSha": "867db0518f0a6c2e892cdc2eee77c8f04a75962f",
+  "at": "2026-12-25T07:37:51.525Z",
+  "totalProjects": 3744,
   "metadata": {
-    "ok": 3538,
-    "failed": 168,
+    "ok": 3575,
+    "failed": 169,
     "batches": 76,
     "cost": 76,
-    "other": 3606,
-    "remaining": 168,
-    "attempted": 3706,
-    "fresh": 3538,
-    "unavailable": 168,
+    "other": 3644,
+    "remaining": 169,
+    "attempted": 3744,
+    "fresh": 3575,
+    "unavailable": 169,
     "deferredRemaining": 0,
     "top100": {
       "ok": 99,
@@ -22,18 +22,7 @@
         "alex314618-create/jevrev"
       ]
     },
-    "resolved": [
-      {
-        "from": "g0runmezadam/what-is-jev",
-        "to": "tunahanshn09/what-is-jev",
-        "databaseId": 1378007307
-      },
-      {
-        "from": "tacticodotai/jevbridge",
-        "to": "tacticodotsi/jevbridge",
-        "databaseId": 1375279784
-      }
-    ]
+    "resolved": []
   },
   "receipts": [
     {
@@ -114,6 +103,11 @@
     {
       "id": "gh-10-kenhuangus-jev-usecases",
       "repo": "kenhuangus/jev-usecases",
+      "reason": "github-unavailable-repository"
+    },
+    {
+      "id": "gh-13-lalitsonawane-jev-one-system",
+      "repo": "lalitsonawane/jev-one-system",
       "reason": "github-unavailable-repository"
     },
     {
@@ -878,7 +872,7 @@
     }
   ],
   "lifecycle": {
-    "migrated": 2,
+    "migrated": 0,
     "review": 0,
     "unavailable": 0,
     "restored": 0,
