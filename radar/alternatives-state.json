@@ -413,7 +413,7 @@
         "checkedAt": "2026-11-05T01:48:37.461Z"
       },
       "retryAt": "2026-12-25T20:03:08.489Z",
-      "stars": 36507
+      "stars": 36508
     },
     "pai-cuhk/sleepjev": {
       "status": "review",
@@ -753,7 +753,7 @@
         "checkedAt": "2026-12-18T20:03:08.489Z"
       },
       "retryAt": "2026-12-25T20:03:08.489Z",
-      "stars": 1659,
+      "stars": 1660,
       "reviewFingerprint": "4b21254181f11cf1e43162da7a1d33b06f14a197c4fded4fd29482139282f1b8",
       "modelReviewedAt": "2026-12-11T11:09:26.388Z"
     },
@@ -4387,7 +4387,7 @@
       "status": "review",
       "discoveredAt": "2026-10-29T10:25:20.732Z",
       "attempts": 8,
-      "stars": 963,
+      "stars": 964,
       "checkedAt": "2026-12-18T20:03:08.489Z",
       "lastReview": {
         "repo": "valen-team/valen",
@@ -5028,7 +5028,7 @@
       "status": "review",
       "discoveredAt": "2026-11-27T23:44:39.009Z",
       "attempts": 4,
-      "stars": 632,
+      "stars": 633,
       "checkedAt": "2026-12-19T09:38:39.384Z",
       "lastReview": {
         "repo": "omnijev/flide",
