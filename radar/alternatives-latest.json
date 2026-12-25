@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-25T01:49:14.611Z",
+  "at": "2026-12-25T11:05:41.311Z",
   "model": "jev-latest",
   "status": "partial",
   "sources": [
@@ -20,12 +20,35 @@
     "ok": 0,
     "failed": 0
   },
-  "reviewed": 0,
+  "reviewed": 2,
   "added": 0,
   "pending": 254,
   "overflow": 0,
   "evicted": 0,
-  "receipts": [],
+  "receipts": [
+    {
+      "repo": "angel291592/dsh-myintent",
+      "status": "review",
+      "score": {
+        "jevAbout": 0.03,
+        "jevKeep": "review",
+        "jevKeepConfidence": 0.25,
+        "category": "other",
+        "needsReview": true,
+        "conflictingEvidence": false
+      },
+      "sha": "3aad8ffc6753a5564080447ccbecb0e452e727a5",
+      "evidenceUrl": "https://github.com/angel291592/dsh-myintent/blob/3aad8ffc6753a5564080447ccbecb0e452e727a5/README.md",
+      "evidenceSha256": "e40ee96ce1381206ae12ac75a8d5cd0d15f4a5fa01b5a0d91680c6866e28b624",
+      "model": "jev-latest",
+      "checkedAt": "2026-12-25T11:05:41.311Z"
+    },
+    {
+      "repo": "sabbiriron/laya",
+      "status": "error",
+      "reason": "github-invalid-readme"
+    }
+  ],
   "identity": {
     "ok": 0,
     "failed": 0,
@@ -42,5 +65,8 @@
     "drop": 0,
     "buffered": 0
   },
-  "totalProjects": 3740
+  "totalProjects": 3744,
+  "publication": {
+    "rebasedOn": "7ac4dc5f72a7eeb6b24bc0148605e29ca7f8eda6"
+  }
 }

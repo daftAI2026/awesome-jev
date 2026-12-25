@@ -413,7 +413,7 @@
         "checkedAt": "2026-11-05T01:48:37.461Z"
       },
       "retryAt": "2026-12-25T20:03:08.489Z",
-      "stars": 36508
+      "stars": 36517
     },
     "pai-cuhk/sleepjev": {
       "status": "review",
@@ -1121,7 +1121,7 @@
         "checkedAt": "2026-12-18T20:03:08.489Z"
       },
       "retryAt": "2026-12-25T20:03:08.489Z",
-      "stars": 8409
+      "stars": 8412
     },
     "rotsl/layaagent": {
       "status": "error",
@@ -5028,7 +5028,7 @@
       "status": "review",
       "discoveredAt": "2026-11-27T23:44:39.009Z",
       "attempts": 4,
-      "stars": 633,
+      "stars": 635,
       "checkedAt": "2026-12-19T09:38:39.384Z",
       "lastReview": {
         "repo": "omnijev/flide",
@@ -5392,29 +5392,29 @@
     "angel291592/dsh-myintent": {
       "status": "review",
       "discoveredAt": "2026-12-18T10:03:00.817Z",
-      "attempts": 1,
+      "attempts": 2,
       "stars": 122,
-      "checkedAt": "2026-12-18T10:03:00.817Z",
+      "checkedAt": "2026-12-25T11:05:41.311Z",
       "lastReview": {
         "repo": "angel291592/dsh-myintent",
         "status": "review",
         "score": {
-          "jevAbout": 0.04,
+          "jevAbout": 0.03,
           "jevKeep": "review",
-          "jevKeepConfidence": 0.19,
+          "jevKeepConfidence": 0.25,
           "category": "other",
           "needsReview": true,
           "conflictingEvidence": false
         },
-        "sha": "20b7aec03f94523e57f4ac265cadee2222b0a315",
-        "evidenceUrl": "https://github.com/angel291592/dsh-myintent/blob/20b7aec03f94523e57f4ac265cadee2222b0a315/README.md",
-        "evidenceSha256": "9da1dc4e0db072ba4acc16af268f7ec8742987ee4e05147ab9fad0a5c4ce39ce",
+        "sha": "3aad8ffc6753a5564080447ccbecb0e452e727a5",
+        "evidenceUrl": "https://github.com/angel291592/dsh-myintent/blob/3aad8ffc6753a5564080447ccbecb0e452e727a5/README.md",
+        "evidenceSha256": "e40ee96ce1381206ae12ac75a8d5cd0d15f4a5fa01b5a0d91680c6866e28b624",
         "model": "jev-latest",
-        "checkedAt": "2026-12-18T10:03:00.817Z"
+        "checkedAt": "2026-12-25T11:05:41.311Z"
       },
-      "retryAt": "2026-12-25T10:03:00.817Z",
-      "reviewFingerprint": "796aee04881cddef6e5dce9aad8f5d2dd367f0b92f711baf2fc6218ae330536f",
-      "modelReviewedAt": "2026-12-18T10:03:00.817Z"
+      "retryAt": "2027-01-01T11:05:41.311Z",
+      "reviewFingerprint": "7192b16c1eefd57f0c507c470a983a25ad681b2c738635669ee28469b7e14c9d",
+      "modelReviewedAt": "2026-12-25T11:05:41.311Z"
     },
     "smolnikov-k/migom": {
       "status": "review",
@@ -5532,10 +5532,10 @@
     "sabbiriron/laya": {
       "status": "error",
       "discoveredAt": "2026-12-24T10:55:30.630Z",
-      "attempts": 1,
+      "attempts": 2,
       "stars": 0,
-      "checkedAt": "2026-12-24T10:55:30.630Z",
-      "retryAt": "2026-12-25T10:55:30.630Z"
+      "checkedAt": "2026-12-25T11:05:41.311Z",
+      "retryAt": "2026-12-27T11:05:41.311Z"
     }
   },
   "nextReviewLane": "pending"
