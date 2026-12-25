@@ -8728,5 +8728,20 @@
     "reason": null,
     "originalUrl": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-16in1",
     "aihotUrl": "https://aihot.news/items/xin83o19roiyft3pzpq2rwix9"
+  },
+  {
+    "id": "djwctac1ib2d36j6grxc2w7jm",
+    "title": "蚂蚁 inclusionAI 开源 Cyber-Jev-Bench 安全决策基准",
+    "originalTitle": "inclusionAI/cyber-jev-bench",
+    "summary": "蚂蚁 inclusionAI 在 GitHub 开源 Cyber-Jev-Bench 安全决策基准，分 Text 与 Vision 两条独立排名赛道，含 200 多项安全决策任务，覆盖端点、网络、应用、身份、供应链、数据及 AI Agent 安全七大领域。",
+    "sourceName": "蚂蚁 inclusionAI：GitHub 新仓库",
+    "publishedAt": "2026-12-24T03:32:31.000Z",
+    "discoveredAt": "2026-12-25T08:17:06.974Z",
+    "category": "paper",
+    "score": 42,
+    "selected": false,
+    "reason": null,
+    "originalUrl": "https://github.com/inclusionAI/cyber-jev-bench",
+    "aihotUrl": "https://aihot.news/items/djwctac1ib2d36j6grxc2w7jm"
   }
 ]
