@@ -12,7 +12,7 @@
     ],
     "url": "https://github.com/browser-use/jev-ultrafast",
     "sourceMeta": {
-      "stars": 25125,
+      "stars": 25129,
       "forks": 1924,
       "language": "Python",
       "author": "browser-use",
@@ -155,7 +155,7 @@
     "url": "https://github.com/jarrodwatts/jev-trader",
     "sourceMeta": {
       "stars": 3183,
-      "forks": 602,
+      "forks": 601,
       "language": "TypeScript",
       "author": "jarrodwatts",
       "repo": "jarrodwatts/jev-trader",
@@ -2133,7 +2133,7 @@
     ],
     "url": "https://github.com/Mapika/decider",
     "sourceMeta": {
-      "stars": 1045,
+      "stars": 1046,
       "forks": 57,
       "language": "Python",
       "author": "Mapika",
@@ -7069,7 +7069,7 @@
     ],
     "url": "https://github.com/sgoedecke/system-one",
     "sourceMeta": {
-      "stars": 40,
+      "stars": 39,
       "forks": 6,
       "language": "Python",
       "author": "sgoedecke",
@@ -20413,7 +20413,7 @@
     "sourceMeta": {
       "repo": "bgrablin/hermes-switchyard",
       "author": "bgrablin",
-      "stars": 13,
+      "stars": 14,
       "forks": 4,
       "language": "Python",
       "date": "2026-09-18",
@@ -28782,7 +28782,7 @@
     "sourceMeta": {
       "repo": "jaredpalmer/kev",
       "author": "jaredpalmer",
-      "stars": 10989,
+      "stars": 10992,
       "forks": 771,
       "language": "Python",
       "date": "2026-09-17",
@@ -31017,7 +31017,7 @@
     "sourceMeta": {
       "repo": "LeddoEngano/jev-eyes",
       "author": "LeddoEngano",
-      "stars": 1,
+      "stars": 2,
       "forks": 0,
       "language": "Python",
       "date": "2026-09-20",
@@ -38692,7 +38692,7 @@
     "sourceMeta": {
       "repo": "socai-io/jev-social",
       "author": "socai-io",
-      "stars": 253,
+      "stars": 254,
       "forks": 45,
       "language": "JavaScript",
       "date": "2026-09-18",
@@ -59208,7 +59208,7 @@
     "sourceMeta": {
       "repo": "autonomous-ai/openharness",
       "author": "autonomous-ai",
-      "stars": 1612,
+      "stars": 1613,
       "forks": 174,
       "language": "TypeScript",
       "date": "2026-08-04",
@@ -60482,7 +60482,7 @@
     "sourceMeta": {
       "repo": "jerryjliu/docjev",
       "author": "jerryjliu",
-      "stars": 569,
+      "stars": 570,
       "forks": 40,
       "language": "Python",
       "date": "2026-09-19",
@@ -63371,8 +63371,8 @@
     "sourceMeta": {
       "repo": "langchain-ai/langchainjs",
       "author": "langchain-ai",
-      "stars": 18411,
-      "forks": 3558,
+      "stars": 18410,
+      "forks": 3560,
       "language": "TypeScript",
       "date": "2023-02-06",
       "jevAbout": 0.97,
@@ -65032,7 +65032,7 @@
     "sourceMeta": {
       "repo": "tamaratran/fast-jev-compaction",
       "author": "tamaratran",
-      "stars": 8079,
+      "stars": 8080,
       "forks": 598,
       "language": "TypeScript",
       "date": "2026-09-17",
@@ -74284,7 +74284,7 @@
     "sourceMeta": {
       "repo": "AgriciDaniel/jev-seo",
       "author": "AgriciDaniel",
-      "stars": 1141,
+      "stars": 1142,
       "forks": 159,
       "language": "Python",
       "date": "2026-09-22",
@@ -87874,7 +87874,7 @@
     "sourceMeta": {
       "repo": "ThinkFlowLab/system1-agents",
       "author": "ThinkFlowLab",
-      "stars": 186,
+      "stars": 187,
       "forks": 28,
       "language": "Python",
       "date": "2026-09-22",
@@ -95474,8 +95474,8 @@
     "sourceMeta": {
       "repo": "ComposioHQ/composio",
       "author": "ComposioHQ",
-      "stars": 31761,
-      "forks": 5063,
+      "stars": 31762,
+      "forks": 5062,
       "language": "TypeScript",
       "date": "2024-02-23",
       "jevAbout": 0.95,
@@ -96889,8 +96889,8 @@
     "sourceMeta": {
       "repo": "pydantic/pydantic-ai",
       "author": "pydantic",
-      "stars": 21952,
-      "forks": 3604,
+      "stars": 21953,
+      "forks": 3606,
       "language": "Python",
       "date": "2024-06-21",
       "jevAbout": 0.96,
@@ -105011,7 +105011,7 @@
       "repo": "tomerglick57/Jevstiller",
       "author": "tomerglick57",
       "stars": 95,
-      "forks": 14,
+      "forks": 15,
       "language": "Python",
       "date": "2026-09-21",
       "jevAbout": 0.92,
@@ -120142,7 +120142,7 @@
     "sourceMeta": {
       "repo": "jev-chat/jev-chat-jarvis",
       "author": "jev-chat",
-      "stars": 8743,
+      "stars": 8745,
       "forks": 1374,
       "language": "Kotlin",
       "date": "2026-09-21",
@@ -130073,7 +130073,7 @@
     "sourceMeta": {
       "repo": "Effect-TS/effect",
       "author": "Effect-TS",
-      "stars": 18053,
+      "stars": 18054,
       "forks": 1042,
       "language": "TypeScript",
       "date": "2019-11-13",
@@ -130902,8 +130902,8 @@
     "sourceMeta": {
       "repo": "trycua/cua",
       "author": "trycua",
-      "stars": 37151,
-      "forks": 2828,
+      "stars": 37156,
+      "forks": 2830,
       "language": "Rust",
       "githubIdentity": {
         "databaseId": 925270205,
@@ -134254,7 +134254,7 @@
       "repo": "mertkayacs/jevalt",
       "author": "mertkayacs",
       "stars": 41,
-      "forks": 22,
+      "forks": 21,
       "language": "Python",
       "githubIdentity": {
         "databaseId": 1399243662,
@@ -148936,7 +148936,7 @@
     "sourceMeta": {
       "repo": "BudEcosystem/Bud-Decision-Studio",
       "author": "BudEcosystem",
-      "stars": 83,
+      "stars": 84,
       "forks": 10,
       "language": "HTML",
       "githubIdentity": {
@@ -165750,7 +165750,7 @@
       "repo": "mertkayacs/jevoss",
       "author": "mertkayacs",
       "stars": 9,
-      "forks": 24,
+      "forks": 26,
       "language": "Python",
       "githubIdentity": {
         "databaseId": 1399092374,
@@ -176361,8 +176361,8 @@
     "sourceMeta": {
       "repo": "PrefectHQ/fastmcp",
       "author": "PrefectHQ",
-      "stars": 29130,
-      "forks": 2824,
+      "stars": 29132,
+      "forks": 2828,
       "language": "Python",
       "githubIdentity": {
         "databaseId": 896296825,
@@ -199486,7 +199486,7 @@
     "sourceMeta": {
       "repo": "Endgame-Labs/understudy",
       "author": "Endgame-Labs",
-      "stars": 19,
+      "stars": 20,
       "forks": 3,
       "language": "Rust",
       "githubIdentity": {

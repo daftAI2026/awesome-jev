@@ -1,7 +1,7 @@
 {
   "status": "partial",
-  "baselineSha": "a0b2dd2bed43a2514b6920eb26ba9afb8358777a",
-  "at": "2026-12-26T18:01:35.852Z",
+  "baselineSha": "845a3994ab842052760316e5f5bc79a23e017ef8",
+  "at": "2026-12-26T22:45:26.446Z",
   "totalProjects": 3744,
   "metadata": {
     "ok": 3575,
@@ -22,13 +22,7 @@
         "alex314618-create/jevrev"
       ]
     },
-    "resolved": [
-      {
-        "from": "philippelhaus/codex-decision",
-        "to": "elhaus-tools/codex-decision",
-        "databaseId": 1389646078
-      }
-    ]
+    "resolved": []
   },
   "receipts": [
     {
@@ -878,9 +872,9 @@
     }
   ],
   "lifecycle": {
-    "migrated": 1,
+    "migrated": 0,
     "review": 0,
-    "unavailable": 1,
+    "unavailable": 0,
     "restored": 0,
     "checked": 50
   }
