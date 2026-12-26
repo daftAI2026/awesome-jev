@@ -413,7 +413,7 @@
         "checkedAt": "2026-11-05T01:48:37.461Z"
       },
       "retryAt": "2027-01-01T20:52:25.186Z",
-      "stars": 36537
+      "stars": 36538
     },
     "pai-cuhk/sleepjev": {
       "status": "review",
@@ -1943,7 +1943,7 @@
         "checkedAt": "2026-12-24T20:51:46.077Z"
       },
       "retryAt": "2026-12-31T20:51:46.077Z",
-      "stars": 83,
+      "stars": 84,
       "reviewFingerprint": "8268de9ebe9de2e49ce0bfc0b31233f6e0b67870fe956fb208784009346d0675",
       "modelReviewedAt": "2026-12-17T19:58:04.493Z"
     },
@@ -4184,7 +4184,7 @@
       "status": "review",
       "discoveredAt": "2026-10-23T14:27:13.049Z",
       "attempts": 10,
-      "stars": 1543,
+      "stars": 1544,
       "checkedAt": "2026-12-26T10:37:08.496Z",
       "lastReview": {
         "repo": "ollaya-dev/ollaya",
@@ -5028,7 +5028,7 @@
       "status": "review",
       "discoveredAt": "2026-11-27T23:44:39.009Z",
       "attempts": 5,
-      "stars": 635,
+      "stars": 636,
       "checkedAt": "2026-12-26T10:37:08.496Z",
       "lastReview": {
         "repo": "omnijev/flide",
