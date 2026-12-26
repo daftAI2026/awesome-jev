@@ -5659,6 +5659,12 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/elcann7/jev-issue-triage" />
   </url>
   <url>
+    <loc>https://awesomejev.cc/projects/elhaus-tools/codex-decision</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/elhaus-tools/codex-decision" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/elhaus-tools/codex-decision" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/elhaus-tools/codex-decision" />
+  </url>
+  <url>
     <loc>https://awesomejev.cc/projects/eliaalberti/jev-rules</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/eliaalberti/jev-rules" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/eliaalberti/jev-rules" />
@@ -12301,12 +12307,6 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/majamato/typesafe-ai-dart" />
   </url>
   <url>
-    <loc>https://awesomejev.cc/projects/majesus/jevlab</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/majesus/jevlab" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/majesus/jevlab" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/majesus/jevlab" />
-  </url>
-  <url>
     <loc>https://awesomejev.cc/projects/majiayu000/awesome-jev</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/majiayu000/awesome-jev" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/majiayu000/awesome-jev" />
@@ -15137,12 +15137,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/phidung-hub/typesafe-rust" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/phidung-hub/typesafe-rust" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/phidung-hub/typesafe-rust" />
-  </url>
-  <url>
-    <loc>https://awesomejev.cc/projects/philippelhaus/codex-decision</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/philippelhaus/codex-decision" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/philippelhaus/codex-decision" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/philippelhaus/codex-decision" />
   </url>
   <url>
     <loc>https://awesomejev.cc/projects/phoem/jev-router</loc>
@@ -32851,6 +32845,12 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/elcann7/jev-issue-triage" />
   </url>
   <url>
+    <loc>https://awesomejev.cc/zh/projects/elhaus-tools/codex-decision</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/elhaus-tools/codex-decision" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/elhaus-tools/codex-decision" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/elhaus-tools/codex-decision" />
+  </url>
+  <url>
     <loc>https://awesomejev.cc/zh/projects/eliaalberti/jev-rules</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/eliaalberti/jev-rules" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/eliaalberti/jev-rules" />
@@ -39493,12 +39493,6 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/majamato/typesafe-ai-dart" />
   </url>
   <url>
-    <loc>https://awesomejev.cc/zh/projects/majesus/jevlab</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/majesus/jevlab" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/majesus/jevlab" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/majesus/jevlab" />
-  </url>
-  <url>
     <loc>https://awesomejev.cc/zh/projects/majiayu000/awesome-jev</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/majiayu000/awesome-jev" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/majiayu000/awesome-jev" />
@@ -42329,12 +42323,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/phidung-hub/typesafe-rust" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/phidung-hub/typesafe-rust" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/phidung-hub/typesafe-rust" />
-  </url>
-  <url>
-    <loc>https://awesomejev.cc/zh/projects/philippelhaus/codex-decision</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/philippelhaus/codex-decision" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/philippelhaus/codex-decision" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/philippelhaus/codex-decision" />
   </url>
   <url>
     <loc>https://awesomejev.cc/zh/projects/phoem/jev-router</loc>
@@ -60043,6 +60031,12 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/elcann7/jev-issue-triage" />
   </url>
   <url>
+    <loc>https://awesomejev.cc/ja/projects/elhaus-tools/codex-decision</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/elhaus-tools/codex-decision" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/elhaus-tools/codex-decision" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/elhaus-tools/codex-decision" />
+  </url>
+  <url>
     <loc>https://awesomejev.cc/ja/projects/eliaalberti/jev-rules</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/eliaalberti/jev-rules" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/eliaalberti/jev-rules" />
@@ -66685,12 +66679,6 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/majamato/typesafe-ai-dart" />
   </url>
   <url>
-    <loc>https://awesomejev.cc/ja/projects/majesus/jevlab</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/majesus/jevlab" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/majesus/jevlab" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/majesus/jevlab" />
-  </url>
-  <url>
     <loc>https://awesomejev.cc/ja/projects/majiayu000/awesome-jev</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/majiayu000/awesome-jev" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/majiayu000/awesome-jev" />
@@ -69521,12 +69509,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/phidung-hub/typesafe-rust" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/phidung-hub/typesafe-rust" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/phidung-hub/typesafe-rust" />
-  </url>
-  <url>
-    <loc>https://awesomejev.cc/ja/projects/philippelhaus/codex-decision</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/philippelhaus/codex-decision" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/philippelhaus/codex-decision" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/philippelhaus/codex-decision" />
   </url>
   <url>
     <loc>https://awesomejev.cc/ja/projects/phoem/jev-router</loc>
