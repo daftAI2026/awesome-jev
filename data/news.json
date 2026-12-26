@@ -8758,5 +8758,20 @@
     "reason": null,
     "originalUrl": "https://x.com/rohanpaul_ai/status/2136559695519531404",
     "aihotUrl": "https://aihot.news/items/nl9mddzpynf0te5xbsa7zuaol"
+  },
+  {
+    "id": "vv6o35tv7s6ubme0jd04b3ewd",
+    "title": "从决策模型到世界模型：2026 年 20 项 AI 技术盘点",
+    "originalTitle": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
+    "summary": "MarkTechPost 盘点了 2026 年 20 项 AI 技术，涵盖决策模型、Agent harness、开放权重 MoE、世界模型、扩散 LLM 与形式化数学等方向。",
+    "sourceName": "MarkTechPost（RSS）",
+    "publishedAt": "2026-12-26T11:16:24.000Z",
+    "discoveredAt": "2026-12-26T11:33:05.456Z",
+    "category": "opinion",
+    "score": 63,
+    "selected": false,
+    "reason": null,
+    "originalUrl": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/",
+    "aihotUrl": "https://aihot.news/items/vv6o35tv7s6ubme0jd04b3ewd"
   }
 ]
