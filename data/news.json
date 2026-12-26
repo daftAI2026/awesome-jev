@@ -8743,5 +8743,20 @@
     "reason": null,
     "originalUrl": "https://github.com/inclusionAI/cyber-jev-bench",
     "aihotUrl": "https://aihot.news/items/djwctac1ib2d36j6grxc2w7jm"
+  },
+  {
+    "id": "nl9mddzpynf0te5xbsa7zuaol",
+    "title": "Cathie Wood 谈 AI 的杰文斯悖论",
+    "originalTitle": "Cathie Wood explains how Jevons paradox is running hot in AI:",
+    "summary": "Cathie Wood 解释杰文斯悖论在 AI 领域正愈演愈烈：\n同样的答案每年成本降低 99.99%，用量却在爆发式增长。\n\n即便价格暴跌，OpenAI 的年化收入仍在约一年内从 $20B 增至 $70B，超过 Anthropic 报告的 $65B。更便宜的调用没有让业务缩水，用量反而爆发。\n\n她还表示，这正是 GDP 爆发式增长的引擎。",
+    "sourceName": "X：Rohan Paul (@rohanpaul_ai)",
+    "publishedAt": "2026-12-25T20:28:21.000Z",
+    "discoveredAt": "2026-12-25T20:34:02.597Z",
+    "category": "opinion",
+    "score": 42,
+    "selected": false,
+    "reason": null,
+    "originalUrl": "https://x.com/rohanpaul_ai/status/2136559695519531404",
+    "aihotUrl": "https://aihot.news/items/nl9mddzpynf0te5xbsa7zuaol"
   }
 ]
