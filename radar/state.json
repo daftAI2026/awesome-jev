@@ -1,12 +1,12 @@
 {
   "version": 2,
   "pages": {
-    "topic:jev fork:false": 9,
-    "\"typesafe.ai\" in:readme fork:false": 9,
-    "\"Jev\" \"System One\" in:readme fork:false": 3,
-    "topic:typesafe-ai fork:false": 5,
-    "\"@typesafe-ai/sdk\" in:readme fork:false": 5,
-    "\"TypeSafe\" \"Jev\" fork:false": 9,
+    "topic:jev fork:false": 1,
+    "\"typesafe.ai\" in:readme fork:false": 1,
+    "\"Jev\" \"System One\" in:readme fork:false": 5,
+    "topic:typesafe-ai fork:false": 7,
+    "\"@typesafe-ai/sdk\" in:readme fork:false": 7,
+    "\"TypeSafe\" \"Jev\" fork:false": 1,
     "code:\"api.typesafe.ai\" in:file": 9,
     "code:\"@typesafe-ai/sdk\" in:file": 10,
     "code:\"TYPESAFE_API_KEY\" in:file": 1,
@@ -1611,7 +1611,7 @@
         "checkedAt": "2026-12-17T05:56:31.511Z"
       },
       "retryAt": "2026-12-24T05:56:31.511Z",
-      "stars": 18
+      "stars": 19
     },
     "jexp/watfile": {
       "status": "review",
@@ -18120,7 +18120,7 @@
       ],
       "checkedAt": "2026-12-15T13:59:00.564Z",
       "retryAt": "2026-12-22T13:59:00.564Z",
-      "stars": 48180,
+      "stars": 48196,
       "lastReview": {
         "repo": "wei-shaw/sub2api",
         "status": "review",
@@ -26434,7 +26434,7 @@
         "checkedAt": "2026-12-02T02:40:47.277Z"
       },
       "retryAt": "2026-12-09T02:40:47.277Z",
-      "stars": 177,
+      "stars": 178,
       "reviewFingerprint": "ddb1a7a35f749febb6a5b7dc874c0108ad01c37a26ec494795cf624fa6b046ee",
       "modelReviewedAt": "2026-12-02T02:40:47.277Z"
     },
@@ -30123,7 +30123,7 @@
         "checkedAt": "2026-12-02T02:40:47.277Z"
       },
       "retryAt": "2026-12-09T02:40:47.277Z",
-      "stars": 2
+      "stars": 3
     },
     "skastr0/yakjev": {
       "status": "review",
@@ -42571,7 +42571,7 @@
       "status": "error",
       "discoveredAt": "2026-09-27T12:02:23.218Z",
       "attempts": 7,
-      "stars": 6474,
+      "stars": 6475,
       "checkedAt": "2026-12-06T07:38:58.019Z",
       "lastReview": {
         "repo": "ikaijua/awesome-aitools",
@@ -50088,7 +50088,7 @@
       "status": "review",
       "discoveredAt": "2026-10-15T15:36:19.602Z",
       "attempts": 7,
-      "stars": 83,
+      "stars": 82,
       "checkedAt": "2026-12-15T13:59:00.564Z",
       "lastReview": {
         "repo": "neatlogs/neatroots",
@@ -61162,7 +61162,7 @@
         "checkedAt": "2026-12-17T05:56:31.511Z"
       },
       "retryAt": "2026-12-24T05:56:31.511Z",
-      "stars": 252,
+      "stars": 254,
       "reviewFingerprint": "21f98d9362c4ef004de992a7f181c7c8a2622eb58932035226a0aa85daff1e1a",
       "modelReviewedAt": "2026-12-17T05:56:31.511Z"
     },
@@ -102695,7 +102695,7 @@
       "status": "review",
       "discoveredAt": "2026-11-13T18:34:49.934Z",
       "attempts": 2,
-      "stars": 548,
+      "stars": 559,
       "checkedAt": "2026-12-17T05:56:31.511Z",
       "lastReview": {
         "repo": "amitshekhariitbhu/ai-engineer-roadmap",
@@ -107112,7 +107112,7 @@
       "status": "review",
       "discoveredAt": "2026-11-13T19:46:04.048Z",
       "attempts": 2,
-      "stars": 624,
+      "stars": 626,
       "checkedAt": "2026-12-17T05:56:31.511Z",
       "lastReview": {
         "repo": "anteloc/ldraw-nova",
@@ -190874,7 +190874,7 @@
       "status": "error",
       "discoveredAt": "2026-12-05T20:33:08.479Z",
       "attempts": 1,
-      "stars": 5159,
+      "stars": 5160,
       "checkedAt": "2026-12-17T05:56:31.511Z",
       "retryAt": "2026-12-18T05:56:31.511Z"
     },
@@ -199985,7 +199985,7 @@
       "status": "error",
       "discoveredAt": "2026-12-07T08:20:04.759Z",
       "attempts": 1,
-      "stars": 7,
+      "stars": 8,
       "checkedAt": "2026-12-24T22:58:55.765Z",
       "retryAt": "2026-12-25T22:58:55.765Z"
     },
@@ -219469,7 +219469,7 @@
       "status": "pending",
       "discoveredAt": "2026-12-20T12:23:47.060Z",
       "attempts": 0,
-      "stars": 41
+      "stars": 43
     },
     "sdcalvo/gev": {
       "status": "pending",
@@ -223135,6 +223135,54 @@
       "discoveredAt": "2026-12-26T13:11:28.848Z",
       "attempts": 0,
       "stars": 0
+    },
+    "sakhadib/awesome-bangla-nlp-papers": {
+      "status": "pending",
+      "discoveredAt": "2026-12-26T21:54:01.459Z",
+      "attempts": 0,
+      "stars": 39
+    },
+    "rishabhjiimishra-lab/langchain-project": {
+      "status": "pending",
+      "discoveredAt": "2026-12-26T21:54:01.459Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "vlm-run/vlmrun-node-sdk": {
+      "status": "pending",
+      "discoveredAt": "2026-12-26T21:54:01.459Z",
+      "attempts": 0,
+      "stars": 11
+    },
+    "aims-laboratory/deepsignal-s1": {
+      "status": "pending",
+      "discoveredAt": "2026-12-26T21:54:01.459Z",
+      "attempts": 0,
+      "stars": 2
+    },
+    "horserr/stars": {
+      "status": "pending",
+      "discoveredAt": "2026-12-26T21:54:01.459Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "gregiteen/tr-plugin-decision": {
+      "status": "pending",
+      "discoveredAt": "2026-12-26T21:54:01.459Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "cheny813/yunxi-agent-platform": {
+      "status": "pending",
+      "discoveredAt": "2026-12-26T21:54:01.459Z",
+      "attempts": 0,
+      "stars": 23
+    },
+    "atelierarith/jevclient.jl": {
+      "status": "pending",
+      "discoveredAt": "2026-12-26T21:54:01.459Z",
+      "attempts": 0,
+      "stars": 4
     }
   },
   "nextReviewLane": "pending"

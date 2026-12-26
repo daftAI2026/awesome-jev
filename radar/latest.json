@@ -1,24 +1,24 @@
 {
-  "at": "2026-12-26T13:11:28.848Z",
+  "at": "2026-12-26T21:54:01.459Z",
   "model": "jev-latest",
   "status": "partial",
   "sources": [
     {
       "query": "topic:jev fork:false",
       "fetched": 200,
-      "total": 3150,
+      "total": 3154,
       "status": "search-cap"
     },
     {
       "query": "\"typesafe.ai\" in:readme fork:false",
       "fetched": 200,
-      "total": 12367,
+      "total": 12373,
       "status": "search-cap"
     },
     {
       "query": "\"Jev\" \"System One\" in:readme fork:false",
       "fetched": 200,
-      "total": 10814,
+      "total": 10821,
       "status": "search-cap"
     },
     {
@@ -36,7 +36,7 @@
     {
       "query": "\"TypeSafe\" \"Jev\" fork:false",
       "fetched": 200,
-      "total": 4434,
+      "total": 4436,
       "status": "search-cap"
     },
     {
@@ -52,7 +52,7 @@
   },
   "reviewed": 0,
   "added": 0,
-  "pending": 10179,
+  "pending": 10187,
   "overflow": 0,
   "evicted": 0,
   "receipts": [],
@@ -67,10 +67,10 @@
     "phase": "discovery",
     "reason": "github-rate-limited"
   },
-  "discoveryPending": 1708,
+  "discoveryPending": 1716,
   "buffered": 0,
   "queue": {
-    "pending": 1708,
+    "pending": 1716,
     "review": 7522,
     "error": 949,
     "drop": 1,
