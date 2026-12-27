@@ -153,7 +153,7 @@
         "checkedAt": "2026-12-25T20:52:25.186Z"
       },
       "retryAt": "2027-01-01T20:52:25.186Z",
-      "stars": 8,
+      "stars": 9,
       "reviewFingerprint": "dd2c74031df75eb7ee966c63a985b5c9fb3bd44d746650db763fca14c7bc1ccc",
       "modelReviewedAt": "2026-12-18T20:03:08.489Z"
     },
@@ -413,7 +413,7 @@
         "checkedAt": "2026-11-05T01:48:37.461Z"
       },
       "retryAt": "2027-01-01T20:52:25.186Z",
-      "stars": 36543
+      "stars": 36546
     },
     "pai-cuhk/sleepjev": {
       "status": "review",
@@ -1348,8 +1348,8 @@
     "thegovind/blink": {
       "status": "review",
       "discoveredAt": "2026-09-26T13:52:54.166Z",
-      "attempts": 13,
-      "checkedAt": "2026-12-20T19:35:17.880Z",
+      "attempts": 14,
+      "checkedAt": "2026-12-27T20:00:47.780Z",
       "lastReview": {
         "repo": "thegovind/blink",
         "status": "review",
@@ -1363,9 +1363,9 @@
         "evidenceUrl": "https://github.com/thegovind/blink/blob/b726d6588d63db3ae94c46ee724b3e555334ee0d/README.md",
         "evidenceSha256": "3c63768ac8b2990a3349a5f2874818912b0227754ffc618c1f4bc7ccc78ddb1e",
         "model": "jev-latest",
-        "checkedAt": "2026-12-20T19:35:17.880Z"
+        "checkedAt": "2026-12-27T20:00:47.780Z"
       },
-      "retryAt": "2026-12-27T19:35:17.880Z",
+      "retryAt": "2027-01-03T20:00:47.780Z",
       "stars": 0,
       "reviewFingerprint": "e734f49344c6e4558c8f6315a62dc54c62bc4e93923a3f4b1a2c0d794545c847",
       "modelReviewedAt": "2026-12-20T19:35:17.880Z"
@@ -1400,8 +1400,8 @@
     "lakoreai/sev": {
       "status": "review",
       "discoveredAt": "2026-09-26T18:42:48.900Z",
-      "attempts": 13,
-      "checkedAt": "2026-12-20T19:35:17.880Z",
+      "attempts": 14,
+      "checkedAt": "2026-12-27T20:00:47.780Z",
       "lastReview": {
         "repo": "lakoreai/sev",
         "status": "review",
@@ -1415,9 +1415,9 @@
         "evidenceUrl": "https://github.com/lakoreai/sev/blob/fefcfc33d01c08104dc3de0374ad4e5daf07f923/README.md",
         "evidenceSha256": "a292dc1d15402941d9467956c2749021635c988d017576d13a2ffdf2ac65ac64",
         "model": "jev-latest",
-        "checkedAt": "2026-12-20T19:35:17.880Z"
+        "checkedAt": "2026-12-27T20:00:47.780Z"
       },
-      "retryAt": "2026-12-27T19:35:17.880Z",
+      "retryAt": "2027-01-03T20:00:47.780Z",
       "stars": 1,
       "reviewFingerprint": "a269c3a78503c73d801cda978ecbc9f56a36db58f324fc31ec63a24693a7f227",
       "modelReviewedAt": "2026-12-20T19:35:17.880Z"
@@ -2135,19 +2135,19 @@
     "laurentvv/compare-ia-decision": {
       "status": "review",
       "discoveredAt": "2026-10-03T14:24:54.800Z",
-      "attempts": 12,
-      "checkedAt": "2026-12-20T19:35:17.880Z",
+      "attempts": 13,
+      "checkedAt": "2026-12-27T20:00:47.780Z",
       "lastReview": {
         "repo": "laurentvv/compare-ia-decision",
         "status": "review",
         "reason": "missing-open-source-license",
-        "sha": "9a10bec18cff705d3484b101620db3117f01bdb8",
-        "evidenceUrl": "https://github.com/laurentvv/compare-ia-decision/blob/9a10bec18cff705d3484b101620db3117f01bdb8/README.md",
+        "sha": "ccafd1f2a7935c755e19a8b09a60096f970d1e2d",
+        "evidenceUrl": "https://github.com/laurentvv/compare-ia-decision/blob/ccafd1f2a7935c755e19a8b09a60096f970d1e2d/README.md",
         "evidenceSha256": "ffbc5e4d62b60e36626adb1586727bc39760603c41aa68f38b40a58ef493ec85",
         "model": "jev-latest",
-        "checkedAt": "2026-12-20T19:35:17.880Z"
+        "checkedAt": "2026-12-27T20:00:47.780Z"
       },
-      "retryAt": "2026-12-27T19:35:17.880Z",
+      "retryAt": "2027-01-03T20:00:47.780Z",
       "stars": 0
     },
     "wuchengwei1996/jev-zh-tw-eval": {
@@ -2592,8 +2592,8 @@
     "academicgowndigitalclock977/laya-coreml": {
       "status": "review",
       "discoveredAt": "2026-10-10T19:30:28.998Z",
-      "attempts": 11,
-      "checkedAt": "2026-12-20T19:35:17.880Z",
+      "attempts": 12,
+      "checkedAt": "2026-12-27T20:00:47.780Z",
       "lastReview": {
         "repo": "academicgowndigitalclock977/laya-coreml",
         "status": "review",
@@ -2602,9 +2602,9 @@
         "evidenceUrl": "https://github.com/academicgowndigitalclock977/laya-coreml/blob/337e4eae68b08a33e66343b16dae5e419a2493f5/README.md",
         "evidenceSha256": "77440c0e1c783391bbd27192fbdd2e109fd375816ca54fa4c1796b1c282748de",
         "model": "jev-latest",
-        "checkedAt": "2026-12-20T19:35:17.880Z"
+        "checkedAt": "2026-12-27T20:00:47.780Z"
       },
-      "retryAt": "2026-12-27T19:35:17.880Z",
+      "retryAt": "2027-01-03T20:00:47.780Z",
       "stars": 0
     },
     "destroyerdarkness/turbojev": {
@@ -3478,9 +3478,9 @@
     "evelynm11/coreai-kit": {
       "status": "error",
       "discoveredAt": "2026-10-18T18:16:43.477Z",
-      "attempts": 11,
+      "attempts": 12,
       "stars": 0,
-      "checkedAt": "2026-12-20T19:35:17.880Z",
+      "checkedAt": "2026-12-27T20:00:47.780Z",
       "lastReview": {
         "repo": "evelynm11/coreai-kit",
         "status": "review",
@@ -3491,14 +3491,14 @@
         "model": "jev-latest",
         "checkedAt": "2026-10-18T18:16:43.477Z"
       },
-      "retryAt": "2026-12-27T19:35:17.880Z"
+      "retryAt": "2027-01-03T20:00:47.780Z"
     },
     "rjang188/coreai-kit": {
       "status": "error",
       "discoveredAt": "2026-10-18T18:16:43.477Z",
-      "attempts": 11,
+      "attempts": 12,
       "stars": 0,
-      "checkedAt": "2026-12-20T19:35:17.880Z",
+      "checkedAt": "2026-12-27T20:00:47.780Z",
       "lastReview": {
         "repo": "rjang188/coreai-kit",
         "status": "review",
@@ -3509,7 +3509,7 @@
         "model": "jev-latest",
         "checkedAt": "2026-10-18T18:16:43.477Z"
       },
-      "retryAt": "2026-12-27T19:35:17.880Z"
+      "retryAt": "2027-01-03T20:00:47.780Z"
     },
     "dinosaur-mc/dsh-decision-tools": {
       "status": "review",
@@ -4387,7 +4387,7 @@
       "status": "review",
       "discoveredAt": "2026-10-29T10:25:20.732Z",
       "attempts": 9,
-      "stars": 964,
+      "stars": 965,
       "checkedAt": "2026-12-25T20:52:25.186Z",
       "lastReview": {
         "repo": "valen-team/valen",
@@ -4790,9 +4790,9 @@
     "ronak-jain-afk/nirnay": {
       "status": "review",
       "discoveredAt": "2026-11-22T11:59:06.569Z",
-      "attempts": 5,
+      "attempts": 6,
       "stars": 2,
-      "checkedAt": "2026-12-20T19:35:17.880Z",
+      "checkedAt": "2026-12-27T20:00:47.780Z",
       "lastReview": {
         "repo": "ronak-jain-afk/nirnay",
         "status": "review",
@@ -4801,9 +4801,9 @@
         "evidenceUrl": "https://github.com/ronak-jain-afk/nirnay/blob/83a8960d384fab2b32b129820956420888226d64/README.md",
         "evidenceSha256": "d44bc172f6cbca44fb6532f98db00cbc97c5af3c6a024410aa95dcab0cad8298",
         "model": "jev-latest",
-        "checkedAt": "2026-12-20T19:35:17.880Z"
+        "checkedAt": "2026-12-27T20:00:47.780Z"
       },
-      "retryAt": "2026-12-27T19:35:17.880Z"
+      "retryAt": "2027-01-03T20:00:47.780Z"
     },
     "phoenix1331/laravel-system-one-fc": {
       "status": "review",
@@ -5045,9 +5045,9 @@
     "abhinand5/meddecide": {
       "status": "review",
       "discoveredAt": "2026-11-29T12:35:27.884Z",
-      "attempts": 4,
+      "attempts": 5,
       "stars": 3,
-      "checkedAt": "2026-12-20T19:35:17.880Z",
+      "checkedAt": "2026-12-27T20:00:47.780Z",
       "lastReview": {
         "repo": "abhinand5/meddecide",
         "status": "review",
@@ -5056,9 +5056,9 @@
         "evidenceUrl": "https://github.com/abhinand5/meddecide/blob/164f22127527bb2ef6dc6447353827bae2f8540a/README.md",
         "evidenceSha256": "bb8f263c7cd375ddbc79b58dabccb99a9a8890798da9a070ff9aa07c9bd49d5b",
         "model": "jev-latest",
-        "checkedAt": "2026-12-20T19:35:17.880Z"
+        "checkedAt": "2026-12-27T20:00:47.780Z"
       },
-      "retryAt": "2026-12-27T19:35:17.880Z"
+      "retryAt": "2027-01-03T20:00:47.780Z"
     },
     "tmfnk/cnc-edge-decision-poc": {
       "status": "review",
@@ -5532,10 +5532,10 @@
     "sabbiriron/laya": {
       "status": "error",
       "discoveredAt": "2026-12-24T10:55:30.630Z",
-      "attempts": 2,
+      "attempts": 3,
       "stars": 0,
-      "checkedAt": "2026-12-25T11:05:41.311Z",
-      "retryAt": "2026-12-27T11:05:41.311Z"
+      "checkedAt": "2026-12-27T20:00:47.780Z",
+      "retryAt": "2026-12-31T20:00:47.780Z"
     }
   },
   "nextReviewLane": "pending"
