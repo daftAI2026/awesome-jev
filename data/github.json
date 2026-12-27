@@ -204832,5 +204832,220 @@
         "checkedAt": "2026-12-27T13:24:16.595Z"
       }
     }
+  },
+  {
+    "id": "gh-11-aayushg-007-jev-dispute-router",
+    "type": "github",
+    "title": "jev-dispute-router",
+    "summary": "jev-dispute-router: TypeSafe Jev ecosystem repository.",
+    "tags": [
+      "jev",
+      "javascript"
+    ],
+    "category": "agents",
+    "url": "https://github.com/aayushg-007/jev-dispute-router",
+    "sourceMeta": {
+      "repo": "aayushg-007/jev-dispute-router",
+      "author": "aayushg-007",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "githubIdentity": {
+        "databaseId": 1488928233,
+        "nodeId": "R_kgDOWL896Q"
+      },
+      "date": "2026-12-08",
+      "jevAbout": 0.97,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.98,
+      "jevEvidence": {
+        "repo": "aayushg-007/jev-dispute-router",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.97,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.98,
+          "category": "agents"
+        },
+        "sha": "f6f7b239eb90495184014b11dcf1155d13236376",
+        "evidenceUrl": "https://github.com/aayushg-007/jev-dispute-router/blob/f6f7b239eb90495184014b11dcf1155d13236376/README.md",
+        "evidenceSha256": "ff96adde5a97d6b257be70b7fc673376f5268273872d5644fcc25e0f1cfc4e3c",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-27T22:20:08.554Z"
+      }
+    }
+  },
+  {
+    "id": "gh-5-cbdgm-sad-fila-triagem",
+    "type": "github",
+    "title": "sad-fila-triagem",
+    "summary": "SAD v3: fila priorizada de triagem de issues com Jev (IF1006, CIn-UFPE)",
+    "tags": [
+      "jev",
+      "python"
+    ],
+    "category": "applications",
+    "url": "https://github.com/CBdGM/sad-fila-triagem",
+    "sourceMeta": {
+      "repo": "CBdGM/sad-fila-triagem",
+      "author": "CBdGM",
+      "stars": 0,
+      "forks": 1,
+      "language": "Python",
+      "githubIdentity": {
+        "databaseId": 1466552397,
+        "nodeId": "R_kgDOV2nQTQ"
+      },
+      "date": "2026-11-21",
+      "jevAbout": 0.97,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.91,
+      "jevEvidence": {
+        "repo": "cbdgm/sad-fila-triagem",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.97,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.91,
+          "category": "applications"
+        },
+        "sha": "0a75ccdeb5da698946ead987e53c1aef3f94b069",
+        "evidenceUrl": "https://github.com/cbdgm/sad-fila-triagem/blob/0a75ccdeb5da698946ead987e53c1aef3f94b069/README.md",
+        "evidenceSha256": "7f96ab7d34a0509d81e6974551e4dab4ba828b31e1dea21b89f9f4018222f782",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-27T22:20:08.554Z"
+      }
+    }
+  },
+  {
+    "id": "gh-8-hhh12hhh-jev-router-service",
+    "type": "github",
+    "title": "JEV-router-service",
+    "summary": "JEV-router-service: TypeSafe Jev ecosystem repository.",
+    "tags": [
+      "jev",
+      "python"
+    ],
+    "category": "alternatives",
+    "url": "https://github.com/hhh12hhh/JEV-router-service",
+    "sourceMeta": {
+      "repo": "hhh12hhh/JEV-router-service",
+      "author": "hhh12hhh",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "githubIdentity": {
+        "databaseId": 1425417723,
+        "nodeId": "R_kgDOVPYl-w"
+      },
+      "date": "2026-10-19",
+      "jevAbout": 0.96,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.98,
+      "jevEvidence": {
+        "repo": "hhh12hhh/jev-router-service",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.96,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.98,
+          "category": "alternatives"
+        },
+        "sha": "d22517cc3b4bf69146f74b71b0693efa41c6691b",
+        "evidenceUrl": "https://github.com/hhh12hhh/jev-router-service/blob/d22517cc3b4bf69146f74b71b0693efa41c6691b/README.md",
+        "evidenceSha256": "51158e355e2767a9e3be02b9998eb98e6a2bbc764c57e1eab612b42d3010aec0",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-27T22:20:08.554Z"
+      }
+    }
+  },
+  {
+    "id": "gh-15-jackchoijournal-project_zomboid_jev",
+    "type": "github",
+    "title": "project_zomboid_jev",
+    "summary": "use typesafe ai Jev and Claude to play Project Zomboid",
+    "tags": [
+      "jev",
+      "typescript"
+    ],
+    "category": "agents",
+    "url": "https://github.com/JackChoiJournal/project_zomboid_jev",
+    "sourceMeta": {
+      "repo": "JackChoiJournal/project_zomboid_jev",
+      "author": "JackChoiJournal",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "githubIdentity": {
+        "databaseId": 1492874860,
+        "nodeId": "R_kgDOWPt2bA"
+      },
+      "date": "2026-12-11",
+      "jevAbout": 0.95,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.91,
+      "jevEvidence": {
+        "repo": "jackchoijournal/project_zomboid_jev",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.95,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.91,
+          "category": "agents"
+        },
+        "sha": "bd5c89022add192106b0d767ab13d3d393b2ac2d",
+        "evidenceUrl": "https://github.com/jackchoijournal/project_zomboid_jev/blob/bd5c89022add192106b0d767ab13d3d393b2ac2d/README.md",
+        "evidenceSha256": "193aa96331bd9e32bd1be001a334ce36c64b5d2fdbadc061e2a8663e958e03eb",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-27T22:20:08.554Z"
+      }
+    }
+  },
+  {
+    "id": "gh-6-l1vein-kotone-plugin-jev",
+    "type": "github",
+    "title": "kotone-plugin-jev",
+    "summary": "kotone-plugin-jev: TypeSafe Jev ecosystem repository.",
+    "tags": [
+      "jev",
+      "rust"
+    ],
+    "category": "sdk",
+    "url": "https://github.com/l1veIn/kotone-plugin-jev",
+    "sourceMeta": {
+      "repo": "l1veIn/kotone-plugin-jev",
+      "author": "l1veIn",
+      "stars": 0,
+      "forks": 0,
+      "language": "Rust",
+      "githubIdentity": {
+        "databaseId": 1488361322,
+        "nodeId": "R_kgDOWLaXag"
+      },
+      "date": "2026-12-08",
+      "jevAbout": 0.91,
+      "jevKeep": "keep",
+      "jevKeepConfidence": 0.92,
+      "jevEvidence": {
+        "repo": "l1vein/kotone-plugin-jev",
+        "status": "keep",
+        "score": {
+          "jevAbout": 0.91,
+          "jevKeep": "keep",
+          "jevKeepConfidence": 0.92,
+          "category": "sdk"
+        },
+        "sha": "c34ad2c4e083174cdcbd4f29a1ccd8b745aac39d",
+        "evidenceUrl": "https://github.com/l1vein/kotone-plugin-jev/blob/c34ad2c4e083174cdcbd4f29a1ccd8b745aac39d/README.md",
+        "evidenceSha256": "73d0f20ae408b555e820f3516754680210fa9cf5377d87e7c39e06066eecc944",
+        "evidenceLinks": [],
+        "model": "jev-latest",
+        "checkedAt": "2026-12-27T22:20:08.554Z"
+      }
+    }
   }
 ]
