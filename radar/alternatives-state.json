@@ -413,7 +413,7 @@
         "checkedAt": "2026-11-05T01:48:37.461Z"
       },
       "retryAt": "2027-01-01T20:52:25.186Z",
-      "stars": 36538
+      "stars": 36539
     },
     "pai-cuhk/sleepjev": {
       "status": "review",
@@ -728,7 +728,7 @@
         "checkedAt": "2026-12-25T20:52:25.186Z"
       },
       "retryAt": "2027-01-01T20:52:25.186Z",
-      "stars": 1,
+      "stars": 2,
       "reviewFingerprint": "e336af588dfdc79d9339b4c371b92b8095f2e3926f8f87f58062d8f3efcb6c5e",
       "modelReviewedAt": "2026-12-25T20:52:25.186Z"
     },
@@ -753,7 +753,7 @@
         "checkedAt": "2026-12-25T20:52:25.186Z"
       },
       "retryAt": "2027-01-01T20:52:25.186Z",
-      "stars": 1659,
+      "stars": 1660,
       "reviewFingerprint": "4b21254181f11cf1e43162da7a1d33b06f14a197c4fded4fd29482139282f1b8",
       "modelReviewedAt": "2026-12-11T11:09:26.388Z"
     },
@@ -830,7 +830,7 @@
         "checkedAt": "2026-12-25T20:52:25.186Z"
       },
       "retryAt": "2027-01-01T20:52:25.186Z",
-      "stars": 0,
+      "stars": 1,
       "reviewFingerprint": "0e25ac27aa1102ac3d68cd4d16e75ece090c7c7c70f0aba1241f074e93b40d1f",
       "modelReviewedAt": "2026-12-25T20:52:25.186Z"
     },
