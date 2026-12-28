@@ -8773,5 +8773,20 @@
     "reason": null,
     "originalUrl": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/",
     "aihotUrl": "https://aihot.news/items/vv6o35tv7s6ubme0jd04b3ewd"
+  },
+  {
+    "id": "ltanivh9rfs8vzsx3atgda4kb",
+    "title": "什么是决策模型：工作原理、主流模型与局限",
+    "originalTitle": "What Is a Decision Model? How It Works, Best Models and Limits",
+    "summary": "决策模型不生成文本，而是对预设选项打分并返回概率，适用于路由、分诊、审核与智能体控制。文章梳理了 OpenAI Decisions API、Google Gemini Decision、NVIDIA Nemotron 3.5 Decision 等厂商方案，并讲解校准、Brier score 与上线前测试方法。",
+    "sourceName": "MarkTechPost（RSS）",
+    "publishedAt": "2026-12-28T09:55:58.000Z",
+    "discoveredAt": "2026-12-28T10:36:31.179Z",
+    "category": "tip",
+    "score": 72,
+    "selected": false,
+    "reason": null,
+    "originalUrl": "https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/",
+    "aihotUrl": "https://aihot.news/items/ltanivh9rfs8vzsx3atgda4kb"
   }
 ]
