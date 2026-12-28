@@ -1,12 +1,12 @@
 {
   "version": 2,
   "pages": {
-    "topic:jev fork:false": 9,
-    "\"typesafe.ai\" in:readme fork:false": 9,
-    "\"Jev\" \"System One\" in:readme fork:false": 3,
-    "topic:typesafe-ai fork:false": 7,
-    "\"@typesafe-ai/sdk\" in:readme fork:false": 7,
-    "\"TypeSafe\" \"Jev\" fork:false": 9,
+    "topic:jev fork:false": 1,
+    "\"typesafe.ai\" in:readme fork:false": 1,
+    "\"Jev\" \"System One\" in:readme fork:false": 5,
+    "topic:typesafe-ai fork:false": 1,
+    "\"@typesafe-ai/sdk\" in:readme fork:false": 1,
+    "\"TypeSafe\" \"Jev\" fork:false": 1,
     "code:\"api.typesafe.ai\" in:file": 1,
     "code:\"@typesafe-ai/sdk\" in:file": 1,
     "code:\"TYPESAFE_API_KEY\" in:file": 3,
@@ -48108,7 +48108,7 @@
       "status": "review",
       "discoveredAt": "2026-10-15T15:36:19.602Z",
       "attempts": 5,
-      "stars": 352,
+      "stars": 351,
       "checkedAt": "2026-11-20T20:24:55.280Z",
       "lastReview": {
         "repo": "zilliztech/vector-graph-rag",
@@ -51668,7 +51668,7 @@
       "status": "review",
       "discoveredAt": "2026-10-15T15:36:19.602Z",
       "attempts": 5,
-      "stars": 16086,
+      "stars": 16110,
       "checkedAt": "2026-11-20T20:24:55.280Z",
       "lastReview": {
         "repo": "genspark-ai/genoffice",
@@ -68939,7 +68939,7 @@
       "status": "review",
       "discoveredAt": "2026-10-15T21:26:03.915Z",
       "attempts": 5,
-      "stars": 9,
+      "stars": 10,
       "checkedAt": "2026-12-02T02:40:47.277Z",
       "lastReview": {
         "repo": "alphaperseii3000/jev-effort-router",
@@ -100885,7 +100885,7 @@
       "status": "review",
       "discoveredAt": "2026-11-13T18:34:49.934Z",
       "attempts": 2,
-      "stars": 1576,
+      "stars": 1578,
       "checkedAt": "2026-12-15T13:59:00.564Z",
       "lastReview": {
         "repo": "frutik/awesome-search",
@@ -101386,7 +101386,7 @@
       "status": "review",
       "discoveredAt": "2026-11-13T18:34:49.934Z",
       "attempts": 2,
-      "stars": 38,
+      "stars": 37,
       "checkedAt": "2026-12-17T05:56:31.511Z",
       "lastReview": {
         "repo": "luckykuang/sub2api-plus",
@@ -105247,7 +105247,7 @@
       "status": "review",
       "discoveredAt": "2026-11-13T19:46:04.048Z",
       "attempts": 2,
-      "stars": 11460,
+      "stars": 11473,
       "checkedAt": "2026-12-17T05:56:31.511Z",
       "lastReview": {
         "repo": "awesome-opencode/awesome-opencode",
@@ -108623,7 +108623,7 @@
       "status": "error",
       "discoveredAt": "2026-11-13T19:46:04.048Z",
       "attempts": 2,
-      "stars": 1240,
+      "stars": 1242,
       "checkedAt": "2026-12-15T13:59:00.564Z",
       "retryAt": "2026-12-17T13:59:00.564Z"
     },
@@ -110598,7 +110598,7 @@
       "status": "review",
       "discoveredAt": "2026-11-14T06:28:29.913Z",
       "attempts": 1,
-      "stars": 966,
+      "stars": 967,
       "checkedAt": "2026-11-19T20:40:42.538Z",
       "lastReview": {
         "repo": "valen-team/valen",
@@ -112967,7 +112967,7 @@
       "status": "error",
       "discoveredAt": "2026-11-14T06:28:29.913Z",
       "attempts": 2,
-      "stars": 15,
+      "stars": 17,
       "checkedAt": "2026-12-15T13:59:00.564Z",
       "retryAt": "2026-12-17T13:59:00.564Z"
     },
@@ -122688,7 +122688,7 @@
       "status": "review",
       "discoveredAt": "2026-11-14T22:28:00.367Z",
       "attempts": 1,
-      "stars": 34,
+      "stars": 35,
       "checkedAt": "2026-11-21T07:13:41.471Z",
       "lastReview": {
         "repo": "alexgreensh/eval-genius",
@@ -141180,7 +141180,7 @@
       "status": "review",
       "discoveredAt": "2026-11-18T20:35:37.984Z",
       "attempts": 1,
-      "stars": 48,
+      "stars": 49,
       "checkedAt": "2026-12-02T02:40:47.277Z",
       "lastReview": {
         "repo": "trillion-labs/trida-stack",
@@ -151907,7 +151907,7 @@
       "status": "review",
       "discoveredAt": "2026-11-21T07:13:41.471Z",
       "attempts": 1,
-      "stars": 0,
+      "stars": 1,
       "checkedAt": "2026-12-04T07:58:09.431Z",
       "lastReview": {
         "repo": "lucabae/jev-youtube",
@@ -171613,7 +171613,7 @@
       "status": "review",
       "discoveredAt": "2026-11-26T21:37:08.834Z",
       "attempts": 1,
-      "stars": 6,
+      "stars": 8,
       "checkedAt": "2026-12-07T08:20:04.759Z",
       "lastReview": {
         "repo": "marcopoli/decision4rec",
@@ -171886,7 +171886,7 @@
       "status": "review",
       "discoveredAt": "2026-11-26T21:37:08.834Z",
       "attempts": 1,
-      "stars": 2,
+      "stars": 3,
       "checkedAt": "2026-12-07T08:20:04.759Z",
       "lastReview": {
         "repo": "n9394/openlex",
@@ -172935,7 +172935,7 @@
       "status": "review",
       "discoveredAt": "2026-11-27T08:39:22.387Z",
       "attempts": 1,
-      "stars": 478,
+      "stars": 479,
       "checkedAt": "2026-12-07T08:20:04.759Z",
       "lastReview": {
         "repo": "skjack/-lip-",
@@ -187765,7 +187765,7 @@
       "status": "review",
       "discoveredAt": "2026-12-04T20:54:06.790Z",
       "attempts": 1,
-      "stars": 0,
+      "stars": 1,
       "checkedAt": "2026-12-17T05:56:31.511Z",
       "lastReview": {
         "repo": "hyperbolictonic/opencode-anti-slop",
@@ -211166,7 +211166,7 @@
       "status": "review",
       "discoveredAt": "2026-12-10T22:51:00.906Z",
       "attempts": 1,
-      "stars": 1935,
+      "stars": 1952,
       "checkedAt": "2026-12-24T22:58:55.765Z",
       "lastReview": {
         "repo": "gogoymh/ontology-anything",
@@ -220043,7 +220043,7 @@
       "status": "pending",
       "discoveredAt": "2026-12-18T12:51:24.287Z",
       "attempts": 0,
-      "stars": 6
+      "stars": 10
     },
     "un4gt/status-for-router-tumuer-me": {
       "status": "pending",
@@ -221860,7 +221860,7 @@
       "status": "pending",
       "discoveredAt": "2026-12-21T15:29:47.598Z",
       "attempts": 0,
-      "stars": 0
+      "stars": 1
     },
     "tsutushi0628/ai-usomatsu-checker-x": {
       "status": "pending",
@@ -226491,6 +226491,132 @@
       "discoveredAt": "2026-12-28T06:43:08.936Z",
       "attempts": 0,
       "stars": 1
+    },
+    "jameszhaoy/jinghong": {
+      "status": "pending",
+      "discoveredAt": "2026-12-28T22:31:27.308Z",
+      "attempts": 0,
+      "stars": 197
+    },
+    "rusinus12-droid/libra_world_manager": {
+      "status": "pending",
+      "discoveredAt": "2026-12-28T22:31:27.308Z",
+      "attempts": 0,
+      "stars": 3
+    },
+    "surendranb/free-inference": {
+      "status": "pending",
+      "discoveredAt": "2026-12-28T22:31:27.308Z",
+      "attempts": 0,
+      "stars": 18
+    },
+    "yomiamy/jev-mobile-mcp": {
+      "status": "pending",
+      "discoveredAt": "2026-12-28T22:31:27.308Z",
+      "attempts": 0,
+      "stars": 1
+    },
+    "zhouyunsheng31/pi-roam-auto-project": {
+      "status": "pending",
+      "discoveredAt": "2026-12-28T22:31:27.308Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "xavier34s/clairicatlas": {
+      "status": "pending",
+      "discoveredAt": "2026-12-28T22:31:27.308Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "mnemon-dev/mnemon": {
+      "status": "pending",
+      "discoveredAt": "2026-12-28T22:31:27.308Z",
+      "attempts": 0,
+      "stars": 809
+    },
+    "kdimtricp/tmapp": {
+      "status": "pending",
+      "discoveredAt": "2026-12-28T22:31:27.308Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "weihanfeng/pi-chalky": {
+      "status": "pending",
+      "discoveredAt": "2026-12-28T22:31:27.308Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "srujanpwork-stack/reddit-leads-finder": {
+      "status": "pending",
+      "discoveredAt": "2026-12-28T22:31:27.308Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "zhivita/zhivita-paas-skills": {
+      "status": "pending",
+      "discoveredAt": "2026-12-28T22:31:27.308Z",
+      "attempts": 0,
+      "stars": 3
+    },
+    "suxeca/dsh-plugin": {
+      "status": "pending",
+      "discoveredAt": "2026-12-28T22:31:27.308Z",
+      "attempts": 0,
+      "stars": 3
+    },
+    "butterflydive/diqbia": {
+      "status": "pending",
+      "discoveredAt": "2026-12-28T22:31:27.308Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "mobinx/awesome-mcp-list": {
+      "status": "pending",
+      "discoveredAt": "2026-12-28T22:31:27.308Z",
+      "attempts": 0,
+      "stars": 939
+    },
+    "g0-0000/rerank-to-jev": {
+      "status": "pending",
+      "discoveredAt": "2026-12-28T22:31:27.308Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "sujith-103/openbrowser": {
+      "status": "pending",
+      "discoveredAt": "2026-12-28T22:31:27.308Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "nadirblazesoar/scvqsy": {
+      "status": "pending",
+      "discoveredAt": "2026-12-28T22:31:27.308Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "thegenius08/aliseo-meteo": {
+      "status": "pending",
+      "discoveredAt": "2026-12-28T22:31:27.308Z",
+      "attempts": 0,
+      "stars": 1
+    },
+    "zepigit/cpa-decisions-plugin": {
+      "status": "pending",
+      "discoveredAt": "2026-12-28T22:31:27.308Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "headcountlabs/remote-healthcare-jobs": {
+      "status": "pending",
+      "discoveredAt": "2026-12-28T22:31:27.308Z",
+      "attempts": 0,
+      "stars": 0
+    },
+    "trevithj/systemone": {
+      "status": "pending",
+      "discoveredAt": "2026-12-28T22:31:27.308Z",
+      "attempts": 0,
+      "stars": 0
     }
   },
   "nextReviewLane": "pending"
