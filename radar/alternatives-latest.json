@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-29T00:22:46.615Z",
+  "at": "2026-12-29T11:40:28.190Z",
   "model": "jev-latest",
   "status": "partial",
   "sources": [
@@ -20,28 +20,12 @@
     "ok": 0,
     "failed": 0
   },
-  "reviewed": 1,
+  "reviewed": 0,
   "added": 0,
   "pending": 254,
   "overflow": 0,
   "evicted": 0,
-  "receipts": [
-    {
-      "repo": "nicolaeser/n8n-nodes-decision-models",
-      "status": "review",
-      "score": {
-        "jevAbout": 0.07,
-        "jevKeep": "review",
-        "jevKeepConfidence": 0.22,
-        "category": "other"
-      },
-      "sha": "4d0362f31adb773f27040e61ec907004967debd9",
-      "evidenceUrl": "https://github.com/nicolaeser/n8n-nodes-decision-models/blob/4d0362f31adb773f27040e61ec907004967debd9/README.md",
-      "evidenceSha256": "3d37b127d532e704bc4ecbe53a19aade9b06566b7c7f9d794fd775046006f62f",
-      "model": "jev-latest",
-      "checkedAt": "2026-12-29T00:22:46.615Z"
-    }
-  ],
+  "receipts": [],
   "identity": {
     "ok": 0,
     "failed": 0,
@@ -50,7 +34,6 @@
     "resolved": []
   },
   "discoveryPending": 0,
-  "reusedReviews": 1,
   "buffered": 0,
   "queue": {
     "pending": 0,

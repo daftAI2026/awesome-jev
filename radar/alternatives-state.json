@@ -81,7 +81,7 @@
         "checkedAt": "2026-12-25T20:52:25.186Z"
       },
       "retryAt": "2027-01-01T20:52:25.186Z",
-      "stars": 7,
+      "stars": 8,
       "reviewFingerprint": "3ae203e3902764b16ae7b444cb38e9053b71b308334f6fa184edef1f62e8febf",
       "modelReviewedAt": "2026-12-25T20:52:25.186Z"
     },
@@ -413,7 +413,7 @@
         "checkedAt": "2026-11-05T01:48:37.461Z"
       },
       "retryAt": "2027-01-01T20:52:25.186Z",
-      "stars": 36564
+      "stars": 36572
     },
     "pai-cuhk/sleepjev": {
       "status": "review",
@@ -1121,7 +1121,7 @@
         "checkedAt": "2026-12-25T20:52:25.186Z"
       },
       "retryAt": "2027-01-01T20:52:25.186Z",
-      "stars": 8417
+      "stars": 8418
     },
     "rotsl/layaagent": {
       "status": "error",
@@ -4502,7 +4502,7 @@
       "status": "review",
       "discoveredAt": "2026-11-03T21:16:22.900Z",
       "attempts": 8,
-      "stars": 11,
+      "stars": 12,
       "checkedAt": "2026-12-24T10:55:30.630Z",
       "lastReview": {
         "repo": "atvari-eu/opencode-decisions",
@@ -5028,7 +5028,7 @@
       "status": "review",
       "discoveredAt": "2026-11-27T23:44:39.009Z",
       "attempts": 5,
-      "stars": 637,
+      "stars": 639,
       "checkedAt": "2026-12-26T10:37:08.496Z",
       "lastReview": {
         "repo": "omnijev/flide",
