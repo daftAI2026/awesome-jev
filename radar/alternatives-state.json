@@ -413,7 +413,7 @@
         "checkedAt": "2026-11-05T01:48:37.461Z"
       },
       "retryAt": "2027-01-01T20:52:25.186Z",
-      "stars": 36554
+      "stars": 36564
     },
     "pai-cuhk/sleepjev": {
       "status": "review",
@@ -488,7 +488,7 @@
         "checkedAt": "2026-12-25T20:52:25.186Z"
       },
       "retryAt": "2027-01-01T20:52:25.186Z",
-      "stars": 128,
+      "stars": 129,
       "reviewFingerprint": "3281d671fa3bf2d6fad4eaa70f32fe1a5cbea0f798ea9e3af886c415e71f1f34",
       "modelReviewedAt": "2026-12-25T20:52:25.186Z"
     },
@@ -728,7 +728,7 @@
         "checkedAt": "2026-12-25T20:52:25.186Z"
       },
       "retryAt": "2027-01-01T20:52:25.186Z",
-      "stars": 2,
+      "stars": 3,
       "reviewFingerprint": "e336af588dfdc79d9339b4c371b92b8095f2e3926f8f87f58062d8f3efcb6c5e",
       "modelReviewedAt": "2026-12-25T20:52:25.186Z"
     },
@@ -830,7 +830,7 @@
         "checkedAt": "2026-12-25T20:52:25.186Z"
       },
       "retryAt": "2027-01-01T20:52:25.186Z",
-      "stars": 1,
+      "stars": 2,
       "reviewFingerprint": "0e25ac27aa1102ac3d68cd4d16e75ece090c7c7c70f0aba1241f074e93b40d1f",
       "modelReviewedAt": "2026-12-25T20:52:25.186Z"
     },
@@ -1121,7 +1121,7 @@
         "checkedAt": "2026-12-25T20:52:25.186Z"
       },
       "retryAt": "2027-01-01T20:52:25.186Z",
-      "stars": 8413
+      "stars": 8417
     },
     "rotsl/layaagent": {
       "status": "error",
@@ -5455,9 +5455,9 @@
     "nicolaeser/n8n-nodes-decision-models": {
       "status": "review",
       "discoveredAt": "2026-12-21T22:44:40.017Z",
-      "attempts": 1,
+      "attempts": 2,
       "stars": 0,
-      "checkedAt": "2026-12-21T22:44:40.017Z",
+      "checkedAt": "2026-12-29T00:22:46.615Z",
       "lastReview": {
         "repo": "nicolaeser/n8n-nodes-decision-models",
         "status": "review",
@@ -5471,9 +5471,9 @@
         "evidenceUrl": "https://github.com/nicolaeser/n8n-nodes-decision-models/blob/4d0362f31adb773f27040e61ec907004967debd9/README.md",
         "evidenceSha256": "3d37b127d532e704bc4ecbe53a19aade9b06566b7c7f9d794fd775046006f62f",
         "model": "jev-latest",
-        "checkedAt": "2026-12-21T22:44:40.017Z"
+        "checkedAt": "2026-12-29T00:22:46.615Z"
       },
-      "retryAt": "2026-12-28T22:44:40.017Z",
+      "retryAt": "2027-01-05T00:22:46.615Z",
       "reviewFingerprint": "9ca759f13da0db830bcbe0c69dc90f384939786e476d47327c13ea112a534b95",
       "modelReviewedAt": "2026-12-21T22:44:40.017Z"
     },
