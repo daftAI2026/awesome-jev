@@ -5815,12 +5815,6 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/emmajsadams/sibyl" />
   </url>
   <url>
-    <loc>https://awesomejev.cc/projects/emoubarak/voice-browser</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/emoubarak/voice-browser" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/emoubarak/voice-browser" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/emoubarak/voice-browser" />
-  </url>
-  <url>
     <loc>https://awesomejev.cc/projects/emretheus/jev-rag-benchmark</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/emretheus/jev-rag-benchmark" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/emretheus/jev-rag-benchmark" />
@@ -12311,6 +12305,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/magitech-ai/typesafe-sdk-godot" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/magitech-ai/typesafe-sdk-godot" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/magitech-ai/typesafe-sdk-godot" />
+  </url>
+  <url>
+    <loc>https://awesomejev.cc/projects/mahdidaemon/voice-browser</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/mahdidaemon/voice-browser" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/mahdidaemon/voice-browser" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/mahdidaemon/voice-browser" />
   </url>
   <url>
     <loc>https://awesomejev.cc/projects/mahdihedhli/foreman-jev-evaluation</loc>
@@ -33091,12 +33091,6 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/emmajsadams/sibyl" />
   </url>
   <url>
-    <loc>https://awesomejev.cc/zh/projects/emoubarak/voice-browser</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/emoubarak/voice-browser" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/emoubarak/voice-browser" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/emoubarak/voice-browser" />
-  </url>
-  <url>
     <loc>https://awesomejev.cc/zh/projects/emretheus/jev-rag-benchmark</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/emretheus/jev-rag-benchmark" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/emretheus/jev-rag-benchmark" />
@@ -39587,6 +39581,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/magitech-ai/typesafe-sdk-godot" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/magitech-ai/typesafe-sdk-godot" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/magitech-ai/typesafe-sdk-godot" />
+  </url>
+  <url>
+    <loc>https://awesomejev.cc/zh/projects/mahdidaemon/voice-browser</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/mahdidaemon/voice-browser" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/mahdidaemon/voice-browser" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/mahdidaemon/voice-browser" />
   </url>
   <url>
     <loc>https://awesomejev.cc/zh/projects/mahdihedhli/foreman-jev-evaluation</loc>
@@ -60367,12 +60367,6 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/emmajsadams/sibyl" />
   </url>
   <url>
-    <loc>https://awesomejev.cc/ja/projects/emoubarak/voice-browser</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/emoubarak/voice-browser" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/emoubarak/voice-browser" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/emoubarak/voice-browser" />
-  </url>
-  <url>
     <loc>https://awesomejev.cc/ja/projects/emretheus/jev-rag-benchmark</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/emretheus/jev-rag-benchmark" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/emretheus/jev-rag-benchmark" />
@@ -66863,6 +66857,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/magitech-ai/typesafe-sdk-godot" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/magitech-ai/typesafe-sdk-godot" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/magitech-ai/typesafe-sdk-godot" />
+  </url>
+  <url>
+    <loc>https://awesomejev.cc/ja/projects/mahdidaemon/voice-browser</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/mahdidaemon/voice-browser" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/mahdidaemon/voice-browser" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/mahdidaemon/voice-browser" />
   </url>
   <url>
     <loc>https://awesomejev.cc/ja/projects/mahdihedhli/foreman-jev-evaluation</loc>

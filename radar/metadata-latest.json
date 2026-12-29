@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "baselineSha": "2baa54d0dc4af0bc9637d836bad251c047fa7415",
-  "at": "2026-12-29T08:15:51.910Z",
+  "baselineSha": "5e921b2fbb19795e58e8705571d0fa7d39692077",
+  "at": "2026-12-29T20:45:03.722Z",
   "totalProjects": 3760,
   "metadata": {
-    "ok": 3590,
-    "failed": 170,
+    "ok": 3589,
+    "failed": 171,
     "batches": 77,
     "cost": 77,
     "other": 3660,
-    "remaining": 170,
+    "remaining": 171,
     "attempted": 3760,
-    "fresh": 3590,
-    "unavailable": 170,
+    "fresh": 3589,
+    "unavailable": 171,
     "deferredRemaining": 0,
     "top100": {
       "ok": 99,
@@ -24,14 +24,9 @@
     },
     "resolved": [
       {
-        "from": "completetech-llc-ai-research/jev-311-heatmap",
-        "to": "jev-engineering/jev-311-heatmap",
-        "databaseId": 1377732915
-      },
-      {
-        "from": "completetech-llc-ai-research/jev-prune-kit",
-        "to": "jev-engineering/jev-prune-kit",
-        "databaseId": 1377762833
+        "from": "emoubarak/voice-browser",
+        "to": "mahdidaemon/voice-browser",
+        "databaseId": 1411476359
       }
     ]
   },
@@ -882,15 +877,20 @@
       "reason": "github-unavailable-repository"
     },
     {
+      "id": "gh-iammusham-jev-snake",
+      "repo": "iammusham/jev-snake",
+      "reason": "github-unavailable-repository"
+    },
+    {
       "id": "gh-ndolinschi-jevplay",
       "repo": "ndolinschi/jevplay",
       "reason": "github-unavailable-repository"
     }
   ],
   "lifecycle": {
-    "migrated": 2,
+    "migrated": 1,
     "review": 0,
-    "unavailable": 1,
+    "unavailable": 0,
     "restored": 0,
     "checked": 50
   }
