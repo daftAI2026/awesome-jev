@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "baselineSha": "3489d5f606df56e6428e41b31435cd28c9ec6158",
-  "at": "2026-12-28T23:19:54.026Z",
+  "baselineSha": "2baa54d0dc4af0bc9637d836bad251c047fa7415",
+  "at": "2026-12-29T08:15:51.910Z",
   "totalProjects": 3760,
   "metadata": {
-    "ok": 3591,
-    "failed": 169,
+    "ok": 3590,
+    "failed": 170,
     "batches": 77,
     "cost": 77,
     "other": 3660,
-    "remaining": 169,
+    "remaining": 170,
     "attempted": 3760,
-    "fresh": 3591,
-    "unavailable": 169,
+    "fresh": 3590,
+    "unavailable": 170,
     "deferredRemaining": 0,
     "top100": {
       "ok": 99,
@@ -22,7 +22,18 @@
         "alex314618-create/jevrev"
       ]
     },
-    "resolved": []
+    "resolved": [
+      {
+        "from": "completetech-llc-ai-research/jev-311-heatmap",
+        "to": "jev-engineering/jev-311-heatmap",
+        "databaseId": 1377732915
+      },
+      {
+        "from": "completetech-llc-ai-research/jev-prune-kit",
+        "to": "jev-engineering/jev-prune-kit",
+        "databaseId": 1377762833
+      }
+    ]
   },
   "receipts": [
     {
@@ -826,6 +837,11 @@
       "reason": "github-unavailable-repository"
     },
     {
+      "id": "gh-6-boldhu-sa-jev",
+      "repo": "boldhu/sa-jev",
+      "reason": "github-unavailable-repository"
+    },
+    {
       "id": "gh-haseeb-heaven-jev-system-one",
       "repo": "haseeb-heaven/jev-system-one",
       "reason": "github-unavailable-repository"
@@ -872,9 +888,9 @@
     }
   ],
   "lifecycle": {
-    "migrated": 0,
+    "migrated": 2,
     "review": 0,
-    "unavailable": 0,
+    "unavailable": 1,
     "restored": 0,
     "checked": 50
   }

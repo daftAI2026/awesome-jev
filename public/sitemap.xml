@@ -4003,18 +4003,6 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/comoc/jev-minesweeper" />
   </url>
   <url>
-    <loc>https://awesomejev.cc/projects/completetech-llc-ai-research/jev-311-heatmap</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/completetech-llc-ai-research/jev-311-heatmap" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/completetech-llc-ai-research/jev-311-heatmap" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/completetech-llc-ai-research/jev-311-heatmap" />
-  </url>
-  <url>
-    <loc>https://awesomejev.cc/projects/completetech-llc-ai-research/jev-prune-kit</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/completetech-llc-ai-research/jev-prune-kit" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/completetech-llc-ai-research/jev-prune-kit" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/completetech-llc-ai-research/jev-prune-kit" />
-  </url>
-  <url>
     <loc>https://awesomejev.cc/projects/composiohq/composio</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/composiohq/composio" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/composiohq/composio" />
@@ -9775,6 +9763,18 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/jev-engineering/cookbook" />
   </url>
   <url>
+    <loc>https://awesomejev.cc/projects/jev-engineering/jev-311-heatmap</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/jev-engineering/jev-311-heatmap" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/jev-engineering/jev-311-heatmap" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/jev-engineering/jev-311-heatmap" />
+  </url>
+  <url>
+    <loc>https://awesomejev.cc/projects/jev-engineering/jev-prune-kit</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/jev-engineering/jev-prune-kit" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/jev-engineering/jev-prune-kit" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/jev-engineering/jev-prune-kit" />
+  </url>
+  <url>
     <loc>https://awesomejev.cc/projects/jev-engineering/paper-package</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/jev-engineering/paper-package" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/jev-engineering/paper-package" />
@@ -11567,12 +11567,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/lakeday-org/perch" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/lakeday-org/perch" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/lakeday-org/perch" />
-  </url>
-  <url>
-    <loc>https://awesomejev.cc/projects/lalitsonawane/jev-one-system</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/lalitsonawane/jev-one-system" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/lalitsonawane/jev-one-system" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/lalitsonawane/jev-one-system" />
   </url>
   <url>
     <loc>https://awesomejev.cc/projects/lalitsonawane/jev-snake</loc>
@@ -31285,18 +31279,6 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/comoc/jev-minesweeper" />
   </url>
   <url>
-    <loc>https://awesomejev.cc/zh/projects/completetech-llc-ai-research/jev-311-heatmap</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/completetech-llc-ai-research/jev-311-heatmap" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/completetech-llc-ai-research/jev-311-heatmap" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/completetech-llc-ai-research/jev-311-heatmap" />
-  </url>
-  <url>
-    <loc>https://awesomejev.cc/zh/projects/completetech-llc-ai-research/jev-prune-kit</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/completetech-llc-ai-research/jev-prune-kit" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/completetech-llc-ai-research/jev-prune-kit" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/completetech-llc-ai-research/jev-prune-kit" />
-  </url>
-  <url>
     <loc>https://awesomejev.cc/zh/projects/composiohq/composio</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/composiohq/composio" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/composiohq/composio" />
@@ -37057,6 +37039,18 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/jev-engineering/cookbook" />
   </url>
   <url>
+    <loc>https://awesomejev.cc/zh/projects/jev-engineering/jev-311-heatmap</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/jev-engineering/jev-311-heatmap" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/jev-engineering/jev-311-heatmap" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/jev-engineering/jev-311-heatmap" />
+  </url>
+  <url>
+    <loc>https://awesomejev.cc/zh/projects/jev-engineering/jev-prune-kit</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/jev-engineering/jev-prune-kit" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/jev-engineering/jev-prune-kit" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/jev-engineering/jev-prune-kit" />
+  </url>
+  <url>
     <loc>https://awesomejev.cc/zh/projects/jev-engineering/paper-package</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/jev-engineering/paper-package" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/jev-engineering/paper-package" />
@@ -38849,12 +38843,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/lakeday-org/perch" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/lakeday-org/perch" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/lakeday-org/perch" />
-  </url>
-  <url>
-    <loc>https://awesomejev.cc/zh/projects/lalitsonawane/jev-one-system</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/lalitsonawane/jev-one-system" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/lalitsonawane/jev-one-system" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/lalitsonawane/jev-one-system" />
   </url>
   <url>
     <loc>https://awesomejev.cc/zh/projects/lalitsonawane/jev-snake</loc>
@@ -58567,18 +58555,6 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/comoc/jev-minesweeper" />
   </url>
   <url>
-    <loc>https://awesomejev.cc/ja/projects/completetech-llc-ai-research/jev-311-heatmap</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/completetech-llc-ai-research/jev-311-heatmap" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/completetech-llc-ai-research/jev-311-heatmap" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/completetech-llc-ai-research/jev-311-heatmap" />
-  </url>
-  <url>
-    <loc>https://awesomejev.cc/ja/projects/completetech-llc-ai-research/jev-prune-kit</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/completetech-llc-ai-research/jev-prune-kit" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/completetech-llc-ai-research/jev-prune-kit" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/completetech-llc-ai-research/jev-prune-kit" />
-  </url>
-  <url>
     <loc>https://awesomejev.cc/ja/projects/composiohq/composio</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/composiohq/composio" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/composiohq/composio" />
@@ -64339,6 +64315,18 @@
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/jev-engineering/cookbook" />
   </url>
   <url>
+    <loc>https://awesomejev.cc/ja/projects/jev-engineering/jev-311-heatmap</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/jev-engineering/jev-311-heatmap" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/jev-engineering/jev-311-heatmap" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/jev-engineering/jev-311-heatmap" />
+  </url>
+  <url>
+    <loc>https://awesomejev.cc/ja/projects/jev-engineering/jev-prune-kit</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/jev-engineering/jev-prune-kit" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/jev-engineering/jev-prune-kit" />
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/jev-engineering/jev-prune-kit" />
+  </url>
+  <url>
     <loc>https://awesomejev.cc/ja/projects/jev-engineering/paper-package</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/jev-engineering/paper-package" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/jev-engineering/paper-package" />
@@ -66131,12 +66119,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/lakeday-org/perch" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/lakeday-org/perch" />
     <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/lakeday-org/perch" />
-  </url>
-  <url>
-    <loc>https://awesomejev.cc/ja/projects/lalitsonawane/jev-one-system</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://awesomejev.cc/projects/lalitsonawane/jev-one-system" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://awesomejev.cc/zh/projects/lalitsonawane/jev-one-system" />
-    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://awesomejev.cc/ja/projects/lalitsonawane/jev-one-system" />
   </url>
   <url>
     <loc>https://awesomejev.cc/ja/projects/lalitsonawane/jev-snake</loc>
