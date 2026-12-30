@@ -413,7 +413,7 @@
         "checkedAt": "2026-11-05T01:48:37.461Z"
       },
       "retryAt": "2027-01-01T20:52:25.186Z",
-      "stars": 36583
+      "stars": 36590
     },
     "pai-cuhk/sleepjev": {
       "status": "review",
@@ -753,7 +753,7 @@
         "checkedAt": "2026-12-25T20:52:25.186Z"
       },
       "retryAt": "2027-01-01T20:52:25.186Z",
-      "stars": 1658,
+      "stars": 1659,
       "reviewFingerprint": "4b21254181f11cf1e43162da7a1d33b06f14a197c4fded4fd29482139282f1b8",
       "modelReviewedAt": "2026-12-11T11:09:26.388Z"
     },
@@ -830,7 +830,7 @@
         "checkedAt": "2026-12-25T20:52:25.186Z"
       },
       "retryAt": "2027-01-01T20:52:25.186Z",
-      "stars": 4,
+      "stars": 6,
       "reviewFingerprint": "0e25ac27aa1102ac3d68cd4d16e75ece090c7c7c70f0aba1241f074e93b40d1f",
       "modelReviewedAt": "2026-12-25T20:52:25.186Z"
     },
@@ -1121,7 +1121,7 @@
         "checkedAt": "2026-12-25T20:52:25.186Z"
       },
       "retryAt": "2027-01-01T20:52:25.186Z",
-      "stars": 8419
+      "stars": 8420
     },
     "rotsl/layaagent": {
       "status": "error",
@@ -4184,7 +4184,7 @@
       "status": "review",
       "discoveredAt": "2026-10-23T14:27:13.049Z",
       "attempts": 10,
-      "stars": 1544,
+      "stars": 1546,
       "checkedAt": "2026-12-26T10:37:08.496Z",
       "lastReview": {
         "repo": "ollaya-dev/ollaya",
@@ -5349,9 +5349,9 @@
     "nace-ai/nace-mcp-npm": {
       "status": "review",
       "discoveredAt": "2026-12-16T19:38:36.720Z",
-      "attempts": 2,
+      "attempts": 3,
       "stars": 0,
-      "checkedAt": "2026-12-23T20:54:02.182Z",
+      "checkedAt": "2026-12-30T21:40:19.970Z",
       "lastReview": {
         "repo": "nace-ai/nace-mcp-npm",
         "status": "review",
@@ -5365,29 +5365,29 @@
         "evidenceUrl": "https://github.com/nace-ai/nace-mcp-npm/blob/8c41a7bc4cdc0fcb53d54fa95f19c9e15ae3c418/README.md",
         "evidenceSha256": "49ec2c45568ae5bc36014c730d081de098df4cdcdee89117b514070e7c094c8a",
         "model": "jev-latest",
-        "checkedAt": "2026-12-23T20:54:02.182Z"
+        "checkedAt": "2026-12-30T21:40:19.970Z"
       },
-      "retryAt": "2026-12-30T20:54:02.182Z",
+      "retryAt": "2027-01-06T21:40:19.970Z",
       "reviewFingerprint": "fcef9aef0839e74ea6ee3cfbd4a7bb79da899188140c51f6bb759dd88d36ecc2",
       "modelReviewedAt": "2026-12-23T20:54:02.182Z"
     },
     "xenstar/second-judge": {
       "status": "review",
       "discoveredAt": "2026-12-16T19:38:36.720Z",
-      "attempts": 2,
+      "attempts": 3,
       "stars": 2,
-      "checkedAt": "2026-12-23T20:54:02.182Z",
+      "checkedAt": "2026-12-30T21:40:19.970Z",
       "lastReview": {
         "repo": "xenstar/second-judge",
         "status": "review",
         "reason": "missing-open-source-license",
-        "sha": "c18d557d5ced0df1750ab6470d8f9fbef0d74fa8",
-        "evidenceUrl": "https://github.com/xenstar/second-judge/blob/c18d557d5ced0df1750ab6470d8f9fbef0d74fa8/README.md",
-        "evidenceSha256": "fa531f5ca8336aed8295c362c4c70bbeaa63765e8f95d1fdeccca31069817d39",
+        "sha": "36882305f09d0df17e56eca8d6688994f51c4baa",
+        "evidenceUrl": "https://github.com/xenstar/second-judge/blob/36882305f09d0df17e56eca8d6688994f51c4baa/README.md",
+        "evidenceSha256": "df5f1070457264a4686ad63f458670ab3a58f1375f5fe47b53bfc4ca1556f1e1",
         "model": "jev-latest",
-        "checkedAt": "2026-12-23T20:54:02.182Z"
+        "checkedAt": "2026-12-30T21:40:19.970Z"
       },
-      "retryAt": "2026-12-30T20:54:02.182Z"
+      "retryAt": "2027-01-06T21:40:19.970Z"
     },
     "angel291592/dsh-myintent": {
       "status": "review",
@@ -5507,9 +5507,9 @@
     "natuworkguy/flash-jev": {
       "status": "review",
       "discoveredAt": "2026-12-23T20:54:02.182Z",
-      "attempts": 1,
+      "attempts": 2,
       "stars": 0,
-      "checkedAt": "2026-12-23T20:54:02.182Z",
+      "checkedAt": "2026-12-30T21:40:19.970Z",
       "lastReview": {
         "repo": "natuworkguy/flash-jev",
         "status": "review",
@@ -5523,9 +5523,9 @@
         "evidenceUrl": "https://github.com/natuworkguy/flash-jev/blob/e01bedab06061a9280d8e439fe183be06fab8da8/README.md",
         "evidenceSha256": "4ff91ae8c74608fc2bab5f297b215c984312c01b29d123a3cb67719245360405",
         "model": "jev-latest",
-        "checkedAt": "2026-12-23T20:54:02.182Z"
+        "checkedAt": "2026-12-30T21:40:19.970Z"
       },
-      "retryAt": "2026-12-30T20:54:02.182Z",
+      "retryAt": "2027-01-06T21:40:19.970Z",
       "reviewFingerprint": "88286b36013a27ec0e496dd1ea3cc66e5e6ed783ca0f7a43146a3e6ba8d0e1ce",
       "modelReviewedAt": "2026-12-23T20:54:02.182Z"
     },
@@ -5536,6 +5536,24 @@
       "stars": 0,
       "checkedAt": "2026-12-27T20:00:47.780Z",
       "retryAt": "2026-12-31T20:00:47.780Z"
+    },
+    "cassettetapecrackle/musdk": {
+      "status": "review",
+      "discoveredAt": "2026-12-30T21:40:19.970Z",
+      "attempts": 1,
+      "stars": 0,
+      "checkedAt": "2026-12-30T21:40:19.970Z",
+      "lastReview": {
+        "repo": "cassettetapecrackle/musdk",
+        "status": "review",
+        "reason": "insufficient-alternative-context",
+        "sha": "22f073a87d73a86cb04e4fba5326ee7ac21cc15d",
+        "evidenceUrl": "https://github.com/cassettetapecrackle/musdk/blob/22f073a87d73a86cb04e4fba5326ee7ac21cc15d/README.md",
+        "evidenceSha256": "594998f5e2c0f33ce4f2535805522836509b9a8fc7bda36de832e3d6dffd8bb1",
+        "model": "jev-latest",
+        "checkedAt": "2026-12-30T21:40:19.970Z"
+      },
+      "retryAt": "2027-01-06T21:40:19.970Z"
     }
   },
   "nextReviewLane": "pending"
