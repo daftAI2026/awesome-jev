@@ -8788,5 +8788,35 @@
     "reason": null,
     "originalUrl": "https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/",
     "aihotUrl": "https://aihot.news/items/ltanivh9rfs8vzsx3atgda4kb"
+  },
+  {
+    "id": "eafsdbnikyi1fndx0lw118fys",
+    "title": "jev-1.16.0 年底前半价",
+    "originalTitle": null,
+    "summary": "还剩三天！\njev-1.16.0 年底前半价\n每百万 token 2.1 美分\n赶在新年前把所有事都自动化起来",
+    "sourceName": "X：TypeSafe AI (@typesafeai)",
+    "publishedAt": "2026-12-29T19:27:27.000Z",
+    "discoveredAt": "2026-12-29T19:36:02.875Z",
+    "category": "ai-models",
+    "score": 20,
+    "selected": false,
+    "reason": null,
+    "originalUrl": "https://x.com/typesafeai/status/2137993921686822923",
+    "aihotUrl": "https://aihot.news/items/eafsdbnikyi1fndx0lw118fys"
+  },
+  {
+    "id": "qk4oq2yvqzi5mh76h85hsavd6",
+    "title": "TechCrunch 预测：2027 年 AI 使用更便宜、建设更昂贵",
+    "originalTitle": "AI will get cheaper to use, and pricier to build, in 2027",
+    "summary": "TechCrunch 采访多位投资人预测，2027 年 AI 推理与 token 成本将继续下降，而 GPU、电力与融资成本推高建设开支。自夏季以来 token 消耗增长 89%，但整体 token 支出持平，企业开始质疑闭源前沿模型的投入回报。投资人预计 neocloud 将出现整合，竞争焦点转向推理优化、本地部署与分发层。",
+    "sourceName": "TechCrunch：AI（RSS）",
+    "publishedAt": "2026-12-29T15:45:00.000Z",
+    "discoveredAt": "2026-12-29T16:55:03.269Z",
+    "category": "opinion",
+    "score": 61,
+    "selected": false,
+    "reason": null,
+    "originalUrl": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+    "aihotUrl": "https://aihot.news/items/qk4oq2yvqzi5mh76h85hsavd6"
   }
 ]
