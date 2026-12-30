@@ -1,5 +1,5 @@
 <!-- PROJECT_COUNT:START -->
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Site](https://img.shields.io/badge/site-awesomejev.cc-000?style=classic)](https://awesomejev.cc) ![Projects](https://img.shields.io/badge/projects-3592-10b981?style=classic) [![Checks](https://github.com/daftAI2026/awesome-jev/actions/workflows/site.yml/badge.svg?branch=main&event=push)](https://github.com/daftAI2026/awesome-jev/actions/workflows/site.yml) [![Stars](https://img.shields.io/github/stars/daftAI2026/awesome-jev?style=classic)](https://github.com/daftAI2026/awesome-jev/stargazers) [![Last Update](https://img.shields.io/github/last-commit/daftAI2026/awesome-jev?label=Last%20update&style=classic)](https://github.com/daftAI2026/awesome-jev/commits/main)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Site](https://img.shields.io/badge/site-awesomejev.cc-000?style=classic)](https://awesomejev.cc) ![Projects](https://img.shields.io/badge/projects-3636-10b981?style=classic) [![Checks](https://github.com/daftAI2026/awesome-jev/actions/workflows/site.yml/badge.svg?branch=main&event=push)](https://github.com/daftAI2026/awesome-jev/actions/workflows/site.yml) [![Stars](https://img.shields.io/github/stars/daftAI2026/awesome-jev?style=classic)](https://github.com/daftAI2026/awesome-jev/stargazers) [![Last Update](https://img.shields.io/github/last-commit/daftAI2026/awesome-jev?label=Last%20update&style=classic)](https://github.com/daftAI2026/awesome-jev/commits/main)
 <!-- PROJECT_COUNT:END -->
 
 # Awesome JEV
@@ -95,6 +95,7 @@ A curated list of **TypeSafe [Jev](https://typesafe.ai/blog/introducing-system-o
 - [**jev-agent-skill-router**](https://github.com/GodsBoy/jev-agent-skill-router) - Typed, confidence-aware agent skill routing with TypeSafe Jev. · `Python`
 - [**pi-jev-auto-mode**](https://github.com/jomatsu/pi-jev-auto-mode) - Jev \(TypeSafe System One\) backed auto mode for the Pi coding agent: semantically auto-approves bash, write, and edit tool calls and fails closed when a decision cannot be made. · `TypeScript`
 - [**jev-skill-suggester**](https://github.com/win4r/jev-skill-suggester) - 用 TypeSafe Jev 推荐已安装 Skill / Bounded installed-skill recommendations with TypeSafe Jev. Python CLI, Codex skill, bilingual docs and live examples. · `Python`
+- [**jev-macos-loop**](https://github.com/jcpsimmons/jev-macos-loop) - Open-source macOS AI computer use and native GUI automation on Apple silicon. Jev + OmniParser CoreML + Apple Vision OCR. Bring your own OpenRouter, Vercel AI Gateway, or TypesafeAI token. · `JavaScript`
 - [**lev**](https://github.com/jlt-commons/lev) - Jolt implementation of Laya non-autoregressive System 1 decision engine · `Clojure`
 - [**opencode-permission-reviewer**](https://github.com/warc0s/opencode-permission-reviewer) - Policy-aware AI permission reviewer for OpenCode V1 and V2. Evaluates tool and command requests, allowing, denying with feedback, or escalating to the user. · `TypeScript`
 - [**CUA-JEV**](https://github.com/ZJU-REAL/CUA-JEV) - Jev for Computer Use · `Python`
@@ -110,6 +111,7 @@ A curated list of **TypeSafe [Jev](https://typesafe.ai/blog/introducing-system-o
 - [**jev-skill-router**](https://github.com/shimo4228/jev-skill-router) - Claude Code plugin: asks TypeSafe Jev which installed skill fits each prompt and logs the answer \(shadow-first\). A working reference for the skill-suggestion cookbook on Claude Code — the README records why it is unlikely to help a strong model as a router. · `Python`
 - [**dsh-jev-interceptor**](https://github.com/AskTheWay/dsh-jev-interceptor) - ⚡ Millisecond System-1 judgement for every tool call in DeepSeek Harness — Jev-powered risk classification &amp; evidence-gated auto-approval. Fail-closed by construction. dsh 生态第一个 System-1 决策插件 · `TypeScript`
 - [**jev-bot**](https://github.com/bl888m/jev-bot) - JEV-powered market decision bot for stocks, crypto and memes. State in, BUY/SELL/HOLD/AVOID out, paper by default · `Python`
+- [**jev-mem**](https://github.com/globalmpc/jev-mem) - jev-mem: TypeSafe Jev ecosystem repository. · `JavaScript`
 - [**jev-router**](https://github.com/dirien/jev-router) - Pass-through model router for Claude Code and Codex CLI that picks a model tier per human turn with Jev, TypeSafe AI's decision model · `JavaScript`
 - [**jcr**](https://github.com/NiazMorshed2007/jcr) - A Jev-powered resolver for agent harnesses to find deterministic commands and their context in a nested capability tree. · `JavaScript`
 - [**jot**](https://github.com/runta-dev/jot) - The first general-purpose System One agent for Jev · `TypeScript`
@@ -130,6 +132,7 @@ A curated list of **TypeSafe [Jev](https://typesafe.ai/blog/introducing-system-o
 - [**agent-chaperone**](https://github.com/agent-chaperone/agent-chaperone) - Screens an AI agent's tool calls before they run and tool results before the agent reads them. An MCP proxy plus a hooks adapter for a client's built-in tools. · `TypeScript`
 - [**jev-harness**](https://github.com/AntonioCoppe/jev-harness) - Decision harness for TypeSafe Jev — confidence gates, shadow mode, recipes, and evals. Claude CLI 48.9s → Jev 1.3s on the same row-filter job. · `TypeScript`
 - [**hermes-switchyard**](https://github.com/bgrablin/hermes-switchyard) - Jev-powered decision plugin for Hermes Agent: automatic skill selection, policy-constrained model routing, typed assessments, and approval-gated computer use on Windows, macOS, and Linux. · `Python`
+- [**jev-sentinel**](https://github.com/harshwasan/jev-sentinel) - Pi coding-agent extension: TypeSafe Jev checks for tool calls, tool outputs and replies \(prompt injection, approvals, secret scrubbing, task pinning\) · `TypeScript`
 - [**omp-jev-compaction**](https://github.com/jerryfane/omp-jev-compaction) - Verbatim Jev-scored context reduction for omp, over TypeSafe or OpenRouter · `TypeScript`
 - [**jev-me**](https://github.com/jon-devlapaz/jev-me) - jev-me is grill-me with jev
 - [**super-jev**](https://github.com/Kevthetech143/super-jev) - A small, extensible decision-to-action harness for TypeSafe Jev · `Python`
@@ -258,6 +261,7 @@ A curated list of **TypeSafe [Jev](https://typesafe.ai/blog/introducing-system-o
 - [**home-assistant-typesafe**](https://github.com/allenporter/home-assistant-typesafe) - Home Assistant conversation integration powered by the Jev / TypeSafe AI API for fast, structured intent routing and device control · `Python`
 - [**Gatewise**](https://github.com/ApexYash11/Gatewise) - Decision infrastructure for autonomous software engineering, powered by typed System-1 decision models \(Jev\). No heuristic fallbacks - real, auditable model decisions. · `Python`
 - [**astrbot\_plugin\_reply\_gate**](https://github.com/AstrBotDevs/astrbot_plugin_reply_gate) - Decides whether a message should reach the LLM at all, using TypeSafe Jev choice probabilities. · `Python`
+- [**jev-model-router**](https://github.com/az9713/jev-model-router) - Jev \(TypeSafe\) model router on the Vercel AI Gateway · `JavaScript`
 - [**decision-circuits**](https://github.com/Barneyjm/decision-circuits) - Decision circuits: typed questions to a System One model, calibrated probabilities back, gates in code. Zero-dependency Python SDK with LangChain, OpenAI Agents, and Claude Agent SDK integrations. · `Python`
 - [**jev-architect**](https://github.com/BenjaminPolge/jev-architect) - Makes Claude Code and Codex ask whether a step needs a generative LLM at all — or whether it belongs on Jev, TypeSafe's System One model. Architecture arbitrage before the code is written.
 - [**switchboard-ai**](https://github.com/cannacre8ive/switchboard-ai) - Adaptive multi-model AI orchestration runtime using Jev for cost-aware routing, confidence-based escalation, tool selection, and model execution · `JavaScript`
@@ -583,6 +587,7 @@ A curated list of **TypeSafe [Jev](https://typesafe.ai/blog/introducing-system-o
 - [**model-router**](https://github.com/muhx/model-router) - Picks the Claude model and reasoning effort for each task with Jev, TypeSafe's System One decision model · `TypeScript`
 - [**ChatToJarvis**](https://github.com/muxare/ChatToJarvis) - ChatToJarvis: TypeSafe Jev ecosystem repository. · `TypeScript`
 - [**jev2mcp**](https://github.com/n8mirai/jev2mcp) - A small intelligence layer for context-aware MCP, plugin, and tool selection. Built with Jev. · `JavaScript`
+- [**ActTap**](https://github.com/Nagai121/ActTap) - ActTap: TypeSafe Jev ecosystem repository. · `JavaScript`
 - [**NanoJev**](https://github.com/nanomangotrkmnia/NanoJev) - NanoJev bot for pvp mainly sword · `TypeScript`
 - [**model-proxy**](https://github.com/neesenk/model-proxy) - model-proxy: TypeSafe Jev ecosystem repository. · `Go`
 - [**agent-battle-royale**](https://github.com/Neha/agent-battle-royale) - Interactive agent-routing demo. The API key and Sites project id stay in local env files. · `TypeScript`
@@ -643,6 +648,7 @@ A curated list of **TypeSafe [Jev](https://typesafe.ai/blog/introducing-system-o
 - [**HACKU-windows-mousebuddy-**](https://github.com/Sohan-150/HACKU-windows-mousebuddy-) - HACKU-windows-mousebuddy-: TypeSafe Jev ecosystem repository. · `TypeScript`
 - [**tripwire**](https://github.com/Sraavan/tripwire) - Claude Code PreToolUse hook that gates tool calls with TypeSafe's Jev · `Python`
 - [**pi-jev-route**](https://github.com/sstehniy/pi-jev-route) - Route mid-run Pi prompts with TypeSafe Jev · `TypeScript`
+- [**work-skills**](https://github.com/steve-swanson/work-skills) - Agent skills for planning, executing, and reviewing code work: plan-work, execute-work, review-work. · `JavaScript`
 - [**omp-jevens-classifier**](https://github.com/STRML/omp-jevens-classifier) - Jev-powered model-judged permission gate for OMP \(TypeSafe System One\) · `TypeScript`
 - [**jev-corrective-rag**](https://github.com/sudeshkar/jev-corrective-rag) - Corrective RAG where every decision gate is a typed System One model call instead of an LLM judge. 7x fewer LLM calls, 4x lower p50 latency. · `Python`
 - [**jev-sql-agent-router**](https://github.com/suniljavadi/jev-sql-agent-router) - jev-sql-agent-router: TypeSafe Jev ecosystem repository. · `Python`
@@ -675,6 +681,7 @@ A curated list of **TypeSafe [Jev](https://typesafe.ai/blog/introducing-system-o
 - [**jev-claude-demo**](https://github.com/vinodjagwani/jev-claude-demo) - This is a small Spring Boot service built around one idea: Jev decides, Claude writes · `Java`
 - [**gmail-triage**](https://github.com/void2610/gmail-triage) - Gmail トリアージ自動化 - Claude Code CLI でメールを分類し、不要メール削除・重要メール Discord 通知 · `Python`
 - [**firstread**](https://github.com/whanyu1212/firstread) - firstread: TypeSafe Jev ecosystem repository. · `TypeScript`
+- [**diverge-jev-unofficial**](https://github.com/WiggidyW/diverge-jev-unofficial) - An unofficial Diverge agent for Jev: structured decisions answered by TypeSafe's Jev, with your own API key. · `Rust`
 - [**jev-triage**](https://github.com/wordsbyvaclav-boop/jev-triage) - Agent skill: let Claude Code sort, filter, classify and score large data with TypeSafe Jev instead of reading it into context · `Python`
 - [**ilmari-plugin-jev**](https://github.com/wraithyy/ilmari-plugin-jev) - ilmari plugin: the jev step, a quick decision on TypeSafe Jev via OpenRouter · `JavaScript`
 - [**agent-guardrail-jev**](https://github.com/xano-community/agent-guardrail-jev) - AI agent tool-call guardrail for Xano: Jev \(TypeSafe AI\) judges each call; Xano allows, blocks, or holds it for human review. · `XS`
@@ -875,6 +882,7 @@ A curated list of **TypeSafe [Jev](https://typesafe.ai/blog/introducing-system-o
 - [**duckdb-jev**](https://github.com/prasanthj/duckdb-jev) - High-throughput, robust native DuckDB extension for batched and streaming TypeSafe/Jev classification, scoring, and semantic predicates from SQL. · `C++`
 - [**jev**](https://github.com/stefafafan/jev) - An unofficial, provider-neutral Unix client for Jev from TypeSafe AI. Written in Go. · `Go`
 - [**typesafe-ai**](https://github.com/Twister915/typesafe-ai) - Typed TypeSafe AI clients for Rust, with async and blocking backends and observable retries. · `Rust`
+- [**hermes-jev-plugin**](https://github.com/ajensenwaud/hermes-jev-plugin) - TypeSafe Jev \(System One\) decision tools for Hermes Agent: jev\_check / jev\_route / jev\_score / jev\_evaluate · `Python`
 - [**JEV\_sees**](https://github.com/CharlesFeng0314/JEV_sees) - Eyes are All JEV Needs - real time visual devisions from RGB, video and RGB-D cameras. · `Python`
 - [**typesafe-sdk-go**](https://github.com/atharvamhaske/typesafe-sdk-go) - unofficial go sdk for typesafe ai. not affiliated with or endorsed by typesafe ai. a side project built to fill the missing go sdk gap, for the community to use. · `Go`
 - [**hunch**](https://github.com/carldaws/hunch) - Probabilistic control flow for Ruby and Rails - powered by TypeSafe's Jev · `Ruby`
@@ -1063,6 +1071,7 @@ A curated list of **TypeSafe [Jev](https://typesafe.ai/blog/introducing-system-o
 - [**jev**](https://github.com/anilsenay/jev) - Unofficial Go client for TypeSafe's System One API  and its model, Jev. · `Go`
 - [**switchboard**](https://github.com/aniruddh-krovvidi/switchboard) - Guardrail + model router for LLM gateways on TypeSafe's Jev \(System One model\), with an independent accuracy/calibration/latency evaluation. Stdlib Python. · `Python`
 - [**clojev**](https://github.com/antlobach/clojev) - Unofficial portable Clojure SDK for TypeSafe System One · `Clojure`
+- [**laguz**](https://github.com/aoprisan/laguz) - laguz: TypeSafe Jev ecosystem repository. · `Lean`
 - [**node-red-contrib-jev**](https://github.com/ayali/node-red-contrib-jev) - Typesafe.AI Jev integration · `HTML`
 - [**LetsDecide**](https://github.com/Azoies1/LetsDecide) - LetsDecide: TypeSafe Jev ecosystem repository. · `Rust`
 - [**jev-mcp-open-source**](https://github.com/baize7815/jev-mcp-open-source) - Self-hosted Jev MCP on Cloudflare Workers with intent routing, retrieval reranking and batch judgments · `TypeScript`
@@ -1176,6 +1185,8 @@ A curated list of **TypeSafe [Jev](https://typesafe.ai/blog/introducing-system-o
 - [**Jev.DotNet**](https://github.com/altinburak/Jev.DotNet) - Jev.DotNet: TypeSafe Jev ecosystem repository. · `C#`
 - [**jevlar**](https://github.com/amscotti/jevlar) - Self-hosted gateway for System One decision-model APIs · `Go`
 - [**pi-jev**](https://github.com/angribot/pi-jev) - Single-file pi extension for batched TypeSafe Jev judgments · `TypeScript`
+- [**roc-jev**](https://github.com/aoprisan/roc-jev) - roc-jev: TypeSafe Jev ecosystem repository. · `Roc`
+- [**zig-jev**](https://github.com/aoprisan/zig-jev) - zig-jev: TypeSafe Jev ecosystem repository. · `Zig`
 - [**jev**](https://github.com/aoughwl/jev) - jev: TypeSafe Jev ecosystem repository. · `Shell`
 - [**ripwire-broker**](https://github.com/aquental/ripwire-broker) - Task-oriented, budgeted MCP code context over Ripwire: three tools, hooks for Claude Code and Codex, optional relevance scoring and per-workspace memory via TypeSafe Jev, optional local-model notes · `Rust`
 - [**askif**](https://github.com/asakaxgit/askif) - Let Jev decide. Typed decisions for your code: ask.if, ask.switch, ask.score. · `TypeScript`
@@ -1209,10 +1220,12 @@ A curated list of **TypeSafe [Jev](https://typesafe.ai/blog/introducing-system-o
 - [**cog-typesafe**](https://github.com/cogcloud-ai/cog-typesafe) - TypeSafe's Jev System One model as a system-one/decisions provider Cog: typed, calibrated decisions through explicit versioned bindings. · `Python`
 - [**typesafeai-sdk-rust-community**](https://github.com/community-ports/typesafeai-sdk-rust-community) - Community-built Rust SDK for the TypeSafe AI API \(System One / Jev\). A port of typesafe-sdk-python · `Rust`
 - [**hoa-rs**](https://github.com/copyleftdev/hoa-rs) - Unofficial Rust crates for TypeSafe's Jev \(System One API\) and the A2A 1.0 agent protocol: typed answers, validators, bounded transport. Independent; not affiliated with TypeSafe. · `Rust`
+- [**typesafer**](https://github.com/cran/typesafer) - :exclamation: This is a read-only mirror of the CRAN R package repository.  typesafer — Client for the 'TypeSafe' AI API. Homepage: https://github.com/reisfe/typesafer, https://docs.typesafe.ai/  Report bugs for this package: https://github.com/reisfe/typesafer/issues · `R`
 - [**ZCode-Jev**](https://github.com/cwywing/ZCode-Jev) - 把 TypeSafe Jev 轻量决策模型接入 ZCode 的决策外脑工具包：零依赖 MCP server（route/grill/review/risk/complete 五个决策工具）+ skills + 治理文档，在任务生命周期关键关口做廉价判断 · `Python`
 - [**JevWrapper**](https://github.com/dagote/JevWrapper) - JevWrapper: TypeSafe Jev ecosystem repository. · `C#`
 - [**decide-mcp**](https://github.com/dakdevs/decide-mcp) - Configurable decision MCP server with AI SDK, Jev, percentage scores, and bias profile routing · `TypeScript`
 - [**jevfilter**](https://github.com/damiensmith1/jevfilter) - Filter anything with plain-English rules, powered by TypeSafe's Jev. · `Python`
+- [**cpa-plugin-typesafe**](https://github.com/dantetemplar/cpa-plugin-typesafe) - TypeSafe \(Jev\) plugin for CLIProxyAPI with per-auth credentials, quota/balance and management UI · `Go`
 - [**jev-mcp**](https://github.com/darthzen/jev-mcp) - MCP server for TypeSafe Jev \(System One\): one typed evaluate tool over streamable HTTP · `Python`
 - [**localjev-mcp**](https://github.com/david-buck/localjev-mcp) - localjev-mcp: TypeSafe Jev ecosystem repository. · `JavaScript`
 - [**jev**](https://github.com/david1gp/jev) - Result-based TypeSafe System One client library and jev command-line interface. · `TypeScript`
@@ -1308,6 +1321,7 @@ A curated list of **TypeSafe [Jev](https://typesafe.ai/blog/introducing-system-o
 - [**jev-saver**](https://github.com/ghraibeh/jev-saver) - Local semantic memory in front of TypeSafe Jev: answers repeated decisions on CPU in ~30 ms, asks Jev only when unsure, and remembers the answer. · `Python`
 - [**typesafe-sdk-golang**](https://github.com/ginovva320/typesafe-sdk-golang) - GitHub project related to TypeSafe AI / Jev: ginovva320/typesafe-sdk-golang · `Go`
 - [**bandwise-kit**](https://github.com/glacer06/bandwise-kit) - bandwise-kit: TypeSafe Jev ecosystem repository. · `TypeScript`
+- [**ns-jev-decider**](https://github.com/glmn/ns-jev-decider) - Jev Oracle custom card for NeuroSquad app · `TypeScript`
 - [**jev**](https://github.com/gnapse/jev) - CLI and MCP server for TypeSafe's Jev model, built for scripts, agents, and automation. · `TypeScript`
 - [**spring-jev-lab**](https://github.com/greenharborlabs/spring-jev-lab) - Spring Boot proof of concept: a typed Java client for TypeSafe AI's Jev and a fail-closed agent request router · `Java`
 - [**n8n-nodes-jev-router**](https://github.com/guptadivyanshu765/n8n-nodes-jev-router) - n8n community node for TypeSafe AI's Jev System One decision model · `TypeScript`
@@ -1334,6 +1348,7 @@ A curated list of **TypeSafe [Jev](https://typesafe.ai/blog/introducing-system-o
 - [**jev-mcp-unraid**](https://github.com/jbowensii/jev-mcp-unraid) - Containerized TypeSafe Jev judgment MCP server \(stdio-&gt;HTTP via mcp-proxy\) for Unraid + MCPJungle · `Dockerfile`
 - [**jev-runner**](https://github.com/jeppevammenkristensen/jev-runner) - Code for querying Jev based on dotnet sdk 11 and C# 15 · `C#`
 - [**jev-mcp**](https://github.com/jfrader/jev-mcp) - Unofficial stdio MCP client for TypeSafe Jev. Bring your own API key. · `Go`
+- [**system-one-decisions**](https://github.com/jifengwu2k/system-one-decisions) - System One decisions client for the TypeSafe API, for Python 2 and Python 3. · `Python`
 - [**jev-gemini**](https://github.com/JoaquinMen/jev-gemini) - Turning Gemini Flash on Vertex AI \(google-genai SDK\) into a fast, calibrated "System One" decision model implementing all three primitives from TypeSafe AI's Jev · `Python`
 - [**aimatey**](https://github.com/johnhenry/aimatey) - aimatey: TypeSafe Jev ecosystem repository. · `TypeScript`
 - [**typesafe-ai**](https://github.com/jonaed1230/typesafe-ai) - Unofficial typed wrapper around the TypeSafe AI SDK: ask typed questions, get unwrapped answers. · `JavaScript`
@@ -1366,6 +1381,7 @@ A curated list of **TypeSafe [Jev](https://typesafe.ai/blog/introducing-system-o
 - [**typesafe-rust-sdk**](https://github.com/makbari/typesafe-rust-sdk) - Unofficial Rust client for the TypeSafe AI API, ported from typesafe-sdk-js · `Rust`
 - [**typesafe-laravel**](https://github.com/marcemarin/typesafe-laravel) - Unofficial PHP/Laravel SDK for TypeSafe AI's decision model \(Jev\): typed choice, score and yes/no questions, a validation rule, and Http::fake\(\)-style testing. · `PHP`
 - [**model-one-connectors**](https://github.com/markus-tobler/model-one-connectors) - A Power Platform custom connector for TypeSafe's Jev System One model. · `C#`
+- [**base-rag-api**](https://github.com/maronnjapan/base-rag-api) - base-rag-api: TypeSafe Jev ecosystem repository. · `TypeScript`
 - [**jevex**](https://github.com/mbilskilets/jevex) - A small Convex component that uses Jev to build a semantic index over your tables. · `TypeScript`
 - [**judgement**](https://github.com/Mentioum/judgement) - Agent-friendly Go library and JSON-first CLI for TypeSafe AI's Jev and System One API · `Go`
 - [**typesafe-sdk-4d**](https://github.com/mesopelagique/typesafe-sdk-4d) - GitHub project related to TypeSafe AI / Jev: mesopelagique/typesafe-sdk-4d · `4D`
@@ -1562,6 +1578,7 @@ A curated list of **TypeSafe [Jev](https://typesafe.ai/blog/introducing-system-o
 - [**Convoy**](https://github.com/gokulnair2001/Convoy) - Semantic end-to-end agent testing for iOS, Android, and web. · `TypeScript`
 - [**smart-labeler**](https://github.com/hkurma/smart-labeler) - GitHub Action that labels new issues and PRs with your repo's existing labels, using TypeSafe's Jev model. · `TypeScript`
 - [**jev-ai-slop-detector**](https://github.com/jxxfdgd/jev-ai-slop-detector) - Chrome extension that flags AI-slop posts on X, LinkedIn and Reddit in real time using the JEV Classifier · `JavaScript`
+- [**codex-context-diet**](https://github.com/konstantinosbotonakis/codex-context-diet) - Codex plugin: Jev-guided dieting of bulky tool results · `TypeScript`
 - [**JevX**](https://github.com/vij-sameerb5/JevX) - When and Where Actually to use Jev in your code base. · `TypeScript`
 - [**llm-to-jev**](https://github.com/alexwestco/llm-to-jev) - Convert LLM prompts to Jev prompts · `JavaScript`
 - [**jevkit**](https://github.com/ariel-frischer/jevkit) - Fast Rust CLI for TypeSafe Jev: typed decisions, offline linting before you pay · `Rust`
@@ -1823,10 +1840,12 @@ A curated list of **TypeSafe [Jev](https://typesafe.ai/blog/introducing-system-o
 - [**pi-guardrails**](https://github.com/hiiamtrong/pi-guardrails) - pi-guardrails: TypeSafe Jev ecosystem repository. · `TypeScript`
 - [**pi-prompt-enhancer**](https://github.com/HikaruEgashira/pi-prompt-enhancer) - pi extension that rates every prompt with TypeSafe's jev decision model and injects the missing pieces as hints. · `TypeScript`
 - [**ai-launcher**](https://github.com/Hiper-nexus/ai-launcher) - Interactive launcher for AI coding CLIs \(Claude, Codex, Gemini\) · `Shell`
+- [**lemieux\_systemone\_compaction**](https://github.com/houllette/lemieux_systemone_compaction) - Cost-aware System One context projection for Lemieux and lmx · `Elixir`
 - [**jevpipe**](https://github.com/hpietukhin/jevpipe) - Unix pipe CLI for TypeSafe Jev \(cat data.json \| jev "..."\) · `Go`
 - [**x-jev-gate**](https://github.com/hrtaym1114-github/x-jev-gate) - X draft gate powered by TypeSafe Jev \(System One\): hard secret checks + Noul scores before you publish. · `Python`
 - [**kblam**](https://github.com/hungryboygeorge/kblam) - kblam: the knowledge base for LLM-assisted mereology. it's a flat-file research/knowledge storage system with enforced organization \(using heuristics, semantic similarity, and Jev evaluation\) to prevent document drift, internal contradictions, incorrect data gleaned from reading superseded sections out of context, and other LLM bullshit. not done · `Python`
 - [**auth-audit-jev**](https://github.com/ianlintner/auth-audit-jev) - Shadow-mode Jev authn/authz event auditing and alert telemetry for OAuth2 and IAM · `Python`
+- [**darkops**](https://github.com/ihs7/darkops) - darkops: TypeSafe Jev ecosystem repository. · `TypeScript`
 - [**jev**](https://github.com/imsukhe/jev) - A wrapper that gets more value out of TypeSafe's JEV model: transcript compaction, cost-control modes, and a local usage ledger for Claude Code and Codex. · `JavaScript`
 - [**jev-cli**](https://github.com/ivanblagdan/jev-cli) - Composable CLI for TypeSafe's Jev classifier: choice, score, and noul with streaming JSON output · `Rust`
 - [**dsh-jev-auto**](https://github.com/jackma5477001/dsh-jev-auto) - dsh-jev-auto: TypeSafe Jev ecosystem repository. · `JavaScript`
@@ -1930,6 +1949,7 @@ A curated list of **TypeSafe [Jev](https://typesafe.ai/blog/introducing-system-o
 - [**pi-typesafe**](https://github.com/twilwa/pi-typesafe) - Pi coding-agent extension built on the TypeSafe AI System One API \(Jev\) · `TypeScript`
 - [**jev-focus-guard**](https://github.com/tx-smitht/jev-focus-guard) - Jev Focus Guard: a local Chrome extension that asks Jev \(System One\) whether page elements are ads or distractions, then hides them. · `JavaScript`
 - [**pm-jev**](https://github.com/unbraind/pm-jev) - Typed, local-first decisions for pm items with Jev-style System One models \(local Ollama tev1 by default; hosted TypeSafe Jev opt-in\) · `TypeScript`
+- [**jevgrep**](https://github.com/varunlohade/jevgrep) - Search code by meaning: ask 'where do we retry failed payments?', get file:line in ~1s. Built on TypeSafe's jev. · `Python`
 - [**comparai**](https://github.com/vbarrai/comparai) - comparai: TypeSafe Jev ecosystem repository. · `TypeScript`
 - [**jev-diff**](https://github.com/VihaanAgarwal/jev-diff) - Compare saved Jev decisions before changing a model, question, or threshold. Offline CLI, zero runtime dependencies. · `Python`
 - [**jev-explorer**](https://github.com/vijayprasath99/jev-explorer) - jev-explorer: TypeSafe Jev ecosystem repository. · `JavaScript`
@@ -2162,6 +2182,7 @@ A curated list of **TypeSafe [Jev](https://typesafe.ai/blog/introducing-system-o
 - [**jev-pick-and-place-study**](https://github.com/tryaksh/jev-pick-and-place-study) - A small reproducible MuJoCo pilot comparing Jev, Claude Haiku, and reactive rules for pick-and-place. · `Python`
 - [**typesafe-jev-traffic-demo**](https://github.com/trycatchkamal/typesafe-jev-traffic-demo) - typesafe-jev-traffic-demo: TypeSafe Jev ecosystem repository. · `Python`
 - [**jev-practice-speed**](https://github.com/tubone24/jev-practice-speed) - A WebGL demo where you play the card game Speed against a CPU whose brain is TypeSafe AI's Jev. The whole point of the app is to measure and show Jev's decision speed and decision accuracy in real time. · `JavaScript`
+- [**decision-arena**](https://github.com/vaheidai/decision-arena) - decision-arena: TypeSafe Jev ecosystem repository. · `HTML`
 - [**jev-measured**](https://github.com/WallerChen/jev-measured) - Measured cost, latency, accuracy and raw output: TypeSafe's Jev and 12 other decision models \(OpenAI Decisions API, Clef, Decider, d1…\) — reproducible · `Python`
 - [**jev-snips-benchmark**](https://github.com/will-rice/jev-snips-benchmark) - Applying Jev to Snips Natural Language Understanding Benchmark · `Python`
 - [**jevllm**](https://github.com/wisalkhanmv/jevllm) - Jev as an LLM \(cz why not\) · `Python`
@@ -2183,6 +2204,7 @@ A curated list of **TypeSafe [Jev](https://typesafe.ai/blog/introducing-system-o
 - [**flight-logs-non-generative-decision-using-jev**](https://github.com/amarpai/flight-logs-non-generative-decision-using-jev) - Demo of using Jev to classify aircraft maintenance logs and flag potential safety risks with confidence-based routing. · `Python`
 - [**jev-seri**](https://github.com/an80x86/jev-seri) - Guncel Gundem: Jev videolarinin kodlari ve olcumleri\(TypeSafe Jev, System One\) · `Python`
 - [**JEV\_LAB**](https://github.com/andervrz/JEV_LAB) - JEV\_LAB: TypeSafe Jev ecosystem repository. · `Python`
+- [**JEV-MINI-LAB**](https://github.com/andervrz/JEV-MINI-LAB) - Order and ticket triage: a Jev decision-model gate in front of Kimi k3, with a 26-case test suite · `Python`
 - [**Jev\_vs\_LLM\_benchmark**](https://github.com/AndreaDAmicis22/Jev_vs_LLM_benchmark) - Jev\_vs\_LLM\_benchmark: TypeSafe Jev ecosystem repository. · `Python`
 - [**jev-access-day**](https://github.com/andreaserradev-gbj/jev-access-day) - A learning scaffold for TypeSafe AI's System One models: eval harness plus a measured, plain-language comparison of the Jev decision model vs an LLM stand-in on 24 real operational decisions. All numbers reproducible from committed run files. · `TypeScript`
 - [**snake-arena-jev-vs-llms**](https://github.com/angelgalvisc/snake-arena-jev-vs-llms) - How many decisions can a model make in a minute, and what do they cost? Jev, a System One decision model, raced against six LLMs on the same Snake boards. · `Python`
@@ -2194,6 +2216,7 @@ A curated list of **TypeSafe [Jev](https://typesafe.ai/blog/introducing-system-o
 - [**jev-case**](https://github.com/BigCandyBunny/jev-case) - Showcase of TypeSafe AI's Jev on 5-minute market data from trade-flow. · `Python`
 - [**gsd-jev-demo**](https://github.com/bioarchitectonic/gsd-jev-demo) - Jev recognizes glycogen storage disease patterns in synthetic USMLE-style vignettes: one Choice question, full option distributions, 14 preserved runs. · `Python`
 - [**Jev-api-experiments**](https://github.com/BipinRajC/Jev-api-experiments) - Empirical experiments and API research for TypeSafe's Jev System One model trained using RLCD · `Python`
+- [**lab-bench**](https://github.com/bks-lab/lab-bench) - Reproducible benchmarks of decision models \(Jev, GLiNER, local LLMs\): CV matching, routing, extraction · `Python`
 - [**jev-shadcn-lint-eval**](https://github.com/blas0/jev-shadcn-lint-eval) - A small second eval for shadcn-ui/lint that uses TypeSafe's Jev to judge the linter's own output. · `JavaScript`
 - [**jev-fanout-bench**](https://github.com/blowxian/jev-fanout-bench) - Measured: asking TypeSafe Jev N questions in one call bills the state once. 2,976 real requests, raw data, exact billing check. · `Python`
 - [**SA-Jev**](https://github.com/BoldHu/SA-Jev) - Jev for GraphRAG · `Python`
@@ -2209,6 +2232,7 @@ A curated list of **TypeSafe [Jev](https://typesafe.ai/blog/introducing-system-o
 - [**jev-ui**](https://github.com/chrisyerga/jev-ui) - Using jev for intelligent UI list filtering · `TypeScript`
 - [**jev-llm-benchmark**](https://github.com/Chronona/jev-llm-benchmark) - jev-llm-benchmark: TypeSafe Jev ecosystem repository. · `TypeScript`
 - [**jev-demo**](https://github.com/co1smos/jev-demo) - Historical paper-trading simulator for evaluating TypeSafe AI JEV decisions · `Python`
+- [**knowing-is-not-using**](https://github.com/ComplexSystemsIntelligence/knowing-is-not-using) - Knowing is not using: a System One decision model recalls facts but does not combine them into a decision. Method, package, complete data and results. · `Jupyter Notebook`
 - [**fraud-triage-jev**](https://github.com/cpipi/fraud-triage-jev) - fraud-triage-jev: TypeSafe Jev ecosystem repository. · `Jupyter Notebook`
 - [**jev-harness**](https://github.com/cyanheads/jev-harness) - Harness for TypeSafe's Jev decision model: typed questions over datasets via OpenRouter, JSONL answers, summary reports. · `TypeScript`
 - [**miu-jev**](https://github.com/dagfinndybvig/miu-jev) - A formally constrained playground where a decision model chooses each legal move · `Python`
@@ -2276,6 +2300,8 @@ A curated list of **TypeSafe [Jev](https://typesafe.ai/blog/introducing-system-o
 - [**Jevals**](https://github.com/Jevals/Jevals) - Jevals \(jevals.com\): independent benchmark of TypeSafe's Jev vs LLMs
 - [**jev-typesafeai-test**](https://github.com/joaomloureiro-daredata/jev-typesafeai-test) - Testing TypesafeAI's "Jev" model using System One API · `Python`
 - [**jev-shortlist**](https://github.com/joaovaleri/jev-shortlist) - A cached Jev prior for active learning: reusable rank fusion, matched ASReview controls, and a no-key evidence replay. · `Python`
+- [**jev-disappearing-logo**](https://github.com/jonathanmelian/jev-disappearing-logo) - Find a hidden TypeSafe logo by covering it. A Jev vision experiment with an interactive replay. · `Python`
+- [**jev-draw**](https://github.com/jonathanmelian/jev-draw) - Jev finds the TypeSafe logo, traces it pixel by pixel with BFS, then tries to find it again using its own sketch. Includes an offline replay. · `HTML`
 - [**jev-shadow**](https://github.com/jonkthomas/jev-shadow) - Test whether TypeSafe Jev answers your questions correctly before you let it decide anything. · `JavaScript`
 - [**roverlab**](https://github.com/juancamiloqhz/roverlab) - A 3D planetary rover sandbox for experimenting with autonomous decisions using TypeSafe AI. · `TypeScript`
 - [**jev-quiz-pilot**](https://github.com/juanfabrega/jev-quiz-pilot) - Put Jev in the pilot's seat of a web quiz. A Python CLI that lets TypeSafe's Jev navigate quizzes in your Chrome and logs every pick, so you can measure how it does. · `Python`
@@ -2355,6 +2381,7 @@ A curated list of **TypeSafe [Jev](https://typesafe.ai/blog/introducing-system-o
 - [**sap-s4-antifraude-jev**](https://github.com/seccoit/sap-s4-antifraude-jev) - POC de detecção de fraude em pedidos de compra no SAP S/4HANA: indicadores em CDS/RAP, app Fiori Elements e decisão tipada do TypeSafe Jev via OpenRouter, em modo sombra. · `JavaScript`
 - [**jev-bilingual-ticket-classification**](https://github.com/sglmr/jev-bilingual-ticket-classification) - Live head-to-head demo: Jev vs Claude Haiku/Sonnet vs local ML on bilingual support-ticket classification · `HTML`
 - [**jev-test**](https://github.com/shaifulshabuj/jev-test) - Empirical benchmarks, task telemetry, and engineering thesis for Jev \(TypeSafe AI\) System One in autonomous agentic organizations · `Python`
+- [**jev-em-logo-finder**](https://github.com/Shay636/jev-em-logo-finder) - Finding the TypeSafe logo in 2 Jev calls with Expectation-Maximization · `Python`
 - [**jev-vs-llm-stock-policy**](https://github.com/sheshisheri-hi/jev-vs-llm-stock-policy) - Side-by-side showcase: traditional LLM vs TypeSafe Jev \(System One\) on stock order policy decisions · `Python`
 - [**jev-game-lab**](https://github.com/shmulc8/jev-game-lab) - Recorded JEV Snake and Tetris experiments, code baselines, and static replay viewers. · `HTML`
 - [**jev-probe**](https://github.com/Shoaib-Asghar/jev-probe) - Testing environment for TypeSafe's Jev model. It applies controlled perturbations \(typos, adversarial text, reordering\) to test cases, executes real API calls, and logs the raw JSON responses to DuckDB. Includes a web dashboard to track probability shifts, latency, and cost against an LLM baseline. · `Python`
@@ -2383,6 +2410,7 @@ A curated list of **TypeSafe [Jev](https://typesafe.ai/blog/introducing-system-o
 - [**jev-cyrillic-audit**](https://github.com/tonysafonov/jev-cyrillic-audit) - Does TypeSafe's Jev keep its accuracy and calibration on Russian? Independent RU vs EN audit \(ECE, reliability diagrams, paired bootstrap\) on parallel human-labelled data. · `Python`
 - [**jev-snake**](https://github.com/TranBaVinhSon/jev-snake) - Head-to-head Snake benchmark racing Jev against frontier LLMs from OpenRouter — same board seed, same 40-second clock, entirely in the browser. · `JavaScript`
 - [**english-2-sql**](https://github.com/trivektor/english-2-sql) - english-2-sql: TypeSafe Jev ecosystem repository. · `JavaScript`
+- [**JEV-POC**](https://github.com/ujjwal-theninehertz/JEV-POC) - This is the POC of new JEV model of Typesafe AI · `TypeScript`
 - [**jevx**](https://github.com/umgbhalla/jevx) - Jev \(TypeSafe System One\) research: API notes, benchmarks, community experiments, agent-loop patterns · `Python`
 - [**thaiexam-jev-charts**](https://github.com/vehas/thaiexam-jev-charts) - Charts: TypeSafe Jev evaluated on Thai standardized exams vs 110 other models · `HTML`
 - [**jev-rag-zh-benchmark**](https://github.com/vicfei/jev-rag-zh-benchmark) - Reproducible Chinese RAG reranking benchmark for Jev \(TypeSafe System One\) — private during build, protocol + scripts + full logs. EN/中文. · `Python`
@@ -2402,6 +2430,7 @@ A curated list of **TypeSafe [Jev](https://typesafe.ai/blog/introducing-system-o
 - [**jev-baseball**](https://github.com/yasumorishima/jev-baseball) - Testing TypeSafe Jev \(a decision-only model\) on MLB judgement tasks against simple baselines · `Python`
 - [**duckdb-jev**](https://github.com/yodablocks/duckdb-jev) - Semantic ORDER BY for DuckDB, backed by TypeSafe AI's Jev model. Ships with independent calibration numbers. · `Python`
 - [**jev-orderby-bench**](https://github.com/yodablocks/jev-orderby-bench) - Does ORDER BY over a Jev probability put rows in a defensible order? Independent ranking, calibration and invariant measurements of TypeSafe AI's Jev: passes six pre-registered gates on 360 labeled rows, fails four of six on graded product relevance. · `Python`
+- [**jev-ad**](https://github.com/ys-qu/jev-ad) - Jev with Foresight: safe language-guided autonomous driving via a language world model \(arXiv:2611.05448\) · `Python`
 - [**jev-traffic-race**](https://github.com/yshraj/jev-traffic-race) - Live demo showing why loop-speed classification matters: Jev vs LLMs on the same events, same clock, honest scorecard. · `TypeScript`
 - [**jev-demo-land-or-water**](https://github.com/zachary-walters/jev-demo-land-or-water) - jev-demo-land-or-water: TypeSafe Jev ecosystem repository. · `Python`
 - [**jev-context-filter-harness**](https://github.com/zacharytgray/jev-context-filter-harness) - Screening LLM agent tool output for relevance and prompt injection with Jev, a hosted System One classifier. Harness, test beds, run records and analysis. · `Python`
@@ -2513,6 +2542,7 @@ A curated list of **TypeSafe [Jev](https://typesafe.ai/blog/introducing-system-o
 - [**jev-model-test**](https://github.com/AditiSonawane96/jev-model-test) - Testing Jev, the System One model from TypeSafe AI, to check whether a resume and a job description align before applying.
 - [**triagem-inteligente-com-jev**](https://github.com/alevtelles/triagem-inteligente-com-jev) - Demo de triagem inteligente de atendimento de cartao de credito: em vez de uma IA generica decidir sozinha em texto livre, o sistema classifica o chamado e aciona regras de negocio auditaveis e controladas, evitando decisoes financeiras regulatorias tomadas as cegas por um LLM. · `TypeScript`
 - [**agent-studio-demos**](https://github.com/algolia/agent-studio-demos) - Public demos for Algolia Agent Studio ✨ · `JavaScript`
+- [**MyJev**](https://github.com/allen716/MyJev) - ava &amp; Python dual-language demo for AI Agent Jev \(System One decision layer\) · `Java`
 - [**TS-PRIMITIVES-DEMO**](https://github.com/alphastack1/TS-PRIMITIVES-DEMO) - An interactive demo of TypeSafe's four Jev primitives. · `JavaScript`
 - [**jev-confidence-kit**](https://github.com/AnakinRM/jev-confidence-kit) - Question-design and confidence-calibration toolkit for TypeSafe's Jev \(System One\) API — a Claude Code plugin skill.
 - [**jev-lab**](https://github.com/andrest04/jev-lab) - A local Node lab for TypeSafe's Jev \(System One\): typed questions in, probabilities out. The API key never leaves your machine. · `JavaScript`
@@ -2562,6 +2592,7 @@ A curated list of **TypeSafe [Jev](https://typesafe.ai/blog/introducing-system-o
 - [**jev-swap**](https://github.com/HomenShum/jev-swap) - Claude Code skill: swap System 2 LLM pipeline components for System 1 TypeSafe Jev decisions via investigation, live three-arm eval, fallback, and an independent judge · `Python`
 - [**jev-lab**](https://github.com/HurayrahB/jev-lab) - Hands-on experiments with TypeSafe's Jev \(System One model\): primitives, routing, ranking, with captured outputs and lab notes · `Python`
 - [**jev-evaluator**](https://github.com/IN0977-TAES-I/jev-evaluator) - jev-evaluator: TypeSafe Jev ecosystem repository. · `TypeScript`
+- [**Jev\_experiment**](https://github.com/Isaac0424/Jev_experiment) - Jev\_experiment: TypeSafe Jev ecosystem repository. · `Python`
 - [**jev-inquiry-example**](https://github.com/isikawatatsuki/jev-inquiry-example) - JEVを使った会話形式の問い合わせ分類チュートリアル · `TypeScript`
 - [**jev-decision-lab**](https://github.com/ito-system/jev-decision-lab) - TypeSafe AI の Jev を体験する社内勉強会用デモ（文章を書かないAIに、判断してもらう。） · `TypeScript`
 - [**jev-how-to**](https://github.com/javaAndScriptDeveloper/jev-how-to) - How to use Jev from Java: typed AI decisions. A runnable Jev example. · `Java`
@@ -2600,6 +2631,7 @@ A curated list of **TypeSafe [Jev](https://typesafe.ai/blog/introducing-system-o
 - [**System-One-Decision-Models-with-Jev**](https://github.com/PacktPublishing/System-One-Decision-Models-with-Jev) - System One Decision Models with Jev, published by Packt · `Python`
 - [**decision-layer**](https://github.com/peterdschmitt/decision-layer) - decision-layer: TypeSafe Jev ecosystem repository. · `Astro`
 - [**decision-apis-class**](https://github.com/pswider/decision-apis-class) - Class materials: decision APIs \(Jev, Microsoft-Decision-1, Gemini Decisions API\) and a real example scoring Medicare cost report coding
+- [**jev-with-style**](https://github.com/quonfig/jev-with-style) - Jev \(TypeSafe AI\) questions, model, and thresholds managed as Quonfig config · `TypeScript`
 - [**dsh**](https://github.com/Quyenld9699/dsh) - dsh: TypeSafe Jev ecosystem repository. · `PowerShell`
 - [**lab-jev**](https://github.com/rai-wtnb/lab-jev) - Go samples for trying TypeSafe's Jev \(System One\) API with the standard library only · `Go`
 - [**javafest**](https://github.com/Ranganaths/javafest) - Three Scala 3 examples of System One \(Jev/Kev\) and System Two \(Ollama\) decision models · `Scala`
@@ -2607,6 +2639,7 @@ A curated list of **TypeSafe [Jev](https://typesafe.ai/blog/introducing-system-o
 - [**model-router-workshop**](https://github.com/Rhys-Lindmark/model-router-workshop) - Don't ask the model which model: route prompts with Jev's judgments and a truth table in code. A 15-minute AI Engineer workshop with slides, starter and solution. · `HTML`
 - [**typesafe-tutorial**](https://github.com/rickysullivan/typesafe-tutorial) - Notebooks built while learning TypeSafe AI's System One model Jev · `Jupyter Notebook`
 - [**jev**](https://github.com/ritchieking/jev) - An explainer for Jev, TypeSafe's decision model · `TypeScript`
+- [**jev-recommender**](https://github.com/rohittiwari-dev/jev-recommender) - jev-recommender: TypeSafe Jev ecosystem repository. · `TypeScript`
 - [**Jev\_Application**](https://github.com/SachinMishra-ux/Jev_Application) - Jev\_Application: TypeSafe Jev ecosystem repository. · `JavaScript`
 - [**jev-explained**](https://github.com/sambhav/jev-explained) - jev-explained: TypeSafe Jev ecosystem repository. · `HTML`
 - [**decision-machines-3000**](https://github.com/schalkneethling/decision-machines-3000) - Demo of TypeSafe's Jev decision model: Noul, Choice, Score · `TypeScript`
@@ -3077,6 +3110,7 @@ These repositories maintain their own collections of Jev projects and resources.
 - [**jev-linkedin**](https://github.com/ashafizullah/jev-linkedin) - Chrome extension that scores how well a LinkedIn job matches your CV — and estimates your odds of passing screening — using the Jev decision model. Bilingual \(ID/EN\). · `JavaScript`
 - [**aurynix-tempo**](https://github.com/Aurynix/aurynix-tempo) - aurynix-tempo: TypeSafe Jev ecosystem repository. · `TypeScript`
 - [**jev-meme**](https://github.com/awlevin/jev-meme) - roasts by jev · `TypeScript`
+- [**jev-email-triage**](https://github.com/az9713/jev-email-triage) - Email triage with Jev \(TypeSafe\) over the Vercel AI Gateway · `JavaScript`
 - [**bro-source**](https://github.com/babanomania/bro-source) - bro-source: TypeSafe Jev ecosystem repository. · `TypeScript`
 - [**jev-taxi-dispatch**](https://github.com/bahramzada/jev-taxi-dispatch) - Real-vaxt taksi dispetçerlik simulyasiyası - TypeSafe JEV \(System One\) modeli ilə · `JavaScript`
 - [**systemone-microcircuit**](https://github.com/BenedekMolnarVito/systemone-microcircuit) - systemone-microcircuit: TypeSafe Jev ecosystem repository. · `JavaScript`
@@ -3139,6 +3173,7 @@ These repositories maintain their own collections of Jev projects and resources.
 - [**jev-games-poc**](https://github.com/Didixdan/jev-games-poc) - Many games resolved using Typesafe AI SystemOne model · `Vue`
 - [**JevPalette**](https://github.com/diluteoxygen/JevPalette) - TypeSafe JEV Color Guesser with Closed Beta Gate &amp; Vercel deployment · `JavaScript`
 - [**jevmatch**](https://github.com/Dipeshtripathi13/jevmatch) - Human-in-the-loop resume and job-description matching powered by TypeSafe Jev · `Python`
+- [**skills\_matching**](https://github.com/DistilledBill/skills_matching) - skills\_matching: TypeSafe Jev ecosystem repository. · `Java`
 - [**s1-studio**](https://github.com/doggy8088/s1-studio) - S1 Studio — 開源的 /v1/systemone 結構化決策模型 Web UI 測試沙盒（支援 TypeSafe Jev、Ollama clef / clef-flash 與自建端點的 Choice / Score / Noul 視覺化機率診斷、A/B 端點對比與 SDK 匯出） · `TypeScript`
 - [**jev-rogue**](https://github.com/dolphin-wood/jev-rogue) - Jev-powered roguelike game · `TypeScript`
 - [**tech-stack-analyzer**](https://github.com/DoshiNaman/tech-stack-analyzer) - tech-stack-analyzer: TypeSafe Jev ecosystem repository. · `TypeScript`
@@ -3147,6 +3182,7 @@ These repositories maintain their own collections of Jev projects and resources.
 - [**attune**](https://github.com/dwamianm/attune) - Prototype: a fluid UI that adapts in real time to how the user works · `TypeScript`
 - [**krillion-clone**](https://github.com/dylanydai/krillion-clone) - krillion-clone: TypeSafe Jev ecosystem repository. · `TypeScript`
 - [**ChromaJev**](https://github.com/dynumo/ChromaJev) - A Jev based colour scheme generator. · `TypeScript`
+- [**s1-battle**](https://github.com/earchibald/s1-battle) - s1-battle: TypeSafe Jev ecosystem repository. · `TypeScript`
 - [**clasificador-noticias-jev**](https://github.com/EdgarTapara/clasificador-noticias-jev) - Clasificador de noticias económicas regionales con Jev \(TypeSafe\): filtro geográfico, clasificación y detección de copias y similares. · `Python`
 - [**slop-fold**](https://github.com/effective-shipping/slop-fold) - Browser extension that folds AI-ish LinkedIn posts, judged by Jev from TypeSafe AI · `TypeScript`
 - [**autosham-for-jobs-open-source**](https://github.com/ehateshamhusaini-cell/autosham-for-jobs-open-source) - Score any job posting against your resume, using your own Jev API key. No server, no account. The open-source build of autosham for Jobs. · `JavaScript`
@@ -3198,6 +3234,7 @@ These repositories maintain their own collections of Jev projects and resources.
 - [**rust-bevy-jev-ants**](https://github.com/gkvoelkl/rust-bevy-jev-ants) - An ant colony where every ant asks Game: TypeSafe Jev what to do next — you are the queen, and your only control is a text field. · `Rust`
 - [**exact-paste**](https://github.com/goodnight000/exact-paste) - Chrome extension: paste the exact value a form field wants, or the whole copied text. · `TypeScript`
 - [**garage-interrupt**](https://github.com/gregjonesio/garage-interrupt) - Your car has patch notes. Jev decides which NHTSA notices matter to one specific vehicle. · `TypeScript`
+- [**posecaptcha**](https://github.com/grp06/posecaptcha) - A webcam CAPTCHA game and embeddable pose challenge with a local studio and single-use server verification. · `JavaScript`
 - [**a2restaurant**](https://github.com/gsharabok/a2restaurant) - a2restaurant: TypeSafe Jev ecosystem repository. · `TypeScript`
 - [**human-exe-jev**](https://github.com/gyozameronpanofficial/human-exe-jev) - HUMAN.exe — Jev-powered psychological checkpoint game · `JavaScript`
 - [**guven-katmani**](https://github.com/HakanKoco/guven-katmani) - guven-katmani: TypeSafe Jev ecosystem repository. · `JavaScript`
@@ -3314,6 +3351,7 @@ These repositories maintain their own collections of Jev projects and resources.
 - [**searchjev**](https://github.com/mita-pixels/searchjev) - Firefox extension that re-ranks Google results with TypeSafe Jev: demotes mass-produced SEO articles, lifts first-hand sources · `JavaScript`
 - [**among-us-jev**](https://github.com/Miyamura80/among-us-jev) - 🔪🩸 Among Us played by Jev · `TypeScript`
 - [**JEV-WebSiteClassifer**](https://github.com/mmedasani1315/JEV-WebSiteClassifer) - JEV-WebSiteClassifer: TypeSafe Jev ecosystem repository. · `C#`
+- [**JEV-showcase**](https://github.com/mmelnikau/JEV-showcase) - JEV-showcase: TypeSafe Jev ecosystem repository. · `TypeScript`
 - [**naimono-lab**](https://github.com/mocchalera/naimono-lab) - この世にないことばで遊ぶ、家族のためのJev言葉ゲーム · `JavaScript`
 - [**system-one-trader**](https://github.com/moinonin/system-one-trader) - This is a conceptual system one LLM trader aimed at processing orders fast · `Python`
 - [**TurboSlop**](https://github.com/mojomast/TurboSlop) - Machine-made, human-judged. Jev decides the design, an LLM writes the copy, an image model illustrates it — and code ships the page in about a second for a tenth of a cent. Typed decisions with calibrated confidence, not vibes. · `TypeScript`
@@ -3328,6 +3366,7 @@ These repositories maintain their own collections of Jev projects and resources.
 - [**jev-test**](https://github.com/mura012/jev-test) - jev-test: TypeSafe Jev ecosystem repository. · `HTML`
 - [**AI-Grading-Dilemmas-**](https://github.com/mwatkins03-netizen/AI-Grading-Dilemmas-) - AI-Grading-Dilemmas-: TypeSafe Jev ecosystem repository. · `HTML`
 - [**Second-Reader**](https://github.com/mwatkins03-netizen/Second-Reader) - A Jev Playground for SCAC · `JavaScript`
+- [**felkonteringsdetektiven**](https://github.com/mynsta123/felkonteringsdetektiven) - Gille xmas hack 2026. Demo hur använda JEV baserat på öppen data över leverantörsfakturor från Södertälje kommun · `HTML`
 - [**hush**](https://github.com/MyriaMontis/hush) - Bedside alarm triage with Jev: only ring when a nurse is really needed \(JEVATHON 2026\) · `HTML`
 - [**jev\_chess**](https://github.com/N0K0/jev_chess) - jev\_chess: TypeSafe Jev ecosystem repository. · `Python`
 - [**politiciansbyjev**](https://github.com/n8peace/politiciansbyjev) - Ask a question; watch America's 100 most famous politicians float up or sink. Powered by Jev via Vercel AI Gateway. · `TypeScript`
@@ -3486,6 +3525,7 @@ These repositories maintain their own collections of Jev projects and resources.
 - [**JevPip**](https://github.com/yo4e/JevPip) - GMOのFX/BTC市場データに対応したローカル市場研究ターミナル。ライブチャート、ペーパートレード、バックテスト、安全監督、TypeSafe Jev連携。安全機構を整えたうえで実売買対応予定。 · `Python`
 - [**jev-screen**](https://github.com/YuanTong-Wu/jev-screen) - Turn an investment idea into an evidence-backed stock list: Jev reads ~20k global companies and checks official annual reports. 主题选股 / 产业链 / 年报证据 — runs locally via your AI agent. · `Python`
 - [**sakekasu-kakeibo**](https://github.com/yuuuuuuu168/sakekasu-kakeibo) - sakekasu-kakeibo: TypeSafe Jev ecosystem repository. · `TypeScript`
+- [**jev-demo-pii-gate**](https://github.com/zachary-walters/jev-demo-pii-gate) - jev-demo-pii-gate: TypeSafe Jev ecosystem repository. · `Python`
 - [**fbjev**](https://github.com/zbryikt/fbjev) - fbjev: TypeSafe Jev ecosystem repository. · `LiveScript`
 - [**jev-approach-control**](https://github.com/Zeb88/jev-approach-control) - Small air traffic control sim for a single runway \(27\). Give radio calls in plain English, or hand the frequency to Jev, TypeSafe's decision model, and watch it sequence, space and land the traffic. · `HTML`
 - [**chess-vs-jev**](https://github.com/zebedelu/chess-vs-jev) - A pygame chess game with Jev as the AI opponent. Play Human vs Human, Human vs Jev, or watch Jev vs Jev. · `Python`
@@ -3553,6 +3593,7 @@ These repositories maintain their own collections of Jev projects and resources.
 - [**jev-local**](https://github.com/tapsin/jev-local) - JEV-Local: System-1 decision engine for local LLMs. Mimics TypefAI JEV: structured choices only, no chatter, calibrated confidence. Works with Ollama, vLLM, llama.cpp, LM Studio. · `Python`
 - [**dragonfly**](https://github.com/fateminiamohammad/dragonfly) - non-autoregressive AI Model · `Python`
 - [**vectorless-engine**](https://github.com/hallelx2/vectorless-engine) - A retrieval engine that reasons over document structure — not embeddings. No chunking, no top-K, no vector DB. · `Go`
+- [**jephos**](https://github.com/oallw/jephos) - Patterns for building with System-One Decision Models · `Python`
 - [**exu-base**](https://github.com/Ruivalim/exu-base) - Train encoder-only decision models that answer with calibrated probability distributions, not generated text · `Python`
 - [**system-one-model**](https://github.com/stephenlb/system-one-model) - Open source replica of Truetype AI using open weight models · `Python`
 - [**rev**](https://github.com/54yyyu/rev) - Typed decisions from a frozen open model, one forward pass; a local Jev · `Python`
@@ -3564,7 +3605,9 @@ These repositories maintain their own collections of Jev projects and resources.
 - [**openpave-jev**](https://github.com/cnrai/openpave-jev) - PAVE skill for non-autoregressive decision models \(Jev / Laya / TypeSafe\): typed Choice, Score and Noul answers with calibrated probabilities · `JavaScript`
 - [**ezjev**](https://github.com/everettjf/ezjev) - Open 4B typed-decision model \(Jev-style /v1/systemone\): calibrated per-option probabilities from one prefill. Training, data generation and eval pipeline on HF Jobs. · `Python`
 - [**jupiter**](https://github.com/janmm97/jupiter) - Local, open-source LLM classifier server: ask a small model on your own GPU Choice, Score or Yes/No \(Noul\) questions and get calibrated, deterministic probabilities. Wire-compatible with TypeSafe's System One \(Jev\) API. Python, MIT. · `Python`
+- [**myjev-decision**](https://github.com/plmxx/myjev-decision) - A 4B model that makes calibrated multiple-choice decisions in one forward pass, without generating text · `Python`
 - [**jez**](https://github.com/pragmaticfrontier/jez) - An open source non-generative AI decision model that returns typed answers with calibrated probabilities · `Python`
+- [**laya-jev-api**](https://github.com/smallnest/laya-jev-api) - jev-compatible api for laya · `Python`
 - [**jev-torch**](https://github.com/smha1012/jev-torch) - PyTorch implementation for training JEV-style calibrated decision models · `Python`
 - [**systemone-builder**](https://github.com/systemonedev/systemone-builder) - Train, benchmark and serve your own System One decision model: typed questions in, calibrated probabilities out. Runs locally, Apache-2.0. · `Python`
 - [**typedecide**](https://github.com/ardada2468/typedecide) - Open-source implementation of the typed-decision pattern popularised by TypeSafe's Jev: read a decision out of a small language model's logits, in the browser. Library, benchmarks and paper. Not affiliated with TypeSafe. · `Python`
@@ -3607,6 +3650,7 @@ These repositories maintain their own collections of Jev projects and resources.
 - [**jev-reseau-mobile-fit**](https://github.com/gbesse/jev-reseau-mobile-fit) - Compare une affirmation de couverture mobile avec des observations et sources territoriales. · `JavaScript`
 - [**jev-rne-material-change**](https://github.com/gbesse/jev-rne-material-change) - Distingue les changements matériels des mises à jour administratives dans un dossier d’entreprise. · `JavaScript`
 - [**jev-subvention-croisee**](https://github.com/gbesse/jev-subvention-croisee) - Détecte les recouvrements possibles entre subventions attribuées à un même projet. · `JavaScript`
+- [**xev**](https://github.com/ghzcool/xev) - Jev like wrapper for any llm · `TypeScript`
 - [**decida**](https://github.com/heldernoid/decida) - system one server and test bench for typed decisions · `HTML`
 - [**JEV-router-service**](https://github.com/hhh12hhh/JEV-router-service) - JEV-router-service: TypeSafe Jev ecosystem repository. · `Python`
 - [**olaya**](https://github.com/hushink/olaya) - olaya: TypeSafe Jev ecosystem repository. · `Rust`
