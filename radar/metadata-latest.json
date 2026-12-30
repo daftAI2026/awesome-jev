@@ -1,7 +1,7 @@
 {
   "status": "partial",
-  "baselineSha": "3ae91e9f20772e5fe1d8320678e8ed2e1327098a",
-  "at": "2026-12-30T07:51:38.583Z",
+  "baselineSha": "0671535a37523e64ae761c12abe7f7b8ef139ed5",
+  "at": "2026-12-30T20:12:22.316Z",
   "totalProjects": 3804,
   "metadata": {
     "ok": 3632,
@@ -889,7 +889,7 @@
   "lifecycle": {
     "migrated": 0,
     "review": 0,
-    "unavailable": 1,
+    "unavailable": 0,
     "restored": 0,
     "checked": 50
   }
