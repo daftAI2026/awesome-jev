@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "baselineSha": "5e921b2fbb19795e58e8705571d0fa7d39692077",
-  "at": "2026-12-29T20:45:03.722Z",
-  "totalProjects": 3760,
+  "baselineSha": "3ae91e9f20772e5fe1d8320678e8ed2e1327098a",
+  "at": "2026-12-30T07:51:38.583Z",
+  "totalProjects": 3804,
   "metadata": {
-    "ok": 3589,
-    "failed": 171,
-    "batches": 77,
-    "cost": 77,
-    "other": 3660,
-    "remaining": 171,
-    "attempted": 3760,
-    "fresh": 3589,
-    "unavailable": 171,
+    "ok": 3632,
+    "failed": 172,
+    "batches": 78,
+    "cost": 78,
+    "other": 3704,
+    "remaining": 172,
+    "attempted": 3804,
+    "fresh": 3632,
+    "unavailable": 172,
     "deferredRemaining": 0,
     "top100": {
       "ok": 99,
@@ -22,13 +22,7 @@
         "alex314618-create/jevrev"
       ]
     },
-    "resolved": [
-      {
-        "from": "emoubarak/voice-browser",
-        "to": "mahdidaemon/voice-browser",
-        "databaseId": 1411476359
-      }
-    ]
+    "resolved": []
   },
   "receipts": [
     {
@@ -537,6 +531,11 @@
       "reason": "github-unavailable-repository"
     },
     {
+      "id": "gh-9-laxmanckl-paper-desk",
+      "repo": "laxmanckl/paper-desk",
+      "reason": "github-unavailable-repository"
+    },
+    {
       "id": "gh-16-lewandowski11609-jevcore",
       "repo": "lewandowski11609/jevcore",
       "reason": "github-unavailable-repository"
@@ -888,9 +887,9 @@
     }
   ],
   "lifecycle": {
-    "migrated": 1,
+    "migrated": 0,
     "review": 0,
-    "unavailable": 0,
+    "unavailable": 1,
     "restored": 0,
     "checked": 50
   }
