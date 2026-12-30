@@ -8818,5 +8818,20 @@
     "reason": null,
     "originalUrl": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
     "aihotUrl": "https://aihot.news/items/qk4oq2yvqzi5mh76h85hsavd6"
+  },
+  {
+    "id": "lfp9dh29kr8y5245yximr7byu",
+    "title": "FunASR 1.5.0 发布：本地语音识别与离线字幕",
+    "originalTitle": "FunASR 1.5.0 · Local speech recognition and subtitles",
+    "summary": "FunASR 1.5.0 发布，可通过 pip 安装升级，并提供 Windows 10/11 x64 离线生成 SRT 字幕的 ZIP 包，无需 Python。新版本支持 Opus 语音转写、Qwen3-ASR 毫秒级强制对齐时间戳，以及 WebSocket 部署与训练修复。",
+    "sourceName": "FunASR：GitHub Releases",
+    "publishedAt": "2026-12-27T14:04:48.000Z",
+    "discoveredAt": "2026-12-30T09:40:54.793Z",
+    "category": "ai-products",
+    "score": 53,
+    "selected": false,
+    "reason": null,
+    "originalUrl": "https://github.com/modelscope/FunASR/releases/tag/v1.5.0",
+    "aihotUrl": "https://aihot.news/items/lfp9dh29kr8y5245yximr7byu"
   }
 ]
