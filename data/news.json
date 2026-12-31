@@ -8833,5 +8833,20 @@
     "reason": null,
     "originalUrl": "https://github.com/modelscope/FunASR/releases/tag/v1.5.0",
     "aihotUrl": "https://aihot.news/items/lfp9dh29kr8y5245yximr7byu"
+  },
+  {
+    "id": "uu203r00yyj30zour6pg6n8vr",
+    "title": "蚂蚁 inclusionAI 发布 SingGuard-RSI-4B 安全护栏模型",
+    "originalTitle": "inclusionAI/SingGuard-RSI-4B",
+    "summary": "蚂蚁集团 inclusionAI 发布基于 Qwen3.5-4B 的 SingGuard-RSI-4B，将智能体行为安全与内容安全统一在单个 checkpoint 中，支持运行时动态策略切换。模型在七项智能体安全基准上取得 79.68% Acc，单次策略检查中位延迟 181.96 ms，以 Apache-2.0 许可开放。",
+    "sourceName": "蚂蚁 inclusionAI：HuggingFace 新模型",
+    "publishedAt": "2026-12-29T08:07:30.000Z",
+    "discoveredAt": "2026-12-31T03:38:04.814Z",
+    "category": "ai-models",
+    "score": 55,
+    "selected": false,
+    "reason": null,
+    "originalUrl": "https://huggingface.co/inclusionAI/SingGuard-RSI-4B",
+    "aihotUrl": "https://aihot.news/items/uu203r00yyj30zour6pg6n8vr"
   }
 ]
