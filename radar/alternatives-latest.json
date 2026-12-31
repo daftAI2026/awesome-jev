@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-30T21:40:19.970Z",
+  "at": "2026-12-31T01:59:09.656Z",
   "model": "jev-latest",
   "status": "partial",
   "sources": [
@@ -20,63 +20,12 @@
     "ok": 0,
     "failed": 0
   },
-  "reviewed": 4,
+  "reviewed": 0,
   "added": 0,
   "pending": 255,
   "overflow": 0,
   "evicted": 0,
-  "receipts": [
-    {
-      "repo": "cassettetapecrackle/musdk",
-      "status": "review",
-      "reason": "insufficient-alternative-context",
-      "sha": "22f073a87d73a86cb04e4fba5326ee7ac21cc15d",
-      "evidenceUrl": "https://github.com/cassettetapecrackle/musdk/blob/22f073a87d73a86cb04e4fba5326ee7ac21cc15d/README.md",
-      "evidenceSha256": "594998f5e2c0f33ce4f2535805522836509b9a8fc7bda36de832e3d6dffd8bb1",
-      "model": "jev-latest",
-      "checkedAt": "2026-12-30T21:40:19.970Z"
-    },
-    {
-      "repo": "xenstar/second-judge",
-      "status": "review",
-      "reason": "missing-open-source-license",
-      "sha": "36882305f09d0df17e56eca8d6688994f51c4baa",
-      "evidenceUrl": "https://github.com/xenstar/second-judge/blob/36882305f09d0df17e56eca8d6688994f51c4baa/README.md",
-      "evidenceSha256": "df5f1070457264a4686ad63f458670ab3a58f1375f5fe47b53bfc4ca1556f1e1",
-      "model": "jev-latest",
-      "checkedAt": "2026-12-30T21:40:19.970Z"
-    },
-    {
-      "repo": "nace-ai/nace-mcp-npm",
-      "status": "review",
-      "score": {
-        "jevAbout": 0.13,
-        "jevKeep": "drop",
-        "jevKeepConfidence": 0.52,
-        "category": "other"
-      },
-      "sha": "8c41a7bc4cdc0fcb53d54fa95f19c9e15ae3c418",
-      "evidenceUrl": "https://github.com/nace-ai/nace-mcp-npm/blob/8c41a7bc4cdc0fcb53d54fa95f19c9e15ae3c418/README.md",
-      "evidenceSha256": "49ec2c45568ae5bc36014c730d081de098df4cdcdee89117b514070e7c094c8a",
-      "model": "jev-latest",
-      "checkedAt": "2026-12-30T21:40:19.970Z"
-    },
-    {
-      "repo": "natuworkguy/flash-jev",
-      "status": "review",
-      "score": {
-        "jevAbout": 0.03,
-        "jevKeep": "drop",
-        "jevKeepConfidence": 0.19,
-        "category": "other"
-      },
-      "sha": "e01bedab06061a9280d8e439fe183be06fab8da8",
-      "evidenceUrl": "https://github.com/natuworkguy/flash-jev/blob/e01bedab06061a9280d8e439fe183be06fab8da8/README.md",
-      "evidenceSha256": "4ff91ae8c74608fc2bab5f297b215c984312c01b29d123a3cb67719245360405",
-      "model": "jev-latest",
-      "checkedAt": "2026-12-30T21:40:19.970Z"
-    }
-  ],
+  "receipts": [],
   "identity": {
     "ok": 0,
     "failed": 0,
@@ -84,8 +33,7 @@
     "cost": 0,
     "resolved": []
   },
-  "discoveryPending": 1,
-  "reusedReviews": 2,
+  "discoveryPending": 0,
   "buffered": 0,
   "queue": {
     "pending": 0,
