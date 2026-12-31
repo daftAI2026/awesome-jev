@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "baselineSha": "fa75e202db530c41cc5b6d3fe0cbfba3519b4bfe",
-  "at": "2026-12-31T07:54:58.986Z",
+  "baselineSha": "6a6ed9b3b994a7a7e44c7529d722b1235b880a43",
+  "at": "2026-12-31T20:30:08.211Z",
   "totalProjects": 3804,
   "metadata": {
-    "ok": 3632,
-    "failed": 172,
+    "ok": 3630,
+    "failed": 174,
     "batches": 78,
     "cost": 78,
     "other": 3704,
-    "remaining": 172,
+    "remaining": 174,
     "attempted": 3804,
-    "fresh": 3632,
-    "unavailable": 172,
+    "fresh": 3630,
+    "unavailable": 174,
     "deferredRemaining": 0,
     "top100": {
       "ok": 99,
@@ -233,6 +233,11 @@
     {
       "id": "gh-8-codepawl-tacet",
       "repo": "codepawl/tacet",
+      "reason": "github-unavailable-repository"
+    },
+    {
+      "id": "gh-12-codecampusco-jev-mcp",
+      "repo": "codecampusco/jev-mcp",
       "reason": "github-unavailable-repository"
     },
     {
@@ -653,6 +658,11 @@
     {
       "id": "gh-14-imartinez53430-jevcore",
       "repo": "imartinez53430/jevcore",
+      "reason": "github-unavailable-repository"
+    },
+    {
+      "id": "gh-11-mita-pixels-searchjev",
+      "repo": "mita-pixels/searchjev",
       "reason": "github-unavailable-repository"
     },
     {
