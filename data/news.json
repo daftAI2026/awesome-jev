@@ -8848,5 +8848,20 @@
     "reason": null,
     "originalUrl": "https://huggingface.co/inclusionAI/SingGuard-RSI-4B",
     "aihotUrl": "https://aihot.news/items/uu203r00yyj30zour6pg6n8vr"
+  },
+  {
+    "id": "tlh16k706s3nqrrhckhrppge5",
+    "title": "inclusionAI 发布 Uni-Merge-Qwen3.8-27B 合并模型",
+    "originalTitle": "inclusionAI/Uni-Merge-Qwen3.8-27B-General-10in1",
+    "summary": "inclusionAI 在 Hugging Face 发布 Uni-Merge-Qwen3.8-27B-General-10in1，用 TR-CalibFlow 将基于 Qwen3.8-27B 的 10 个开源专家模型（5 个 LLM + 5 个 MLLM）合并为单一 bfloat16 视觉语言 checkpoint，无需重训练。",
+    "sourceName": "蚂蚁 inclusionAI：HuggingFace 新模型",
+    "publishedAt": "2026-12-31T14:14:13.000Z",
+    "discoveredAt": "2026-12-31T14:17:06.325Z",
+    "category": "ai-models",
+    "score": 55,
+    "selected": false,
+    "reason": null,
+    "originalUrl": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.8-27B-General-10in1",
+    "aihotUrl": "https://aihot.news/items/tlh16k706s3nqrrhckhrppge5"
   }
 ]
