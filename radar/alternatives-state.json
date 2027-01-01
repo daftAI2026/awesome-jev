@@ -413,7 +413,7 @@
         "checkedAt": "2026-11-05T01:48:37.461Z"
       },
       "retryAt": "2027-01-01T20:52:25.186Z",
-      "stars": 36602
+      "stars": 36605
     },
     "pai-cuhk/sleepjev": {
       "status": "review",
@@ -1121,7 +1121,7 @@
         "checkedAt": "2026-12-25T20:52:25.186Z"
       },
       "retryAt": "2027-01-01T20:52:25.186Z",
-      "stars": 8419
+      "stars": 8421
     },
     "rotsl/layaagent": {
       "status": "error",
@@ -4184,7 +4184,7 @@
       "status": "review",
       "discoveredAt": "2026-10-23T14:27:13.049Z",
       "attempts": 10,
-      "stars": 1546,
+      "stars": 1547,
       "checkedAt": "2026-12-26T10:37:08.496Z",
       "lastReview": {
         "repo": "ollaya-dev/ollaya",
