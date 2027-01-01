@@ -1,7 +1,7 @@
 {
   "status": "partial",
-  "baselineSha": "6a6ed9b3b994a7a7e44c7529d722b1235b880a43",
-  "at": "2026-12-31T20:30:08.211Z",
+  "baselineSha": "b046ac27e3f1788e87ebf8e78fb1fa3882b6dd14",
+  "at": "2027-01-01T08:08:51.136Z",
   "totalProjects": 3804,
   "metadata": {
     "ok": 3630,
@@ -22,7 +22,13 @@
         "alex314618-create/jevrev"
       ]
     },
-    "resolved": []
+    "resolved": [
+      {
+        "from": "parable-work/jev-datafusion",
+        "to": "parable-work/datafusion-decisions",
+        "databaseId": 1131189763
+      }
+    ]
   },
   "receipts": [
     {
@@ -897,7 +903,7 @@
     }
   ],
   "lifecycle": {
-    "migrated": 0,
+    "migrated": 1,
     "review": 0,
     "unavailable": 0,
     "restored": 0,
