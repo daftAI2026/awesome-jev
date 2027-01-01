@@ -413,7 +413,7 @@
         "checkedAt": "2026-11-05T01:48:37.461Z"
       },
       "retryAt": "2027-01-01T20:52:25.186Z",
-      "stars": 36605
+      "stars": 36611
     },
     "pai-cuhk/sleepjev": {
       "status": "review",
@@ -1121,7 +1121,7 @@
         "checkedAt": "2026-12-25T20:52:25.186Z"
       },
       "retryAt": "2027-01-01T20:52:25.186Z",
-      "stars": 8421
+      "stars": 8422
     },
     "rotsl/layaagent": {
       "status": "error",
@@ -5392,29 +5392,29 @@
     "angel291592/dsh-myintent": {
       "status": "review",
       "discoveredAt": "2026-12-18T10:03:00.817Z",
-      "attempts": 2,
+      "attempts": 3,
       "stars": 123,
-      "checkedAt": "2026-12-25T11:05:41.311Z",
+      "checkedAt": "2027-01-01T11:51:14.630Z",
       "lastReview": {
         "repo": "angel291592/dsh-myintent",
         "status": "review",
         "score": {
           "jevAbout": 0.03,
           "jevKeep": "review",
-          "jevKeepConfidence": 0.25,
+          "jevKeepConfidence": 0.24,
           "category": "other",
           "needsReview": true,
           "conflictingEvidence": false
         },
-        "sha": "3aad8ffc6753a5564080447ccbecb0e452e727a5",
-        "evidenceUrl": "https://github.com/angel291592/dsh-myintent/blob/3aad8ffc6753a5564080447ccbecb0e452e727a5/README.md",
-        "evidenceSha256": "e40ee96ce1381206ae12ac75a8d5cd0d15f4a5fa01b5a0d91680c6866e28b624",
+        "sha": "8e7617a4a2220866bf310e7b3e1b8ad5227145ad",
+        "evidenceUrl": "https://github.com/angel291592/dsh-myintent/blob/8e7617a4a2220866bf310e7b3e1b8ad5227145ad/README.md",
+        "evidenceSha256": "766f03c48757bcef7262705618188524f6a4f75a12d63a194e77f069b9ab7957",
         "model": "jev-latest",
-        "checkedAt": "2026-12-25T11:05:41.311Z"
+        "checkedAt": "2027-01-01T11:51:14.630Z"
       },
-      "retryAt": "2027-01-01T11:05:41.311Z",
-      "reviewFingerprint": "7192b16c1eefd57f0c507c470a983a25ad681b2c738635669ee28469b7e14c9d",
-      "modelReviewedAt": "2026-12-25T11:05:41.311Z"
+      "retryAt": "2027-01-08T11:51:14.630Z",
+      "reviewFingerprint": "4079e2126a1c04f35e5bd05c8d13b658db366d776d796387934697dd10682376",
+      "modelReviewedAt": "2027-01-01T11:51:14.630Z"
     },
     "smolnikov-k/migom": {
       "status": "review",

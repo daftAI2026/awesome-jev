@@ -1,5 +1,5 @@
 {
-  "at": "2027-01-01T02:08:20.055Z",
+  "at": "2027-01-01T11:51:14.630Z",
   "model": "jev-latest",
   "status": "partial",
   "sources": [
@@ -20,12 +20,30 @@
     "ok": 0,
     "failed": 0
   },
-  "reviewed": 0,
+  "reviewed": 1,
   "added": 0,
   "pending": 255,
   "overflow": 0,
   "evicted": 0,
-  "receipts": [],
+  "receipts": [
+    {
+      "repo": "angel291592/dsh-myintent",
+      "status": "review",
+      "score": {
+        "jevAbout": 0.03,
+        "jevKeep": "review",
+        "jevKeepConfidence": 0.24,
+        "category": "other",
+        "needsReview": true,
+        "conflictingEvidence": false
+      },
+      "sha": "8e7617a4a2220866bf310e7b3e1b8ad5227145ad",
+      "evidenceUrl": "https://github.com/angel291592/dsh-myintent/blob/8e7617a4a2220866bf310e7b3e1b8ad5227145ad/README.md",
+      "evidenceSha256": "766f03c48757bcef7262705618188524f6a4f75a12d63a194e77f069b9ab7957",
+      "model": "jev-latest",
+      "checkedAt": "2027-01-01T11:51:14.630Z"
+    }
+  ],
   "identity": {
     "ok": 0,
     "failed": 0,
