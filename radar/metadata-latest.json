@@ -1,18 +1,18 @@
 {
   "status": "partial",
-  "baselineSha": "b046ac27e3f1788e87ebf8e78fb1fa3882b6dd14",
-  "at": "2027-01-01T08:08:51.136Z",
+  "baselineSha": "b7cf92804d08251571afa7b4865b663153c717f7",
+  "at": "2027-01-01T20:49:53.870Z",
   "totalProjects": 3804,
   "metadata": {
-    "ok": 3630,
-    "failed": 174,
+    "ok": 3629,
+    "failed": 175,
     "batches": 78,
     "cost": 78,
     "other": 3704,
-    "remaining": 174,
+    "remaining": 175,
     "attempted": 3804,
-    "fresh": 3630,
-    "unavailable": 174,
+    "fresh": 3629,
+    "unavailable": 175,
     "deferredRemaining": 0,
     "top100": {
       "ok": 99,
@@ -22,13 +22,7 @@
         "alex314618-create/jevrev"
       ]
     },
-    "resolved": [
-      {
-        "from": "parable-work/jev-datafusion",
-        "to": "parable-work/datafusion-decisions",
-        "databaseId": 1131189763
-      }
-    ]
+    "resolved": []
   },
   "receipts": [
     {
@@ -852,6 +846,11 @@
       "reason": "github-unavailable-repository"
     },
     {
+      "id": "gh-14-dinhlongit1998-browser-driven-harness",
+      "repo": "dinhlongit1998/browser-driven-harness",
+      "reason": "github-unavailable-repository"
+    },
+    {
       "id": "gh-haseeb-heaven-jev-system-one",
       "repo": "haseeb-heaven/jev-system-one",
       "reason": "github-unavailable-repository"
@@ -903,7 +902,7 @@
     }
   ],
   "lifecycle": {
-    "migrated": 1,
+    "migrated": 0,
     "review": 0,
     "unavailable": 0,
     "restored": 0,
