@@ -8863,5 +8863,35 @@
     "reason": null,
     "originalUrl": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.8-27B-General-10in1",
     "aihotUrl": "https://aihot.news/items/tlh16k706s3nqrrhckhrppge5"
+  },
+  {
+    "id": "jal3nq83ihns0aaw0cn5nvqt0",
+    "title": "inclusionAI 发布 Uni-Merge-Qwen3.5-0.8B-DomainMix-24in1 合并模型",
+    "originalTitle": "inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-24in1",
+    "summary": "inclusionAI 在 Hugging Face 发布 Uni-Merge-Qwen3.5-0.8B-DomainMix-24in1，将 24 个基于 Qwen3.5-0.8B 的开源专家模型（10 个 LLM、14 个 MLLM）无重训练合并为单个 1.75 GB BF16 权重。",
+    "sourceName": "蚂蚁 inclusionAI：HuggingFace 新模型",
+    "publishedAt": "2027-01-02T11:00:59.000Z",
+    "discoveredAt": "2027-01-02T11:51:24.247Z",
+    "category": "ai-models",
+    "score": 47,
+    "selected": false,
+    "reason": null,
+    "originalUrl": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-24in1",
+    "aihotUrl": "https://aihot.news/items/jal3nq83ihns0aaw0cn5nvqt0"
+  },
+  {
+    "id": "jb6mdsjl3459qguawhueqs2t8",
+    "title": "inclusionAI 发布 Uni-Merge-Qwen3.5-0.8B-DomainMix-32in1 合并模型",
+    "originalTitle": "inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-32in1",
+    "summary": "inclusionAI 在 Hugging Face 发布 Uni-Merge-Qwen3.5-0.8B-DomainMix-32in1，将基于 Qwen3.5-0.8B 的 32 个开源专家模型（14 个 LLM、18 个 MLLM）无重训合并为 1.75 GB 的 BF16 权重。",
+    "sourceName": "蚂蚁 inclusionAI：HuggingFace 新模型",
+    "publishedAt": "2027-01-02T11:07:39.000Z",
+    "discoveredAt": "2027-01-02T11:51:24.223Z",
+    "category": "ai-models",
+    "score": 47,
+    "selected": false,
+    "reason": null,
+    "originalUrl": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen3.5-0.8B-DomainMix-32in1",
+    "aihotUrl": "https://aihot.news/items/jb6mdsjl3459qguawhueqs2t8"
   }
 ]
